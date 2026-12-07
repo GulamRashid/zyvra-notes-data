@@ -11,7 +11,7 @@
   "chapter": "",
   "chapter_hi": "",
   "language": "bilingual",
-  "updated_at": "2026-12-07T09:34:40.020Z",
+  "updated_at": "2026-12-07T09:34:59.101Z",
   "blocks": [
     {
       "type": "heading",
@@ -1538,6 +1538,143 @@
         "समूह गतिविधि I: मॉडल किट से अध्याय के यौगिकों के आणविक मॉडल बनाएँ।",
         "समूह गतिविधि II (साबुन बनाना): 20 mL अरंडी/बिनौला/अलसी/सोयाबीन तेल + 30 mL 20% NaOH, लगातार चलाते हुए मिश्रण के गाढ़ा होने तक गर्म करें; 5–10 g खाने का नमक डालें, भलीभाँति चलाएँ और ठंडा करें; आकार में काटें; जमने से पहले इत्र मिला सकते हैं।"
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "New Section Heading",
+      "text_hi": "नया अनुभाग शीर्षक"
+    },
+    {
+      "type": "paragraph",
+      "text": "Concise conceptual explanation or exam-hall rule.",
+      "text_hi": "संक्षिप्त अवधारणा या परीक्षा नियम।",
+      "tone": "callout"
+    },
+    {
+      "type": "bullets",
+      "title": "Key Revision Points",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "First high-yield point",
+        "Second distinction / exception"
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "table",
+      "title": "Quick Comparison Table",
+      "title_hi": "",
+      "caption": "",
+      "caption_hi": "",
+      "headers": [
+        "Concept",
+        "Feature",
+        "Key Exception"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "Item A",
+          "Primary rule",
+          "Watch out for date"
+        ],
+        [
+          "Item B",
+          "Secondary rule",
+          "Applies only to State list"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "chart",
+      "chartType": "bar",
+      "title": "Exam Weightage Chart",
+      "title_hi": "",
+      "unit": "Questions",
+      "unit_hi": "",
+      "labels": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "labels_hi": [],
+      "series": [
+        {
+          "label": "Questions Asked",
+          "label_hi": "",
+          "color": "#6366f1",
+          "data": [
+            3,
+            5,
+            4,
+            7
+          ]
+        }
+      ],
+      "caption": "",
+      "caption_hi": ""
+    },
+    {
+      "type": "mindmap",
+      "title": "Concept Tree",
+      "title_hi": "",
+      "root": {
+        "label": "Main Topic",
+        "label_hi": "",
+        "note": "",
+        "note_hi": "",
+        "children": [
+          {
+            "label": "Branch 1",
+            "label_hi": "",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Leaf 1A",
+                "label_hi": "",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Leaf 1B",
+                "label_hi": "",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Branch 2",
+            "label_hi": "",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Leaf 2A",
+                "label_hi": "",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "svg",
+      "title": "Diagram Sketch",
+      "title_hi": "",
+      "caption": "Clean vector diagram",
+      "caption_hi": "",
+      "svg": "<svg viewBox=\"0 0 400 120\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"max-width:100%;height:auto;display:block\"><rect x=\"16\" y=\"20\" width=\"140\" height=\"72\" rx=\"12\" fill=\"#eef2ff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"86\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e1b4b\">Input</text><line x1=\"162\" y1=\"56\" x2=\"232\" y2=\"56\" stroke=\"#6366f1\" stroke-width=\"2.5\"/><rect x=\"238\" y=\"20\" width=\"140\" height=\"72\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"308\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#064e3b\">Outcome</text></svg>"
     }
   ]
 }
