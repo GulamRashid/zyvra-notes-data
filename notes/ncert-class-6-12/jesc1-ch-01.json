@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "title": "Chapter 1: Chemical Reactions and Equations",
+  "title_hi": "",
+  "subtitle": "Write, balance and classify chemical reactions — the five reaction types, redox, corrosion and rancidity in one revision note.",
+  "subtitle_hi": "",
+  "subject": "",
+  "subject_hi": "",
+  "exam": "",
+  "exam_hi": "",
+  "chapter": "",
+  "chapter_hi": "",
+  "language": "en",
+  "updated_at": "2026-12-07T08:34:54.504Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What Is a Chemical Reaction?",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "When a chemical change takes place, the nature and identity of the starting substance change and a new substance with new properties is formed. Such a process is called a chemical reaction. In a reaction, atoms of one element never change into atoms of another element — old bonds break and new bonds form.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "paragraph",
+      "text": "We cannot see atoms rearranging, so we look for visible evidence. Any of the following observations tells us that a chemical reaction has taken place:",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Change in state",
+        "Change in colour",
+        "Evolution of a gas (bubbles or fumes)",
+        "Change in temperature (the container becomes hot or cold)"
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Evidence from the activities: milk left out in summer curdles, iron left in humid air rusts, grapes ferment, and food is digested in the body — all chemical reactions. In Activity 1.1 a magnesium ribbon burns in air with a dazzling white flame and leaves a white powder of magnesium oxide.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Exam point: A magnesium ribbon must be cleaned with sandpaper before burning because a layer of magnesium oxide forms on its surface and prevents the ribbon from burning easily.",
+        "In Activity 1.2, lead nitrate solution added to potassium iodide solution gives a yellow precipitate of lead iodide (PbI2).",
+        "In Activity 1.3, zinc granules with dilute sulphuric acid give hydrogen gas and the flask becomes warm — a gas is evolved and the temperature rises."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1.1 Writing a Chemical Equation",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "A word-equation describes a reaction in words: Magnesium + Oxygen → Magnesium oxide. Here magnesium and oxygen are the reactants (written on the left-hand side, separated by +) and magnesium oxide is the product (written on the right-hand side). The arrow points from reactants to products and shows the direction of the reaction.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "paragraph",
+      "text": "A chemical equation is shorter and more useful because it uses chemical formulae instead of words: Mg + O2 → MgO. The substances that undergo change are reactants; the new substances formed are products.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Reactants: written on the LHS, joined by a plus sign (+).",
+        "Products: written on the RHS, joined by a plus sign (+).",
+        "Arrow (→): points towards the products and shows the direction of the reaction.",
+        "An equation that is not balanced in terms of atoms is called a skeletal chemical equation — Mg + O2 → MgO is a skeletal equation."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1.1.1 Balanced Chemical Equations",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "The law of conservation of mass states that mass can neither be created nor destroyed in a chemical reaction. Therefore the total mass of the elements in the products must equal the total mass in the reactants — that is, the number of atoms of each element must be the same on both sides of the arrow. A skeletal equation must be balanced to satisfy this law.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "paragraph",
+      "text": "Balancing is done by the hit-and-trial method: we try different smallest whole-number coefficients until every element has equal atoms on both sides. Important rule — never change a formula to balance an equation. To get four oxygen atoms we write 4H2O, never H2O4 or (H2O)4.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Step 1: Draw boxes around each formula and never change anything inside a box.",
+        "Step 2: Count the atoms of each element on the LHS and the RHS.",
+        "Step 3: Start with the compound that has the maximum number of atoms; in it, pick the element with the maximum number of atoms (here Fe3O4 and oxygen).",
+        "Step 4: Balance that element with the smallest whole-number coefficient, then move to the next unbalanced element.",
+        "Step 5: Re-count every element at the end to check that the equation is balanced.",
+        "Step 6: Add state symbols and, if needed, conditions above or below the arrow."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Worked example — Fe + H2O → Fe3O4 + H2. Oxygen is balanced with 4H2O, then hydrogen with 4H2, then iron with 3Fe. The balanced equation is 3Fe + 4H2O → Fe3O4 + 4H2.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Atom count check for 3Fe + 4H2O → Fe3O4 + 4H2",
+      "caption_hi": "",
+      "headers": [
+        "Element",
+        "Atoms in reactants (LHS)",
+        "Atoms in products (RHS)"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "Iron (Fe)",
+          "3 (in 3Fe)",
+          "3 (in Fe3O4)"
+        ],
+        [
+          "Hydrogen (H)",
+          "8 (in 4H2O)",
+          "8 (in 4H2)"
+        ],
+        [
+          "Oxygen (O)",
+          "4 (in 4H2O)",
+          "4 (in Fe3O4)"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Making an Equation More Informative",
+      "text_hi": ""
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Physical states are written in brackets after the formula: (s) solid, (l) liquid, (g) gas, (aq) aqueous (dissolved in water).",
+        "3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g) — the (g) with H2O shows that water is used as steam.",
+        "Reaction conditions (temperature, pressure, catalyst) are written above or below the arrow, e.g. 340 atm for the manufacture of methanol, and sunlight with chlorophyll above the arrow for photosynthesis.",
+        "Usually physical states are not written unless it is necessary to specify them."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1.2 Types of Chemical Reactions",
+      "text_hi": ""
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Chemical Reactions and Equations",
+        "label_hi": "",
+        "note": "",
+        "note_hi": "",
+        "children": []
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1.2.1 Combination Reaction",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "A reaction in which two or more reactants combine to form a single product is called a combination reaction. In Activity 1.4, calcium oxide (quick lime) reacts vigorously with water to form slaked lime and a large amount of heat is released: CaO(s) + H2O(l) → Ca(OH)2(aq) + Heat.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Burning of coal: C(s) + O2(g) → CO2(g)",
+        "Formation of water: 2H2(g) + O2(g) → 2H2O(l)",
+        "Burning of natural gas: CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)",
+        "Exam point — whitewashing: slaked lime reacts slowly with carbon dioxide in air to form a thin shiny layer of calcium carbonate, Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l). Marble also has the formula CaCO3."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Reactions in which heat is released along with the formation of products are called exothermic reactions. Respiration is an exothermic process: glucose from digested food combines with oxygen in cells and releases energy — C6H12O6(aq) + 6O2(aq) → 6CO2(aq) + 6H2O(l) + energy. The decomposition of vegetable matter into compost is also exothermic.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1.2.2 Decomposition Reaction",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "A decomposition reaction is the opposite of a combination reaction: a single reactant breaks down to give two or more simpler products. Energy in the form of heat, light or electricity is needed to break the bonds of the reactant.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Thermal decomposition (heat): 2FeSO4(s) → Fe2O3(s) + SO2(g) + SO3(g). The green crystals of ferrous sulphate lose water and turn brown; you can smell burning sulphur.",
+        "Thermal decomposition (heat): CaCO3(s) → CaO(s) + CO2(g). Limestone gives quick lime, used in the manufacture of cement.",
+        "Thermal decomposition (heat): 2Pb(NO3)2(s) → 2PbO(s) + 4NO2(g) + O2(g). Brown fumes of nitrogen dioxide are seen.",
+        "Photolytic decomposition (light): 2AgCl(s) → 2Ag(s) + Cl2(g). White silver chloride turns grey in sunlight; 2AgBr(s) → 2Ag(s) + Br2(g). These reactions are used in black-and-white photography.",
+        "Electrolytic decomposition (electricity): electrolysis of water gives hydrogen and oxygen; the volume of hydrogen collected is double the volume of oxygen (2H2O → 2H2 + O2)."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Reactions in which energy is absorbed are called endothermic reactions. Decomposition reactions are generally endothermic. In the activity with barium hydroxide and ammonium chloride the test tube becomes cold, showing that the reaction absorbs heat.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1.2.3 Displacement Reaction",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "When a more reactive element displaces a less reactive element from its compound, the reaction is called a displacement reaction. In Activity 1.9, an iron nail dipped in blue copper sulphate solution becomes brownish and the blue colour fades: Fe(s) + CuSO4(aq) → FeSO4(aq) + Cu(s). Iron has displaced copper from copper sulphate.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Zn(s) + CuSO4(aq) → ZnSO4(aq) + Cu(s)",
+        "Pb(s) + CuCl2(aq) → PbCl2(aq) + Cu(s)",
+        "Zinc and lead are more reactive than copper, so they displace copper from its compounds.",
+        "Exam point: Fe2O3 + 2Al → Al2O3 + 2Fe is a displacement reaction, not a combination reaction."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1.2.4 Double Displacement Reaction",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "In a double displacement reaction there is an exchange of ions between the reactants. In Activity 1.10, sodium sulphate solution mixed with barium chloride solution gives a white, water-insoluble substance: Na2SO4(aq) + BaCl2(aq) → BaSO4(s) + 2NaCl(aq).",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "The insoluble substance formed is called a precipitate; any reaction that produces a precipitate is a precipitation reaction.",
+        "The white precipitate of BaSO4 forms from Ba2+ and SO4(2-) ions, while sodium chloride remains dissolved in the solution.",
+        "From Activity 1.2: Pb(NO3)2(aq) + 2KI(aq) → PbI2(s) + 2KNO3(aq) gives a yellow precipitate of lead iodide — also a double displacement reaction."
+      ],
+      "items_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1.2.5 Oxidation and Reduction (Redox Reactions)",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "A substance is oxidised if it gains oxygen or loses hydrogen during a reaction, and reduced if it loses oxygen or gains hydrogen. In Activity 1.11, heating copper powder gives a black coating because oxygen is added: 2Cu + O2 → 2CuO. Passing hydrogen over hot copper(II) oxide reverses this and turns the black coating brown: CuO + H2 → Cu + H2O.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "paragraph",
+      "text": "In CuO + H2 → Cu + H2O, copper(II) oxide loses oxygen and is reduced, while hydrogen gains oxygen and is oxidised. One reactant is oxidised while the other is reduced, so such reactions are called oxidation-reduction reactions or redox reactions.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Oxidation versus reduction",
+      "caption_hi": "",
+      "headers": [
+        "Feature",
+        "Oxidation",
+        "Reduction"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "Oxygen",
+          "Gains oxygen",
+          "Loses oxygen"
+        ],
+        [
+          "Hydrogen",
+          "Loses hydrogen",
+          "Gains hydrogen"
+        ],
+        [
+          "Example",
+          "2Cu + O2 → 2CuO (copper is oxidised)",
+          "CuO + H2 → Cu + H2O (CuO is reduced)"
+        ],
+        [
+          "In ZnO + C → Zn + CO",
+          "Carbon is oxidised to CO",
+          "ZnO is reduced to Zn"
+        ],
+        [
+          "In MnO2 + 4HCl → MnCl2 + 2H2O + Cl2",
+          "HCl is oxidised to Cl2",
+          "MnO2 is reduced to MnCl2"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1.3 Effects of Oxidation in Everyday Life",
+      "text_hi": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Corrosion",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "When a metal is attacked by substances around it such as moisture, acids and air, it is said to corrode, and the process is called corrosion. Iron articles are shiny when new but get coated with a reddish-brown powder — this is rusting of iron. The black coating on silver and the green coating on copper are also examples of corrosion. Corrosion damages car bodies, bridges, iron railings, ships and all metal objects; replacing damaged iron costs an enormous amount of money every year.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Rancidity",
+      "text_hi": ""
+    },
+    {
+      "type": "paragraph",
+      "text": "When fats and oils in food are oxidised, the food becomes rancid — its smell and taste change. Substances that prevent oxidation (antioxidants) are added to fat- and oil-containing foods. Keeping food in airtight containers slows down oxidation, and chips manufacturers flush chip packets with a gas such as nitrogen to prevent the chips from getting oxidised.",
+      "text_hi": "",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Corrosion versus rancidity",
+      "caption_hi": "",
+      "headers": [
+        "Feature",
+        "Corrosion",
+        "Rancidity"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "What happens",
+          "Metal is attacked by moisture, air and acids",
+          "Fats and oils in food are oxidised"
+        ],
+        [
+          "Visible sign",
+          "Rust on iron, black coating on silver, green coating on copper",
+          "Change in smell and taste of food"
+        ],
+        [
+          "Prevention",
+          "Painting, oiling or greasing iron articles",
+          "Adding antioxidants, using airtight containers, flushing with nitrogen"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Exothermic versus endothermic reactions",
+      "caption_hi": "",
+      "headers": [
+        "Feature",
+        "Exothermic reaction",
+        "Endothermic reaction"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "Energy",
+          "Heat is released along with the products",
+          "Energy is absorbed from the surroundings"
+        ],
+        [
+          "What you feel",
+          "The container becomes warm",
+          "The container becomes cold"
+        ],
+        [
+          "Examples",
+          "CaO + H2O, burning of coal, burning of natural gas, respiration, decomposition of vegetable matter",
+          "CaCO3 on heating, 2FeSO4 on heating, electrolysis of water, Ba(OH)2 + NH4Cl"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "All five reaction types at a glance — the most examined table of this chapter",
+      "caption_hi": "",
+      "headers": [
+        "Reaction type",
+        "General form",
+        "Key example",
+        "How to identify"
+      ],
+      "headers_hi": [],
+      "rows": [
+        [
+          "Combination",
+          "A + B → AB",
+          "CaO(s) + H2O(l) → Ca(OH)2(aq)",
+          "Two or more reactants give a single product"
+        ],
+        [
+          "Decomposition",
+          "AB → A + B",
+          "CaCO3(s) → CaO(s) + CO2(g), on heating",
+          "A single reactant breaks into two or more products"
+        ],
+        [
+          "Displacement",
+          "A + BC → AC + B",
+          "Fe(s) + CuSO4(aq) → FeSO4(aq) + Cu(s)",
+          "A more reactive element pushes out a less reactive one"
+        ],
+        [
+          "Double displacement",
+          "AB + CD → AD + CB",
+          "Na2SO4(aq) + BaCl2(aq) → BaSO4(s) + 2NaCl(aq)",
+          "Ions are exchanged; often a precipitate forms"
+        ],
+        [
+          "Redox",
+          "Oxidation + reduction together",
+          "CuO + H2 → Cu + H2O",
+          "One substance gains oxygen or loses hydrogen while the other does the opposite"
+        ]
+      ],
+      "rows_hi": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Exam-Focused Quick Revision",
+      "text_hi": ""
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "A complete chemical equation represents reactants, products and their physical states symbolically, and must always be balanced.",
+        "Balancing obeys the law of conservation of mass: atoms are neither created nor destroyed, only rearranged.",
+        "Combination reactions form one product; decomposition reactions break one reactant into two or more — they are opposites.",
+        "Exothermic reactions give out heat; endothermic reactions absorb energy.",
+        "Precipitation reactions produce an insoluble salt — BaSO4 is white, PbI2 is yellow.",
+        "Oxidation is gain of oxygen or loss of hydrogen; reduction is loss of oxygen or gain of hydrogen.",
+        "Remember the state symbols (s), (l), (g), (aq) and the conditions written above or below the arrow.",
+        "Corrosion (rust, blackened silver, green copper) and rancidity (oxidised fats and oils) are the two everyday effects of oxidation in this chapter.",
+        "Common answer to 'why paint iron articles?' — paint forms a barrier that keeps out moisture and air, so the iron does not corrode."
+      ],
+      "items_hi": []
+    }
+  ]
+}
