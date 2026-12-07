@@ -1,0 +1,1217 @@
+{
+  "schema_version": 1,
+  "title": "Acids, Bases and Salts (NCERT Class 10 Science, Chapter 2)",
+  "title_hi": "अम्ल, क्षारक एवं लवण (NCERT कक्षा 10 विज्ञान, अध्याय 2)",
+  "subtitle": "Competitive-exam micro-notes covering definitions, activities, observations, equations, exceptions & traps.",
+  "subtitle_hi": "प्रतियोगी परीक्षाओं के लिए सूक्ष्म नोट्स: परिभाषाएँ, गतिविधियाँ, प्रेक्षण, समीकरण, अपवाद और परीक्षा के संभावित प्रश्न-जाल।",
+  "subject": "",
+  "subject_hi": "",
+  "exam": "",
+  "exam_hi": "",
+  "chapter": "",
+  "chapter_hi": "",
+  "language": "bilingual",
+  "updated_at": "2026-12-07T08:58:09.550Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Introduction: Indicators and Basic Properties",
+      "text_hi": "1. भूमिका: सूचक और मूल गुण"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sour taste is due to acids and bitter taste is due to bases. Acids turn blue litmus red; bases turn red litmus blue. Acidity after overeating is treated with a base (baking soda solution), because acids and bases nullify each other's effect. Litmus and turmeric are natural indicators; methyl orange and phenolphthalein are synthetic indicators.",
+      "text_hi": "खट्टा स्वाद अम्लों के कारण और कड़वा स्वाद क्षारकों के कारण होता है। अम्ल नीले लिटमस को लाल करते हैं; क्षारक लाल लिटमस को नीला करते हैं। भोजन के बाद अम्लता (acidity) का उपचार क्षारक (बेकिंग सोडा घोल) से होता है, क्योंकि अम्ल और क्षारक एक-दूसरे का प्रभाव समाप्त कर देते हैं। लिटमस और हल्दी प्राकृतिक सूचक हैं; मेथिल ऑरेंज और फिनॉल्फ्थेलिन संश्लेषित सूचक हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Litmus is a purple dye extracted from lichen (division Thallophyta). Neutral litmus solution is purple.",
+        "Other natural indicators: red cabbage leaves, turmeric, coloured petals of Hydrangea, Petunia and Geranium (also beetroot in the Group Activity).",
+        "Curry stain (turmeric) on white cloth turns reddish-brown with soap (basic) and turns yellow again when washed with plenty of water.",
+        "Olfactory indicators: substances whose odour changes in acidic or basic media.",
+        "Activity 2.2: finely chopped onion + cloth strips in a tied plastic bag, left overnight in the fridge; strips then test acids (dilute HCl) and bases (dilute NaOH). Vanilla essence, clove oil and onion are the substances tested for use as olfactory indicators.",
+        "Trap / Exam Alert: Onion, vanilla and clove are the three substances tested in the olfactory activity. Neutral litmus is purple, not colourless.",
+        "Trap / Exam Alert: With only red litmus: the base turns it blue; the acid and distilled water leave it red, so a second test is needed. Add the solution that turned red litmus blue to the two unchanged ones: the one that turns the blue paper red is acid, and the remaining one is water."
+      ],
+      "items_hi": [
+        "लिटमस बैंगनी रंग का रंजक है जो लाइकेन (विभाग Thallophyta) से निकाला जाता है। उदासीन लिटमस घोल बैंगनी होता है।",
+        "अन्य प्राकृतिक सूचक: लाल पत्तागोभी की पत्तियाँ, हल्दी, Hydrangea, Petunia और Geranium के रंगीन फूल की पंखुड़ियाँ (समूह गतिविधि में चुकंदर भी)।",
+        "सफ़ेद कपड़े पर करी (हल्दी) का दाग साबुन (क्षारकीय) से लाल-भूरा हो जाता है और खूब पानी से धोने पर फिर पीला हो जाता है।",
+        "घ्राण सूचक (Olfactory indicators): वे पदार्थ जिनकी गंध अम्लीय या क्षारकीय माध्यम में बदल जाती है।",
+        "गतिविधि 2.2: कटे प्याज़ और कपड़े की पट्टियाँ प्लास्टिक थैली में कसकर बाँधकर रात भर फ्रिज में; फिर पट्टियाँ अम्ल (तनु HCl) और क्षारक (तनु NaOH) की जाँच में प्रयुक्त। वैनिला एसेंस, लौंग का तेल और प्याज़ घ्राण सूचक के रूप में परखे जाते हैं।",
+        "जाल / परीक्षा चेतावनी: घ्राण सूचक गतिविधि में परखे गए तीन पदार्थ प्याज़, वैनिला और लौंग हैं। उदासीन लिटमस बैंगनी होता है, रंगहीन नहीं।",
+        "जाल / परीक्षा चेतावनी: केवल लाल लिटमस दिया हो तो: क्षारक इसे नीला करता है; अम्ल और आसुत जल इसे लाल ही रहने देते हैं, इसलिए दूसरा परीक्षण चाहिए। जिस घोल से लाल लिटमस नीला हुआ उसे शेष दो में डालें: जो नीले हुए कागज़ को लाल करे वह अम्ल है और बचा हुआ जल है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Laboratory acids and bases used in Activity 2.1 (indicators: red litmus, blue litmus, phenolphthalein, methyl orange)",
+      "caption_hi": "गतिविधि 2.1 में प्रयुक्त प्रयोगशाला अम्ल और क्षारक (सूचक: लाल लिटमस, नीला लिटमस, फिनॉल्फ्थेलिन, मेथिल ऑरेंज)",
+      "headers": [
+        "Type",
+        "Substances listed in the chapter"
+      ],
+      "headers_hi": [
+        "प्रकार",
+        "अध्याय में दिए गए पदार्थ"
+      ],
+      "rows": [
+        [
+          "Acids",
+          "HCl, H2SO4, HNO3, CH3COOH"
+        ],
+        [
+          "Bases",
+          "NaOH, Ca(OH)2, KOH, Mg(OH)2, NH4OH"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "अम्ल",
+          "HCl, H2SO4, HNO3, CH3COOH"
+        ],
+        [
+          "क्षारक",
+          "NaOH, Ca(OH)2, KOH, Mg(OH)2, NH4OH"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Reactions of Acids and Bases",
+      "text_hi": "2. अम्लों और क्षारकों की अभिक्रियाएँ"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2.1 With Metals (Activities 2.3 and 2.4)",
+      "text_hi": "2.1 धातुओं के साथ (गतिविधि 2.3 और 2.4)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Acid + Metal → Salt + Hydrogen gas. The metal displaces hydrogen from the acid. Activity 2.3 (needs teacher's assistance): zinc granules + dilute H2SO4 in a test tube; bubbles form on the zinc surface; the gas is passed through soap solution, forming soap bubbles filled with hydrogen; a burning candle brought near a bubble burns the gas with a pop sound. The activity is repeated with HCl, HNO3 and CH3COOH.",
+      "text_hi": "अम्ल + धातु → लवण + हाइड्रोजन गैस। धातु अम्ल से हाइड्रोजन को विस्थापित करती है। गतिविधि 2.3 (शिक्षक की सहायता आवश्यक): परखनली में जिंक के दाने + तनु H2SO4; जिंक की सतह पर बुलबुले बनते हैं; गैस को साबुन के घोल में प्रवाहित करने पर हाइड्रोजन भरे साबुन के बुलबुले बनते हैं; जलती मोमबत्ती पास लाने पर गैस 'पॉप' ध्वनि के साथ जलती है। यह गतिविधि HCl, HNO3 और CH3COOH के साथ दोहराई जाती है।",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Gas test: hydrogen burns with a pop sound near a burning candle.",
+        "Activity 2.4 (base + metal): zinc granules + NaOH solution, warmed. Equation: 2NaOH(aq) + Zn(s) → Na2ZnO2(s) + H2(g). Na2ZnO2 is sodium zincate.",
+        "Base + metal gives hydrogen gas plus a salt whose negative ion is composed of the metal and oxygen (here ZnO2 2-).",
+        "Trap / Exam Alert: Such reactions (with bases) are NOT possible with all metals. Warming is required in Activity 2.4.",
+        "Trap / Exam Alert: Cu and brass vessels should not hold curd or sour substances (end-of-section question): the acids in them can react with the metal."
+      ],
+      "items_hi": [
+        "गैस परीक्षण: हाइड्रोजन जलती मोमबत्ती के पास 'पॉप' ध्वनि के साथ जलती है।",
+        "गतिविधि 2.4 (क्षारक + धातु): जिंक के दाने + NaOH घोल, गर्म करना। समीकरण: 2NaOH(aq) + Zn(s) → Na2ZnO2(s) + H2(g)। Na2ZnO2 सोडियम ज़िंकेट है।",
+        "क्षारक + धातु से हाइड्रोजन गैस और ऐसा लवण बनता है जिसका ऋणायन धातु और ऑक्सीजन से बना होता है (यहाँ ZnO2 2-)।",
+        "जाल / परीक्षा चेतावनी: क्षारकों के साथ ऐसी अभिक्रियाएँ सभी धातुओं के साथ संभव नहीं हैं। गतिविधि 2.4 में गर्म करना आवश्यक है।",
+        "जाल / परीक्षा चेतावनी: दही और खट्टे पदार्थ पीतल और ताँबे के बर्तनों में नहीं रखने चाहिए (अनुच्छेद के अंत का प्रश्न): उनमें उपस्थित अम्ल धातु से अभिक्रिया कर सकते हैं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2.2 With Metal Carbonates and Hydrogencarbonates (Activity 2.5)",
+      "text_hi": "2.2 धातु कार्बोनेट और हाइड्रोजनकार्बोनेट के साथ (गतिविधि 2.5)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metal carbonate / Metal hydrogencarbonate + Acid → Salt + Carbon dioxide + Water. In Activity 2.5, about 0.5 g Na2CO3 (test tube A) and about 0.5 g NaHCO3 (test tube B) are treated with about 2 mL dilute HCl; the gas evolved is passed through lime water.",
+      "text_hi": "धातु कार्बोनेट / धातु हाइड्रोजनकार्बोनेट + अम्ल → लवण + कार्बन डाइऑक्साइड + जल। गतिविधि 2.5 में लगभग 0.5 g Na2CO3 (परखनली A) और लगभग 0.5 g NaHCO3 (परखनली B) पर लगभग 2 mL तनु HCl डाला जाता है; निकली गैस को चूने के पानी में प्रवाहित किया जाता है।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Equations from Activity 2.5",
+      "caption_hi": "गतिविधि 2.5 के समीकरण",
+      "headers": [
+        "Reaction",
+        "Equation"
+      ],
+      "headers_hi": [
+        "अभिक्रिया",
+        "समीकरण"
+      ],
+      "rows": [
+        [
+          "Test tube A",
+          "Na2CO3(s) + 2HCl(aq) → 2NaCl(aq) + H2O(l) + CO2(g)"
+        ],
+        [
+          "Test tube B",
+          "NaHCO3(s) + HCl(aq) → NaCl(aq) + H2O(l) + CO2(g)"
+        ],
+        [
+          "CO2 through lime water",
+          "Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l) (white precipitate)"
+        ],
+        [
+          "Excess CO2",
+          "CaCO3(s) + H2O(l) + CO2(g) → Ca(HCO3)2(aq) (soluble in water)"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "परखनली A",
+          "Na2CO3(s) + 2HCl(aq) → 2NaCl(aq) + H2O(l) + CO2(g)"
+        ],
+        [
+          "परखनली B",
+          "NaHCO3(s) + HCl(aq) → NaCl(aq) + H2O(l) + CO2(g)"
+        ],
+        [
+          "CO2 का चूने के पानी में प्रवाह",
+          "Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l) (सफ़ेद अवक्षेप)"
+        ],
+        [
+          "CO2 आधिक्य में",
+          "CaCO3(s) + H2O(l) + CO2(g) → Ca(HCO3)2(aq) (जल में विलेय)"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "CO2 test: turns lime water milky (white precipitate of CaCO3).",
+        "Trap / Exam Alert: With EXCESS CO2 the milkiness disappears because soluble calcium hydrogencarbonate Ca(HCO3)2 forms.",
+        "Limestone, chalk and marble are different forms of calcium carbonate.",
+        "Trap / Exam Alert: Crushed egg-shells (CaCO3) with HCl give CO2 that turns lime water milky (Exercise Q2: answer HCl)."
+      ],
+      "items_hi": [
+        "CO2 परीक्षण: चूने का पानी दूधिया हो जाता है (CaCO3 का सफ़ेद अवक्षेप)।",
+        "जाल / परीक्षा चेतावनी: CO2 आधिक्य में प्रवाहित करने पर दूधियापन समाप्त हो जाता है क्योंकि विलेय कैल्सियम हाइड्रोजनकार्बोनेट Ca(HCO3)2 बनता है।",
+        "चूना पत्थर, चॉक और संगमरमर कैल्सियम कार्बोनेट के विभिन्न रूप हैं।",
+        "जाल / परीक्षा चेतावनी: कुटे अंडे के छिलके (CaCO3) HCl से अभिक्रिया करके CO2 देते हैं जो चूने के पानी को दूधिया करती है (अभ्यास प्रश्न 2: उत्तर HCl)।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2.3 Acid + Base: Neutralisation (Activity 2.6)",
+      "text_hi": "2.3 अम्ल + क्षारक: उदासीनीकरण (गतिविधि 2.6)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base + Acid → Salt + Water. Example: NaOH(aq) + HCl(aq) → NaCl(aq) + H2O(l). In Activity 2.6, about 2 mL dilute NaOH with two drops of phenolphthalein is pink; adding dilute HCl drop by drop removes the pink colour; adding a few more drops of NaOH brings the pink colour back.",
+      "text_hi": "क्षारक + अम्ल → लवण + जल। उदाहरण: NaOH(aq) + HCl(aq) → NaCl(aq) + H2O(l)। गतिविधि 2.6 में लगभग 2 mL तनु NaOH में फिनॉल्फ्थेलिन की दो बूँदें डालने पर गुलाबी रंग आता है; तनु HCl बूँद-बूँद डालने पर गुलाबी रंग समाप्त हो जाता है; NaOH की कुछ और बूँदें डालने पर गुलाबी रंग फिर लौट आता है।",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2.4 Metal Oxides and Non-metal Oxides (Activity 2.7)",
+      "text_hi": "2.4 धातु ऑक्साइड और अधातु ऑक्साइड (गतिविधि 2.7)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Metal oxide + Acid → Salt + Water.",
+        "Activity 2.7: copper oxide + dilute HCl (added slowly with stirring): copper oxide dissolves and the solution becomes blue-green due to copper(II) chloride (CuCl2).",
+        "Metallic oxides are basic oxides (they react with acids like bases do).",
+        "Non-metallic oxides are acidic in nature: CO2 reacts with the base Ca(OH)2 to give a salt and water.",
+        "Trap / Exam Alert: Basic oxides = metallic oxides; acidic oxides = non-metallic oxides (as per this chapter)."
+      ],
+      "items_hi": [
+        "धातु ऑक्साइड + अम्ल → लवण + जल।",
+        "गतिविधि 2.7: कॉपर ऑक्साइड + तनु HCl (धीरे-धीरे हिलाते हुए): कॉपर ऑक्साइड घुल जाता है और कॉपर(II) क्लोराइड (CuCl2) बनने से घोल नीला-हरा हो जाता है।",
+        "धातु ऑक्साइड क्षारकीय ऑक्साइड हैं (ये अम्लों से क्षारकों की भाँति अभिक्रिया करते हैं)।",
+        "अधातु ऑक्साइड अम्लीय प्रकृति के होते हैं: CO2, क्षारक Ca(OH)2 से अभिक्रिया करके लवण और जल देती है।",
+        "जाल / परीक्षा चेतावनी: क्षारकीय ऑक्साइड = धातु ऑक्साइड; अम्लीय ऑक्साइड = अधातु ऑक्साइड (इस अध्याय के अनुसार)।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Summary of general reactions",
+      "caption_hi": "सामान्य अभिक्रियाओं का सारांश",
+      "headers": [
+        "Reactants",
+        "Products",
+        "Key observation / test"
+      ],
+      "headers_hi": [
+        "अभिकारक",
+        "उत्पाद",
+        "मुख्य प्रेक्षण / परीक्षण"
+      ],
+      "rows": [
+        [
+          "Acid + Metal",
+          "Salt + H2",
+          "Pop sound with burning candle"
+        ],
+        [
+          "Base + Metal (e.g. NaOH + Zn, warmed)",
+          "Salt (e.g. Na2ZnO2) + H2",
+          "Not possible with all metals"
+        ],
+        [
+          "Acid + Metal carbonate/hydrogencarbonate",
+          "Salt + CO2 + H2O",
+          "Lime water turns milky"
+        ],
+        [
+          "Acid + Base",
+          "Salt + H2O",
+          "Phenolphthalein pink disappears"
+        ],
+        [
+          "Acid + Metal oxide",
+          "Salt + H2O",
+          "CuO: solution becomes blue-green"
+        ],
+        [
+          "Base + Non-metal oxide",
+          "Salt + H2O",
+          "Ca(OH)2 + CO2 gives CaCO3"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "अम्ल + धातु",
+          "लवण + H2",
+          "जलती मोमबत्ती से 'पॉप' ध्वनि"
+        ],
+        [
+          "क्षारक + धातु (जैसे NaOH + Zn, गर्म करने पर)",
+          "लवण (जैसे Na2ZnO2) + H2",
+          "सभी धातुओं के साथ संभव नहीं"
+        ],
+        [
+          "अम्ल + धातु कार्बोनेट/हाइड्रोजनकार्बोनेट",
+          "लवण + CO2 + H2O",
+          "चूने का पानी दूधिया"
+        ],
+        [
+          "अम्ल + क्षारक",
+          "लवण + H2O",
+          "फिनॉल्फ्थेलिन का गुलाबी रंग समाप्त"
+        ],
+        [
+          "अम्ल + धातु ऑक्साइड",
+          "लवण + H2O",
+          "CuO: घोल नीला-हरा"
+        ],
+        [
+          "क्षारक + अधातु ऑक्साइड",
+          "लवण + H2O",
+          "Ca(OH)2 + CO2 से CaCO3"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. What Do All Acids and Bases Have in Common?",
+      "text_hi": "3. सभी अम्लों और क्षारकों में क्या समान है?"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 2.8: a bulb glows with dilute HCl and dilute H2SO4 (a 6 volt battery, nails on a cork in a 100 mL beaker). Glucose and alcohol solutions do NOT make the bulb glow, so they do not conduct electricity.",
+        "Current in acid solution is carried by ions. Acids contain H+ as cation, with anions such as Cl- (HCl), NO3- (HNO3), SO4 2- (H2SO4), CH3COO- (CH3COOH).",
+        "Acids produce H+(aq) ions in solution, responsible for acidic properties.",
+        "Trap / Exam Alert: All acids contain hydrogen, but not all hydrogen-containing compounds are acids (glucose, alcohol).",
+        "Activity 2.9 (HCl gas): solid NaCl (about 1 g) + concentrated H2SO4 gives HCl gas. Dry HCl gas does not change dry blue litmus; the moist (wet) litmus changes colour. So H+ ions in HCl are produced only in the presence of water.",
+        "HCl + H2O → H3O+ + Cl-. Hydrogen ions cannot exist alone; they exist as H+(aq) or hydronium ion H3O+ (H+ + H2O → H3O+).",
+        "If the climate is very humid, a guard (drying) tube containing calcium chloride is used to dry the HCl gas.",
+        "Bases give OH-(aq) in water: NaOH(s) → Na+(aq) + OH-(aq); KOH(s) → K+(aq) + OH-(aq); Mg(OH)2(s) → Mg2+(aq) + 2OH-(aq).",
+        "Alkali = a base that dissolves in water (soapy to touch, bitter, corrosive). All alkalis are bases but all bases are not alkalis.",
+        "Neutralisation in ionic form: H+(aq) + OH-(aq) → H2O(l).",
+        "Trap / Exam Alert: Of the bases in Table 2.1, Mg(OH)2 is a base that is only sparingly soluble; the chapter only states the definition and asks which are alkalis. Do not call every base an alkali."
+      ],
+      "items_hi": [
+        "गतिविधि 2.8: तनु HCl और तनु H2SO4 के साथ बल्ब जलता है (6 वोल्ट बैटरी, कॉर्क पर कीलें, 100 mL बीकर)। ग्लूकोज़ और ऐल्कोहल के घोल से बल्ब नहीं जलता, अर्थात वे विद्युत चालन नहीं करते।",
+        "अम्ल के घोल में धारा आयनों द्वारा प्रवाहित होती है। अम्लों में धनायन H+ होता है और ऋणायन जैसे Cl- (HCl), NO3- (HNO3), SO4 2- (H2SO4), CH3COO- (CH3COOH)।",
+        "अम्ल विलयन में H+(aq) आयन उत्पन्न करते हैं, जो अम्लीय गुणों के लिए उत्तरदायी हैं।",
+        "जाल / परीक्षा चेतावनी: सभी अम्लों में हाइड्रोजन होता है, पर हाइड्रोजन वाले सभी यौगिक अम्ल नहीं होते (ग्लूकोज़, ऐल्कोहल)।",
+        "गतिविधि 2.9 (HCl गैस): ठोस NaCl (लगभग 1 g) + सांद्र H2SO4 से HCl गैस बनती है। शुष्क HCl गैस शुष्क नीले लिटमस का रंग नहीं बदलती; नम (गीला) लिटमस का रंग बदलता है। अतः HCl में H+ आयन केवल जल की उपस्थिति में बनते हैं।",
+        "HCl + H2O → H3O+ + Cl-। हाइड्रोजन आयन अकेले नहीं रह सकते; वे H+(aq) या हाइड्रोनियम आयन H3O+ के रूप में रहते हैं (H+ + H2O → H3O+)।",
+        "यदि जलवायु बहुत आर्द्र हो तो HCl गैस को सुखाने के लिए कैल्सियम क्लोराइड वाली गार्ड (शुष्कन) नली से गुज़ारा जाता है।",
+        "क्षारक जल में OH-(aq) देते हैं: NaOH(s) → Na+(aq) + OH-(aq); KOH(s) → K+(aq) + OH-(aq); Mg(OH)2(s) → Mg2+(aq) + 2OH-(aq)।",
+        "क्षार (Alkali) = जल में घुलने वाला क्षारक (छूने में साबुन जैसा, कड़वा, संक्षारक)। सभी क्षार क्षारक हैं पर सभी क्षारक क्षार नहीं।",
+        "आयनिक रूप में उदासीनीकरण: H+(aq) + OH-(aq) → H2O(l)।",
+        "जाल / परीक्षा चेतावनी: Table 2.1 के क्षारकों में Mg(OH)2 जल में अल्प विलेय क्षारक है; अध्याय केवल परिभाषा देकर पूछता है कि कौन-से क्षार हैं। हर क्षारक को क्षार न कहें।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Dilution and Heat",
+      "text_hi": "4. तनुकरण और ऊष्मा"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 2.10: dissolving concentrated H2SO4 (a few drops in 10 mL water) or NaOH pellets in water makes the beaker base warm: the process is highly exothermic.",
+        "Rule: ALWAYS add acid slowly to water with constant stirring. If water is added to concentrated acid, the heat generated may cause the mixture to splash out and cause burns; the glass container may also break due to excessive local heating.",
+        "Care is needed with concentrated nitric acid and sulphuric acid. A warning sign is shown on cans of concentrated H2SO4 and bottles of NaOH pellets.",
+        "Dilution: mixing an acid or base with water decreases the concentration of ions (H3O+/OH-) per unit volume.",
+        "Trap / Exam Alert: Diluting an acid DECREASES H3O+ concentration (pH rises towards 7)."
+      ],
+      "items_hi": [
+        "गतिविधि 2.10: सांद्र H2SO4 (10 mL जल में कुछ बूँदें) या NaOH की गोलियाँ जल में घोलने पर बीकर का आधार गर्म हो जाता है: प्रक्रिया अत्यधिक ऊष्माक्षेपी है।",
+        "नियम: अम्ल को सदैव धीरे-धीरे जल में लगातार हिलाते हुए मिलाएँ। सांद्र अम्ल में जल मिलाने पर उत्पन्न ऊष्मा से मिश्रण छलककर जलन पैदा कर सकता है; अत्यधिक स्थानीय ऊष्मा से काँच का पात्र टूट भी सकता है।",
+        "सांद्र नाइट्रिक अम्ल और सल्फ्यूरिक अम्ल मिलाते समय सावधानी आवश्यक है। सांद्र H2SO4 के डिब्बे और NaOH की गोलियों की बोतल पर चेतावनी चिह्न होता है।",
+        "तनुकरण: अम्ल या क्षारक को जल में मिलाने से प्रति इकाई आयतन आयनों (H3O+/OH-) की सांद्रता घट जाती है।",
+        "जाल / परीक्षा चेतावनी: अम्ल का तनुकरण H3O+ सांद्रता को घटाता है (pH 7 की ओर बढ़ता है)।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Strength of Acids and Bases: pH Scale",
+      "text_hi": "5. अम्लों और क्षारकों की प्रबलता: pH स्केल"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Universal indicator = a mixture of several indicators; shows different colours at different H+ concentrations. pH paper is impregnated with universal indicator.",
+        "pH: the 'p' stands for 'potenz' (German), meaning power. Range generally 0 (very acidic) to 14 (very alkaline).",
+        "Higher the hydronium ion concentration, lower the pH. Neutral pH = 7; acidic < 7; basic > 7. Increase in pH from 7 to 14 means increasing OH- concentration.",
+        "Strength depends on the number of H+ or OH- ions produced. Strong acid gives more H+ (HCl, 1 molar); weak acid gives fewer H+ (acetic acid, same concentration). Weak and strong bases are defined similarly.",
+        "Trap / Exam Alert: Strength (strong/weak) is about ions produced, whereas concentration (dilute/concentrated) is about amount of acid or base per volume; do not mix them up.",
+        "Trap / Exam Alert: Solution A (pH 6) has MORE H+ than B (pH 8); A is acidic (weakly) and B is basic (weakly)."
+      ],
+      "items_hi": [
+        "सार्वत्रिक सूचक (Universal indicator) = कई सूचकों का मिश्रण; विभिन्न H+ सांद्रता पर भिन्न रंग दिखाता है। pH पेपर सार्वत्रिक सूचक से भीगा होता है।",
+        "pH: 'p' जर्मन शब्द 'potenz' का द्योतक है, जिसका अर्थ शक्ति (power) है। सामान्यतः सीमा 0 (अति अम्लीय) से 14 (अति क्षारीय)।",
+        "हाइड्रोनियम आयन सांद्रता जितनी अधिक, pH उतना कम। उदासीन pH = 7; अम्लीय < 7; क्षारकीय > 7। pH 7 से 14 बढ़ने का अर्थ OH- सांद्रता बढ़ना है।",
+        "प्रबलता उत्पन्न H+ या OH- आयनों की संख्या पर निर्भर है। प्रबल अम्ल अधिक H+ देता है (HCl, 1 मोलर); दुर्बल अम्ल कम H+ देता है (ऐसीटिक अम्ल, समान सांद्रता)। दुर्बल और प्रबल क्षारक इसी प्रकार परिभाषित होते हैं।",
+        "जाल / परीक्षा चेतावनी: प्रबलता (strong/weak) उत्पन्न आयनों से संबंधित है, जबकि सांद्रता (dilute/concentrated) प्रति आयतन अम्ल/क्षारक की मात्रा है; दोनों को न मिलाएँ।",
+        "जाल / परीक्षा चेतावनी: घोल A (pH 6) में B (pH 8) से अधिक H+ है; A (दुर्बल) अम्लीय और B (दुर्बल) क्षारकीय है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Approximate pH values given in the chapter",
+      "caption_hi": "अध्याय में दिए गए लगभग pH मान",
+      "headers": [
+        "Substance",
+        "pH / limit"
+      ],
+      "headers_hi": [
+        "पदार्थ",
+        "pH / सीमा"
+      ],
+      "rows": [
+        [
+          "Gastric juice",
+          "about 1.2"
+        ],
+        [
+          "Lemon juice",
+          "about 2.2"
+        ],
+        [
+          "Pure water",
+          "7 (neutral)"
+        ],
+        [
+          "Blood",
+          "7.4"
+        ],
+        [
+          "Milk of magnesia",
+          "10"
+        ],
+        [
+          "Sodium hydroxide solution",
+          "about 14"
+        ],
+        [
+          "Acid rain",
+          "pH of rain water < 5.6"
+        ],
+        [
+          "Body working range",
+          "7.0 to 7.8"
+        ],
+        [
+          "Tooth decay begins",
+          "pH in mouth lower than 5.5"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "जठर रस",
+          "लगभग 1.2"
+        ],
+        [
+          "नींबू का रस",
+          "लगभग 2.2"
+        ],
+        [
+          "शुद्ध जल",
+          "7 (उदासीन)"
+        ],
+        [
+          "रक्त",
+          "7.4"
+        ],
+        [
+          "मिल्क ऑफ़ मैग्नेशिया",
+          "10"
+        ],
+        [
+          "सोडियम हाइड्रॉक्साइड घोल",
+          "लगभग 14"
+        ],
+        [
+          "अम्लीय वर्षा",
+          "वर्षा जल का pH < 5.6"
+        ],
+        [
+          "शरीर की कार्य-सीमा",
+          "7.0 से 7.8"
+        ],
+        [
+          "दाँतों का क्षय शुरू",
+          "मुँह का pH 5.5 से कम"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Importance of pH in Everyday Life",
+      "text_hi": "6. दैनिक जीवन में pH का महत्व"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Living organisms survive only in a narrow pH range. Acid rain (pH < 5.6) lowers river water pH and makes survival of aquatic life difficult.",
+        "Soil pH: plants need a specific pH range (Activity 2.12: 2 g soil + 5 mL water, shake, filter, test filtrate with universal indicator paper).",
+        "Digestive system: the stomach produces hydrochloric acid, which helps digestion without harming the stomach. In indigestion excess acid causes pain and irritation; antacids (bases) neutralise it. Magnesium hydroxide (milk of magnesia) is a mild base used as antacid.",
+        "Tooth decay: starts when mouth pH is lower than 5.5. Tooth enamel is calcium hydroxyapatite (a crystalline form of calcium phosphate), the hardest substance in the body; it does not dissolve in water but is corroded below pH 5.5. Bacteria produce acids by degrading sugar and food particles. Prevention: clean the mouth after eating; toothpastes are generally basic and neutralise excess acid.",
+        "Bee sting leaves an acid; mild base such as baking soda on the area gives relief. Nettle sting hair injects methanoic acid; traditional remedy is rubbing with leaf of the dock plant (which is therefore basic in nature, as it neutralises the acid).",
+        "Venus: the atmosphere has thick white and yellowish clouds of sulphuric acid.",
+        "Trap / Exam Alert: Enamel = calcium hydroxyapatite; critical pH is 5.5 for teeth but 5.6 for acid rain. Blood pH is 7.4 while the body works in 7.0 to 7.8.",
+        "Trap / Exam Alert: The acid in nettle and ant sting = methanoic acid (formic acid)."
+      ],
+      "items_hi": [
+        "जीवित जीव केवल सीमित pH परिसर में जीवित रह सकते हैं। अम्लीय वर्षा (pH < 5.6) नदी के जल का pH घटाती है और जलीय जीवों का जीवित रहना कठिन हो जाता है।",
+        "मृदा pH: पौधों को विशिष्ट pH परिसर चाहिए (गतिविधि 2.12: 2 g मिट्टी + 5 mL जल, हिलाएँ, छानें, छनित को सार्वत्रिक सूचक पेपर से परखें)।",
+        "पाचन तंत्र: आमाशय हाइड्रोक्लोरिक अम्ल बनाता है जो आमाशय को हानि पहुँचाए बिना पाचन में सहायक है। अपच में अधिक अम्ल से दर्द और जलन होती है; एंटैसिड (क्षारक) उसे उदासीन करते हैं। मैग्नीशियम हाइड्रॉक्साइड (मिल्क ऑफ़ मैग्नेशिया) हल्का क्षारक है जो एंटैसिड में प्रयुक्त होता है।",
+        "दाँतों का क्षय: मुँह का pH 5.5 से कम होने पर शुरू होता है। दाँत का इनेमल कैल्सियम हाइड्रॉक्सीएपेटाइट (कैल्सियम फॉस्फेट का क्रिस्टलीय रूप) है, जो शरीर का सबसे कठोर पदार्थ है; यह जल में नहीं घुलता पर pH 5.5 से कम पर संक्षारित होता है। मुँह के जीवाणु शर्करा और भोजन कणों के अपघटन से अम्ल बनाते हैं। रोकथाम: भोजन के बाद मुँह साफ़ करें; टूथपेस्ट प्रायः क्षारकीय होते हैं और अतिरिक्त अम्ल को उदासीन करते हैं।",
+        "मधुमक्खी के डंक से अम्ल निकलता है; डंक की जगह बेकिंग सोडा जैसा हल्का क्षारक लगाने से राहत मिलती है। बिच्छू बूटी (nettle) के डंक वाले बाल मेथेनोइक अम्ल छोड़ते हैं; पारंपरिक उपचार डॉक (dock) पौधे की पत्ती रगड़ना है (अतः यह क्षारकीय प्रकृति की है, क्योंकि अम्ल को उदासीन करती है)।",
+        "शुक्र (Venus): वायुमंडल में सल्फ्यूरिक अम्ल के घने सफ़ेद और पीले बादल हैं।",
+        "जाल / परीक्षा चेतावनी: इनेमल = कैल्सियम हाइड्रॉक्सीएपेटाइट; दाँतों के लिए क्रांतिक pH 5.5 है जबकि अम्लीय वर्षा के लिए 5.6। रक्त का pH 7.4 है जबकि शरीर 7.0 से 7.8 में कार्य करता है।",
+        "जाल / परीक्षा चेतावनी: बिच्छू बूटी और चींटी के डंक का अम्ल = मेथेनोइक अम्ल (फॉर्मिक अम्ल)।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Table 2.3: Some naturally occurring acids",
+      "caption_hi": "सारणी 2.3: कुछ प्राकृतिक अम्ल",
+      "headers": [
+        "Natural source",
+        "Acid"
+      ],
+      "headers_hi": [
+        "प्राकृतिक स्रोत",
+        "अम्ल"
+      ],
+      "rows": [
+        [
+          "Vinegar",
+          "Acetic acid"
+        ],
+        [
+          "Orange",
+          "Citric acid"
+        ],
+        [
+          "Tamarind",
+          "Tartaric acid"
+        ],
+        [
+          "Tomato",
+          "Oxalic acid"
+        ],
+        [
+          "Sour milk (Curd)",
+          "Lactic acid"
+        ],
+        [
+          "Lemon",
+          "Citric acid"
+        ],
+        [
+          "Ant sting",
+          "Methanoic acid"
+        ],
+        [
+          "Nettle sting",
+          "Methanoic acid"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "सिरका",
+          "ऐसीटिक अम्ल"
+        ],
+        [
+          "संतरा",
+          "साइट्रिक अम्ल"
+        ],
+        [
+          "इमली",
+          "टार्टरिक अम्ल"
+        ],
+        [
+          "टमाटर",
+          "ऑक्सैलिक अम्ल"
+        ],
+        [
+          "खट्टा दूध (दही)",
+          "लैक्टिक अम्ल"
+        ],
+        [
+          "नींबू",
+          "साइट्रिक अम्ल"
+        ],
+        [
+          "चींटी का डंक",
+          "मेथेनोइक अम्ल"
+        ],
+        [
+          "बिच्छू बूटी का डंक",
+          "मेथेनोइक अम्ल"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. More About Salts",
+      "text_hi": "7. लवणों के बारे में और जानकारी"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Salt family: salts with the same positive or negative radical belong to a family. NaCl and Na2SO4 = sodium salts; NaCl and KCl = chloride salts.",
+        "pH of salts: salt of strong acid + strong base = neutral (pH 7); strong acid + weak base = acidic (pH < 7); strong base + weak acid = basic (pH > 7).",
+        "Activity 2.14 salts tested: sodium chloride, potassium nitrate, aluminium chloride, zinc sulphate, copper sulphate, sodium acetate, sodium carbonate, sodium hydrogencarbonate (distilled water only for solubility check).",
+        "Common salt (NaCl) is formed from HCl and NaOH and is neutral. Rock salt: large crystals, often brown due to impurities, formed when seas of bygone ages dried up; mined like coal. Seawater contains many dissolved salts. Dandi March of Mahatma Gandhi: NaCl was an important symbol of the freedom struggle.",
+        "Trap / Exam Alert: NaHCO3 is a mild non-corrosive basic salt (so it neutralises acids); Na2CO3 and washing soda are also basic salts.",
+        "Trap / Exam Alert: Do not assume all salts are neutral; the nature depends on the parent acid and base."
+      ],
+      "items_hi": [
+        "लवण कुल: समान धनात्मक या ऋणात्मक मूलक वाले लवण एक कुल के होते हैं। NaCl और Na2SO4 = सोडियम लवण; NaCl और KCl = क्लोराइड लवण।",
+        "लवणों का pH: प्रबल अम्ल + प्रबल क्षारक का लवण = उदासीन (pH 7); प्रबल अम्ल + दुर्बल क्षारक = अम्लीय (pH < 7); प्रबल क्षारक + दुर्बल अम्ल = क्षारकीय (pH > 7)।",
+        "गतिविधि 2.14 के लवण: सोडियम क्लोराइड, पोटैशियम नाइट्रेट, ऐलुमिनियम क्लोराइड, ज़िंक सल्फेट, कॉपर सल्फेट, सोडियम ऐसीटेट, सोडियम कार्बोनेट, सोडियम हाइड्रोजनकार्बोनेट (विलेयता जाँच में केवल आसुत जल)।",
+        "खाने का नमक (NaCl) HCl और NaOH से बनता है और उदासीन है। सेंधा नमक (Rock salt): बड़े क्रिस्टल, अशुद्धियों के कारण प्रायः भूरे, प्राचीन समुद्रों के सूखने से बने; कोयले की तरह खनन। समुद्री जल में अनेक लवण घुले होते हैं। महात्मा गांधी की दांडी यात्रा: NaCl स्वतंत्रता संग्राम का महत्वपूर्ण प्रतीक था।",
+        "जाल / परीक्षा चेतावनी: NaHCO3 हल्का, असंक्षारक क्षारकीय लवण है (इसीलिए अम्ल उदासीन करता है); Na2CO3 और धोने का सोडा भी क्षारकीय लवण हैं।",
+        "जाल / परीक्षा चेतावनी: यह न मानें कि सभी लवण उदासीन होते हैं; प्रकृति जनक अम्ल और क्षारक पर निर्भर है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Nature of salt by parent acid and base",
+      "caption_hi": "जनक अम्ल और क्षारक के अनुसार लवण की प्रकृति",
+      "headers": [
+        "Parent acid",
+        "Parent base",
+        "Salt nature",
+        "pH"
+      ],
+      "headers_hi": [
+        "जनक अम्ल",
+        "जनक क्षारक",
+        "लवण की प्रकृति",
+        "pH"
+      ],
+      "rows": [
+        [
+          "Strong",
+          "Strong",
+          "Neutral",
+          "7"
+        ],
+        [
+          "Strong",
+          "Weak",
+          "Acidic",
+          "< 7"
+        ],
+        [
+          "Weak",
+          "Strong",
+          "Basic",
+          "> 7"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "प्रबल",
+          "प्रबल",
+          "उदासीन",
+          "7"
+        ],
+        [
+          "प्रबल",
+          "दुर्बल",
+          "अम्लीय",
+          "< 7"
+        ],
+        [
+          "दुर्बल",
+          "प्रबल",
+          "क्षारकीय",
+          "> 7"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Chemicals from Common Salt",
+      "text_hi": "8. साधारण नमक से प्राप्त रसायन"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "8.1 Sodium Hydroxide: Chlor-alkali Process",
+      "text_hi": "8.1 सोडियम हाइड्रॉक्साइड: क्लोर-क्षार प्रक्रम"
+    },
+    {
+      "type": "paragraph",
+      "text": "Electricity passed through aqueous NaCl (brine): 2NaCl(aq) + 2H2O(l) → 2NaOH(aq) + Cl2(g) + H2(g). Name: 'chlor' for chlorine and 'alkali' for sodium hydroxide. Chlorine is given off at the anode, hydrogen at the cathode, and NaOH solution forms near the cathode.",
+      "text_hi": "जलीय NaCl (ब्राइन) में विद्युत प्रवाहित करने पर: 2NaCl(aq) + 2H2O(l) → 2NaOH(aq) + Cl2(g) + H2(g)। नाम: 'chlor' क्लोरीन के लिए और 'alkali' सोडियम हाइड्रॉक्साइड के लिए। क्लोरीन ऐनोड पर, हाइड्रोजन कैथोड पर निकलती है और NaOH विलयन कैथोड के पास बनता है।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Uses of chlor-alkali products (Figure 2.8)",
+      "caption_hi": "क्लोर-क्षार उत्पादों के उपयोग (चित्र 2.8)",
+      "headers": [
+        "Product",
+        "Uses"
+      ],
+      "headers_hi": [
+        "उत्पाद",
+        "उपयोग"
+      ],
+      "rows": [
+        [
+          "Cl2 (anode)",
+          "Water treatment, swimming pools, PVC, disinfectants, CFCs, pesticides"
+        ],
+        [
+          "H2 (cathode)",
+          "Fuels, margarine, ammonia for fertilisers"
+        ],
+        [
+          "NaOH",
+          "De-greasing metals, soaps and detergents, paper making, artificial fibres"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "Cl2 (ऐनोड)",
+          "जल उपचार, स्विमिंग पूल, PVC, कीटाणुनाशक, CFC, कीटनाशक"
+        ],
+        [
+          "H2 (कैथोड)",
+          "ईंधन, मार्जरीन, उर्वरकों के लिए अमोनिया"
+        ],
+        [
+          "NaOH",
+          "धातुओं की चिकनाई हटाना, साबुन और अपमार्जक, काग़ज़ बनाना, कृत्रिम रेशे"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "8.2 Bleaching Powder",
+      "text_hi": "8.2 विरंजक चूर्ण (Bleaching Powder)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Made by action of chlorine on dry slaked lime Ca(OH)2: 2Ca(OH)2 + 2Cl2 → Ca(ClO)2 + CaCl2 + 2H2O.",
+        "Represented as Ca(ClO)2, though actual composition is quite complex.",
+        "Uses: bleaching cotton and linen in textiles, wood pulp in paper factories, washed clothes in laundry; oxidising agent in many chemical industries; making drinking water germ-free.",
+        "Trap / Exam Alert: The raw material is DRY slaked lime, not quick lime or limestone. Chlorine comes from the chlor-alkali process."
+      ],
+      "items_hi": [
+        "शुष्क बुझे चूने Ca(OH)2 पर क्लोरीन की क्रिया से बनता है: 2Ca(OH)2 + 2Cl2 → Ca(ClO)2 + CaCl2 + 2H2O।",
+        "Ca(ClO)2 से दर्शाया जाता है, यद्यपि वास्तविक संघटन काफ़ी जटिल है।",
+        "उपयोग: वस्त्र उद्योग में सूती और लिनन का विरंजन, काग़ज़ कारख़ानों में लकड़ी की लुगदी का विरंजन, कपड़े धुलाई में विरंजन; अनेक रासायनिक उद्योगों में ऑक्सीकारक; पेयजल को रोगाणुमुक्त करना।",
+        "जाल / परीक्षा चेतावनी: कच्चा माल शुष्क बुझा चूना है, कली का चूना या चूना पत्थर नहीं। क्लोरीन क्लोर-क्षार प्रक्रम से आती है।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "8.3 Baking Soda (NaHCO3)",
+      "text_hi": "8.3 बेकिंग सोडा (NaHCO3)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Chemical name: sodium hydrogencarbonate. Preparation: NaCl + H2O + CO2 + NH3 → NH4Cl + NaHCO3 (ammonium chloride + sodium hydrogencarbonate).",
+        "On heating: 2NaHCO3 → (heat) Na2CO3 + H2O + CO2 (sodium carbonate formed).",
+        "Baking powder = baking soda + tartaric acid (a weak edible acid). With heat or water: NaHCO3 + H+ → CO2 + H2O + sodium salt of acid. The CO2 makes bread or cake rise, soft and spongy.",
+        "Other uses: ingredient in antacids (alkaline, neutralises excess stomach acid); soda-acid fire extinguishers; used in kitchen for crispy pakoras and sometimes for faster cooking.",
+        "Trap / Exam Alert: Baking soda alone vs baking powder: baking powder contains an acid (tartaric acid) too. Heating NaHCO3 gives Na2CO3 (not NaOH)."
+      ],
+      "items_hi": [
+        "रासायनिक नाम: सोडियम हाइड्रोजनकार्बोनेट। निर्माण: NaCl + H2O + CO2 + NH3 → NH4Cl + NaHCO3 (अमोनियम क्लोराइड + सोडियम हाइड्रोजनकार्बोनेट)।",
+        "गर्म करने पर: 2NaHCO3 → (ऊष्मा) Na2CO3 + H2O + CO2 (सोडियम कार्बोनेट बनता है)।",
+        "बेकिंग पाउडर = बेकिंग सोडा + टार्टरिक अम्ल (दुर्बल खाद्य अम्ल)। गर्म करने या जल में मिलाने पर: NaHCO3 + H+ → CO2 + H2O + अम्ल का सोडियम लवण। CO2 से ब्रेड या केक फूलकर मुलायम और स्पंजी बनते हैं।",
+        "अन्य उपयोग: एंटैसिड का घटक (क्षारीय, आमाशय का अतिरिक्त अम्ल उदासीन करता है); सोडा-अम्ल अग्निशामक; रसोई में कुरकुरे पकौड़े बनाने और कभी-कभी जल्दी पकाने के लिए।",
+        "जाल / परीक्षा चेतावनी: केवल बेकिंग सोडा और बेकिंग पाउडर में अंतर: बेकिंग पाउडर में अम्ल (टार्टरिक अम्ल) भी होता है। NaHCO3 गर्म करने पर Na2CO3 देता है (NaOH नहीं)।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "8.4 Washing Soda (Na2CO3.10H2O)",
+      "text_hi": "8.4 धावन सोडा (Na2CO3.10H2O)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Obtained by recrystallisation of sodium carbonate (which is obtained by heating baking soda): Na2CO3 + 10H2O → Na2CO3.10H2O. It is a basic salt.",
+        "Uses: glass, soap and paper industries; manufacture of sodium compounds such as borax; domestic cleaning agent; removing permanent hardness of water.",
+        "Trap / Exam Alert: 10H2O is water of crystallisation; the crystal is NOT 'wet'.",
+        "Trap / Exam Alert: Sodium compound used for softening (permanent) hard water = washing soda (sodium carbonate)."
+      ],
+      "items_hi": [
+        "सोडियम कार्बोनेट (जो बेकिंग सोडा को गर्म करने से मिलता है) के पुनःक्रिस्टलन से प्राप्त: Na2CO3 + 10H2O → Na2CO3.10H2O। यह क्षारकीय लवण है।",
+        "उपयोग: काँच, साबुन और काग़ज़ उद्योग; बोरेक्स जैसे सोडियम यौगिकों का निर्माण; घरेलू सफ़ाई; जल की स्थायी कठोरता दूर करना।",
+        "जाल / परीक्षा चेतावनी: 10H2O क्रिस्टलन जल है; क्रिस्टल 'गीला' नहीं होता।",
+        "जाल / परीक्षा चेतावनी: कठोर जल (स्थायी) को मृदु करने वाला सोडियम यौगिक = धावन सोडा (सोडियम कार्बोनेट)।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Compare: Baking soda vs Washing soda",
+      "caption_hi": "तुलना: बेकिंग सोडा बनाम धावन सोडा",
+      "headers": [
+        "Feature",
+        "Baking soda",
+        "Washing soda"
+      ],
+      "headers_hi": [
+        "विशेषता",
+        "बेकिंग सोडा",
+        "धावन सोडा"
+      ],
+      "rows": [
+        [
+          "Formula",
+          "NaHCO3",
+          "Na2CO3.10H2O"
+        ],
+        [
+          "Nature",
+          "Mild non-corrosive basic salt",
+          "Basic salt"
+        ],
+        [
+          "Source",
+          "From NaCl, H2O, CO2, NH3",
+          "Recrystallisation of Na2CO3 from heating baking soda"
+        ],
+        [
+          "Key uses",
+          "Baking, antacid, soda-acid extinguisher",
+          "Glass, soap, paper, cleaning, removing permanent hardness"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "सूत्र",
+          "NaHCO3",
+          "Na2CO3.10H2O"
+        ],
+        [
+          "प्रकृति",
+          "हल्का असंक्षारक क्षारकीय लवण",
+          "क्षारकीय लवण"
+        ],
+        [
+          "स्रोत",
+          "NaCl, H2O, CO2, NH3 से",
+          "बेकिंग सोडा गर्म करने से मिले Na2CO3 का पुनःक्रिस्टलन"
+        ],
+        [
+          "प्रमुख उपयोग",
+          "बेकिंग, एंटैसिड, सोडा-अम्ल अग्निशामक",
+          "काँच, साबुन, काग़ज़, सफ़ाई, स्थायी कठोरता हटाना"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Water of Crystallisation, Gypsum and Plaster of Paris",
+      "text_hi": "9. क्रिस्टलन जल, जिप्सम और प्लास्टर ऑफ़ पेरिस"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 2.15: heating blue copper sulphate crystals in a dry boiling tube removes water of crystallisation; water droplets appear in the tube and the salt turns white. Adding 2-3 drops of water restores the blue colour.",
+        "Water of crystallisation = fixed number of water molecules present in one formula unit of a salt. Hydrated copper sulphate = CuSO4.5H2O (five water molecules). Gypsum = CaSO4.2H2O (two water molecules).",
+        "Plaster of Paris (calcium sulphate hemihydrate, CaSO4.1/2H2O): formed on heating gypsum at 373 K. White powder; on mixing with water it changes back to gypsum giving a hard solid mass: CaSO4.1/2H2O + 1 1/2 H2O → CaSO4.2H2O.",
+        "Half a water molecule is shown because two formula units of CaSO4 share one molecule of water.",
+        "Uses: doctors use it as plaster to support fractured bones in the right position; making toys, decorative materials and smoothing surfaces.",
+        "Trap / Exam Alert: Plaster of Paris must be stored in a moisture-proof container, otherwise it absorbs moisture and sets into gypsum.",
+        "Trap / Exam Alert: Copper sulphate: hydrated = blue, anhydrous = white. Gypsum (2H2O) vs Plaster of Paris (1/2 H2O) are look-alikes; 1 1/2 H2O is added for conversion back to gypsum."
+      ],
+      "items_hi": [
+        "गतिविधि 2.15: नीले कॉपर सल्फेट क्रिस्टलों को शुष्क ऊष्मण नली में गर्म करने पर क्रिस्टलन जल निकल जाता है; नली में जल की बूँदें दिखती हैं और लवण सफ़ेद हो जाता है। 2-3 बूँद जल डालने पर नीला रंग लौट आता है।",
+        "क्रिस्टलन जल = लवण की एक सूत्र इकाई में उपस्थित जल अणुओं की निश्चित संख्या। हाइड्रेटेड कॉपर सल्फेट = CuSO4.5H2O (पाँच जल अणु)। जिप्सम = CaSO4.2H2O (दो जल अणु)।",
+        "प्लास्टर ऑफ़ पेरिस (कैल्सियम सल्फेट हेमिहाइड्रेट, CaSO4.1/2H2O): जिप्सम को 373 K पर गर्म करने से बनता है। सफ़ेद चूर्ण; जल मिलाने पर पुनः जिप्सम बनकर कठोर ठोस पिंड बनाता है: CaSO4.1/2H2O + 1 1/2 H2O → CaSO4.2H2O।",
+        "आधा जल अणु इसलिए दर्शाया जाता है क्योंकि CaSO4 की दो सूत्र इकाइयाँ एक जल अणु साझा करती हैं।",
+        "उपयोग: डॉक्टर टूटी हड्डियों को सही स्थिति में सहारा देने के लिए प्लास्टर में; खिलौने, सजावटी सामग्री और सतह को चिकना बनाने में।",
+        "जाल / परीक्षा चेतावनी: प्लास्टर ऑफ़ पेरिस को नमीरोधी पात्र में रखना चाहिए, अन्यथा नमी सोखकर जिप्सम बनकर जम जाएगा।",
+        "जाल / परीक्षा चेतावनी: कॉपर सल्फेट: जलयोजित = नीला, निर्जल = सफ़ेद। जिप्सम (2H2O) और प्लास्टर ऑफ़ पेरिस (1/2 H2O) मिलते-जुलते हैं; पुनः जिप्सम बनने में 1 1/2 H2O जुड़ता है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Hydrated salts in the chapter",
+      "caption_hi": "अध्याय में हाइड्रेटेड लवण",
+      "headers": [
+        "Compound",
+        "Formula",
+        "Water of crystallisation"
+      ],
+      "headers_hi": [
+        "यौगिक",
+        "सूत्र",
+        "क्रिस्टलन जल"
+      ],
+      "rows": [
+        [
+          "Washing soda",
+          "Na2CO3.10H2O",
+          "10"
+        ],
+        [
+          "Blue vitriol (copper sulphate, hydrated)",
+          "CuSO4.5H2O",
+          "5"
+        ],
+        [
+          "Gypsum",
+          "CaSO4.2H2O",
+          "2"
+        ],
+        [
+          "Plaster of Paris",
+          "CaSO4.1/2H2O",
+          "1/2"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "धावन सोडा",
+          "Na2CO3.10H2O",
+          "10"
+        ],
+        [
+          "कॉपर सल्फेट (जलयोजित)",
+          "CuSO4.5H2O",
+          "5"
+        ],
+        [
+          "जिप्सम",
+          "CaSO4.2H2O",
+          "2"
+        ],
+        [
+          "प्लास्टर ऑफ़ पेरिस",
+          "CaSO4.1/2H2O",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Activities in the Group Activity",
+      "text_hi": "10. समूह गतिविधि"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Own indicator: crush beetroot in a mortar, add water, filter; test 2 mL each of lemon juice solution, soda-water, vinegar and baking soda solution (tubes A, B, C, D) with 2-3 drops of extract. Red cabbage extracts and petals of Petunia, Hydrangea and Geranium also serve.",
+        "Soda-acid fire extinguisher: 20 mL NaHCO3 solution in a wash-bottle with an ignition tube of dilute H2SO4 suspended inside; tilt the bottle so acid mixes; CO2 discharge from nozzle extinguishes a burning candle.",
+        "Trap / Exam Alert: The extinguisher works because acid + metal hydrogencarbonate releases CO2."
+      ],
+      "items_hi": [
+        "अपना सूचक: चुकंदर को ओखली में कुचलें, जल मिलाएँ, छानें; नींबू रस घोल, सोडा-वाटर, सिरका और बेकिंग सोडा घोल (परखनली A, B, C, D) के 2 mL में सूचक की 2-3 बूँदें डालकर परखें। लाल पत्तागोभी के निष्कर्ष तथा Petunia, Hydrangea और Geranium की पंखुड़ियाँ भी प्रयुक्त हो सकती हैं।",
+        "सोडा-अम्ल अग्निशामक: वॉश-बोतल में 20 mL NaHCO3 घोल, अंदर तनु H2SO4 वाली इग्निशन ट्यूब लटकी हो; बोतल झुकाकर अम्ल मिलाएँ; नोज़ल से निकली CO2 जलती मोमबत्ती बुझा देती है।",
+        "जाल / परीक्षा चेतावनी: अग्निशामक इसलिए काम करता है क्योंकि अम्ल + धातु हाइड्रोजनकार्बोनेट से CO2 निकलती है।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "11. Exercise Quick Answers and Traps",
+      "text_hi": "11. अभ्यास प्रश्नों के त्वरित उत्तर और जाल"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Key answers derivable from the chapter",
+      "caption_hi": "अध्याय से निकाले जा सकने वाले मुख्य उत्तर",
+      "headers": [
+        "Question",
+        "Answer / Reasoning"
+      ],
+      "headers_hi": [
+        "प्रश्न",
+        "उत्तर / तर्क"
+      ],
+      "rows": [
+        [
+          "Solution turns red litmus blue: pH likely",
+          "10 (basic, pH > 7)"
+        ],
+        [
+          "Solution + egg-shell gives gas turning lime water milky",
+          "HCl"
+        ],
+        [
+          "10 mL NaOH neutralised by 8 mL HCl; for 20 mL NaOH",
+          "16 mL HCl (proportional)"
+        ],
+        [
+          "Medicine for indigestion",
+          "Antacid"
+        ],
+        [
+          "Dilute H2SO4 + Zn",
+          "Zn + H2SO4 → ZnSO4 + H2"
+        ],
+        [
+          "Dilute HCl + Mg ribbon",
+          "Mg + 2HCl → MgCl2 + H2"
+        ],
+        [
+          "Dilute H2SO4 + Al powder",
+          "2Al + 3H2SO4 → Al2(SO4)3 + 3H2"
+        ],
+        [
+          "Dilute HCl + Fe filings",
+          "Fe + 2HCl → FeCl2 + H2"
+        ],
+        [
+          "Common name of Ca(ClO)2",
+          "Bleaching powder"
+        ],
+        [
+          "Substance + chlorine gives bleaching powder",
+          "Dry slaked lime, Ca(OH)2"
+        ],
+        [
+          "Sodium compound softening hard water",
+          "Washing soda (Na2CO3)"
+        ],
+        [
+          "Heating NaHCO3",
+          "2NaHCO3 → Na2CO3 + H2O + CO2"
+        ],
+        [
+          "PoP + water",
+          "CaSO4.1/2H2O + 1 1/2 H2O → CaSO4.2H2O"
+        ],
+        [
+          "pH 4, 1, 11, 7, 9 for A, B, C, D, E",
+          "Neutral: D; strongly alkaline: C; strongly acidic: B; weakly acidic: A; weakly alkaline: E"
+        ],
+        [
+          "Increasing order of H+ concentration (A to E)",
+          "C (11) < E (9) < D (7) < A (4) < B (1)"
+        ],
+        [
+          "Mg ribbon + HCl vs acetic acid (same amount and concentration)",
+          "More vigorous fizzing in test tube A (HCl) since HCl is a strong acid giving more H+ ions"
+        ],
+        [
+          "Fresh milk pH 6 turning to curd",
+          "pH decreases (becomes more acidic) as lactic acid forms"
+        ],
+        [
+          "Milkman adds baking soda to milk",
+          "Shifts pH from 6 to slightly alkaline; milk then takes longer to set as curd because the acid formed first must neutralise the base"
+        ],
+        [
+          "Why distilled water does not conduct but rain water does",
+          "Rain water contains dissolved acidic substances (ions); the chapter's basis is that ions carry current"
+        ],
+        [
+          "Dry HCl gas shows no acidic behaviour",
+          "H+ ions form only in the presence of water"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "लाल लिटमस को नीला करने वाले घोल का संभावित pH",
+          "10 (क्षारकीय, pH > 7)"
+        ],
+        [
+          "अंडे के छिलके के साथ गैस जो चूने के पानी को दूधिया करे",
+          "HCl"
+        ],
+        [
+          "10 mL NaOH उदासीन करने के लिए 8 mL HCl; 20 mL NaOH के लिए",
+          "16 mL HCl (अनुपात में)"
+        ],
+        [
+          "अपच की औषधि",
+          "एंटैसिड"
+        ],
+        [
+          "तनु H2SO4 + Zn",
+          "Zn + H2SO4 → ZnSO4 + H2"
+        ],
+        [
+          "तनु HCl + Mg फीता",
+          "Mg + 2HCl → MgCl2 + H2"
+        ],
+        [
+          "तनु H2SO4 + Al चूर्ण",
+          "2Al + 3H2SO4 → Al2(SO4)3 + 3H2"
+        ],
+        [
+          "तनु HCl + Fe चूर्ण",
+          "Fe + 2HCl → FeCl2 + H2"
+        ],
+        [
+          "Ca(ClO)2 का सामान्य नाम",
+          "विरंजक चूर्ण"
+        ],
+        [
+          "क्लोरीन के साथ विरंजक चूर्ण देने वाला पदार्थ",
+          "शुष्क बुझा चूना, Ca(OH)2"
+        ],
+        [
+          "कठोर जल को मृदु करने वाला सोडियम यौगिक",
+          "धावन सोडा (Na2CO3)"
+        ],
+        [
+          "NaHCO3 को गर्म करना",
+          "2NaHCO3 → Na2CO3 + H2O + CO2"
+        ],
+        [
+          "PoP + जल",
+          "CaSO4.1/2H2O + 1 1/2 H2O → CaSO4.2H2O"
+        ],
+        [
+          "A, B, C, D, E के pH 4, 1, 11, 7, 9",
+          "उदासीन: D; प्रबल क्षारीय: C; प्रबल अम्लीय: B; दुर्बल अम्लीय: A; दुर्बल क्षारीय: E"
+        ],
+        [
+          "H+ सांद्रता का बढ़ता क्रम",
+          "C (11) < E (9) < D (7) < A (4) < B (1)"
+        ],
+        [
+          "Mg फीता + HCl बनाम ऐसीटिक अम्ल (समान मात्रा व सांद्रता)",
+          "परखनली A (HCl) में अधिक तेज़ झाग, क्योंकि HCl प्रबल अम्ल है और अधिक H+ देता है"
+        ],
+        [
+          "ताज़े दूध (pH 6) का दही बनना",
+          "pH घटता है (अधिक अम्लीय) क्योंकि लैक्टिक अम्ल बनता है"
+        ],
+        [
+          "दूधवाला दूध में बेकिंग सोडा मिलाता है",
+          "pH 6 से हल्का क्षारीय हो जाता है; दही देर से जमता है क्योंकि पहले बनने वाले अम्ल को क्षारक उदासीन करता है"
+        ],
+        [
+          "आसुत जल विद्युत चालन क्यों नहीं करता पर वर्षा जल करता है",
+          "वर्षा जल में घुले अम्लीय पदार्थ (आयन) होते हैं; आयन ही धारा वहन करते हैं"
+        ],
+        [
+          "शुष्क HCl गैस अम्लीय व्यवहार क्यों नहीं दिखाती",
+          "H+ आयन केवल जल की उपस्थिति में बनते हैं"
+        ]
+      ]
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Acids, Bases and Salts",
+        "label_hi": "",
+        "note": "",
+        "note_hi": "",
+        "children": []
+      }
+    }
+  ]
+}
