@@ -1,34 +1,28 @@
 {
   "schema_version": 1,
-  "title": "Chapter 1: Chemical Reactions and Equations",
-  "title_hi": "",
-  "subtitle": "Write, balance and classify chemical reactions — the five reaction types, redox, corrosion and rancidity in one revision note.",
-  "subtitle_hi": "",
+  "title": "NCERT Class 10 Science — Chapter 1: Chemical Reactions and Equations",
+  "title_hi": "एनसीईआरटी कक्षा 10 विज्ञान — अध्याय 1: रासायनिक अभिक्रियाएँ और समीकरण",
+  "subtitle": "Competitive-exam micro-notes covering definitions, activities, observations, equations, exceptions & traps.",
+  "subtitle_hi": "प्रतियोगी परीक्षाओं के लिए सूक्ष्म नोट्स: परिभाषाएँ, गतिविधियाँ, प्रेक्षण, समीकरण, अपवाद और परीक्षा के संभावित प्रश्न-जाल।",
   "subject": "",
   "subject_hi": "",
   "exam": "",
   "exam_hi": "",
   "chapter": "",
   "chapter_hi": "",
-  "language": "en",
-  "updated_at": "2026-12-07T08:34:54.504Z",
+  "language": "bilingual",
+  "updated_at": "2026-12-07T08:53:48.665Z",
   "blocks": [
     {
       "type": "heading",
       "level": 2,
-      "text": "What Is a Chemical Reaction?",
-      "text_hi": ""
+      "text": "Core Idea: Chemical Change and Chemical Reaction",
+      "text_hi": "मूल विचार: रासायनिक परिवर्तन और रासायनिक अभिक्रिया"
     },
     {
       "type": "paragraph",
-      "text": "When a chemical change takes place, the nature and identity of the starting substance change and a new substance with new properties is formed. Such a process is called a chemical reaction. In a reaction, atoms of one element never change into atoms of another element — old bonds break and new bonds form.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "paragraph",
-      "text": "We cannot see atoms rearranging, so we look for visible evidence. Any of the following observations tells us that a chemical reaction has taken place:",
-      "text_hi": "",
+      "text": "When milk is left at room temperature, iron is exposed to humid air, grapes ferment, food is cooked or digested, and we respire, the nature and identity of the initial substance change somewhat. Whenever a chemical change occurs, a chemical reaction has taken place. A chemical reaction involves breaking and making of bonds between atoms to produce new substances; atoms of one element do not change into atoms of another element.",
+      "text_hi": "जब दूध कमरे के तापमान पर छोड़ा जाता है, लोहा आर्द्र वायु के संपर्क में रहता है, अंगूर किण्वित होते हैं, भोजन पकाया या पचाया जाता है और हम श्वसन करते हैं, तो प्रारंभिक पदार्थ की प्रकृति और पहचान कुछ हद तक बदल जाती है। जब भी रासायनिक परिवर्तन होता है, रासायनिक अभिक्रिया हुई है। रासायनिक अभिक्रिया में परमाणुओं के बीच बंध टूटते और बनते हैं ताकि नए पदार्थ बनें; एक तत्व के परमाणु दूसरे तत्व के परमाणुओं में नहीं बदलते।",
       "tone": "default"
     },
     {
@@ -37,48 +31,23 @@
       "title_hi": "",
       "ordered": false,
       "items": [
-        "Change in state",
-        "Change in colour",
-        "Evolution of a gas (bubbles or fumes)",
-        "Change in temperature (the container becomes hot or cold)"
+        "Any of these observations helps determine whether a chemical reaction has taken place: change in state, change in colour, evolution of a gas, change in temperature.",
+        "Trap / Exam Alert: These are indicators, not a complete proof by themselves; the chapter links chemical reaction with formation of new substances and change in identity/nature.",
+        "The chapter introduces word equations, skeletal equations, balanced equations, and types of reactions through activities and equations.",
+        "Chemical reactions involve breaking and making of bonds; atoms are conserved, but arrangement changes."
       ],
-      "items_hi": []
-    },
-    {
-      "type": "paragraph",
-      "text": "Evidence from the activities: milk left out in summer curdles, iron left in humid air rusts, grapes ferment, and food is digested in the body — all chemical reactions. In Activity 1.1 a magnesium ribbon burns in air with a dazzling white flame and leaves a white powder of magnesium oxide.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "Exam point: A magnesium ribbon must be cleaned with sandpaper before burning because a layer of magnesium oxide forms on its surface and prevents the ribbon from burning easily.",
-        "In Activity 1.2, lead nitrate solution added to potassium iodide solution gives a yellow precipitate of lead iodide (PbI2).",
-        "In Activity 1.3, zinc granules with dilute sulphuric acid give hydrogen gas and the flask becomes warm — a gas is evolved and the temperature rises."
-      ],
-      "items_hi": []
+      "items_hi": [
+        "रासायनिक अभिक्रिया हुई है या नहीं, यह जानने में इनमें से कोई भी प्रेक्षण सहायक है: अवस्था में परिवर्तन, रंग में परिवर्तन, गैस का निकलना, तापमान में परिवर्तन।",
+        "ट्रैप / परीक्षा चेतावनी: ये केवल संकेतक हैं, अपने आप में पूर्ण प्रमाण नहीं; अध्याय रासायनिक अभिक्रिया को नए पदार्थ के बनने तथा प्रारंभिक पदार्थ की प्रकृति/पहचान बदलने से जोड़ता है।",
+        "अध्याय में शब्द-समीकरण, असंतुलित समीकरण, संतुलित समीकरण और अभिक्रियाओं के प्रकार गतिविधियों व समीकरणों के माध्यम से समझाए गए हैं।",
+        "रासायनिक अभिक्रियाओं में बंध टूटते और बनते हैं; परमाणु संरक्षित रहते हैं, परंतु उनकी व्यवस्था बदल जाती है।"
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "1.1 Writing a Chemical Equation",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "A word-equation describes a reaction in words: Magnesium + Oxygen → Magnesium oxide. Here magnesium and oxygen are the reactants (written on the left-hand side, separated by +) and magnesium oxide is the product (written on the right-hand side). The arrow points from reactants to products and shows the direction of the reaction.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "paragraph",
-      "text": "A chemical equation is shorter and more useful because it uses chemical formulae instead of words: Mg + O2 → MgO. The substances that undergo change are reactants; the new substances formed are products.",
-      "text_hi": "",
-      "tone": "default"
+      "text": "Activity 1.1: Burning Magnesium Ribbon",
+      "text_hi": "गतिविधि 1.1: मैग्नीशियम रिबन जलाना"
     },
     {
       "type": "bullets",
@@ -86,29 +55,66 @@
       "title_hi": "",
       "ordered": false,
       "items": [
-        "Reactants: written on the LHS, joined by a plus sign (+).",
-        "Products: written on the RHS, joined by a plus sign (+).",
-        "Arrow (→): points towards the products and shows the direction of the reaction.",
-        "An equation that is not balanced in terms of atoms is called a skeletal chemical equation — Mg + O2 → MgO is a skeletal equation."
+        "Clean a magnesium ribbon about 3–4 cm long by rubbing it with sandpaper.",
+        "Hold it with a pair of tongs and burn it using a spirit lamp or burner; collect the ash in a watch-glass as shown in Fig. 1.1.",
+        "Burn the magnesium ribbon keeping it away as far as possible from your eyes; the activity needs teacher's assistance and suitable eyeglasses are advised.",
+        "Observation: magnesium ribbon burns with a dazzling white flame and changes into a white powder.",
+        "The white powder is magnesium oxide, formed by reaction between magnesium and oxygen present in air.",
+        "Skeletal equation: Mg + O2 → MgO. Balanced equation: 2Mg + O2 → 2MgO.",
+        "Trap / Exam Alert: Cleaning with sandpaper removes the oxide layer so the ribbon burns properly; do not look directly at the dazzling flame.",
+        "The reaction is a combination reaction; the chapter later asks to identify that heat is given out along with formation of a single product, so it is also exothermic."
       ],
-      "items_hi": []
+      "items_hi": [
+        "लगभग 3–4 cm लंबे मैग्नीशियम रिबन को सैंडपेपर से रगड़कर साफ करें।",
+        "इसे टोंग से पकड़ें और स्पिरिट लैंप या बर्नर से जलाएँ; चित्र 1.1 के अनुसार बनी राख को वॉच-ग्लास में एकत्र करें।",
+        "मैग्नीशियम रिबन को आँखों से यथासंभव दूर रखकर जलाएँ; इस गतिविधि में शिक्षक की सहायता आवश्यक है और उपयुक्त चश्मा पहनना बेहतर है।",
+        "प्रेक्षण: मैग्नीशियम रिबन चमकदार सफेद लौ के साथ जलता है और सफेद पाउडर में बदल जाता है।",
+        "सफेद पाउडर मैग्नीशियम ऑक्साइड है, जो मैग्नीशियम और वायु में उपस्थित ऑक्सीजन की अभिक्रिया से बनता है।",
+        "असंतुलित समीकरण: Mg + O2 → MgO। संतुलित समीकरण: 2Mg + O2 → 2MgO।",
+        "ट्रैप / परीक्षा चेतावनी: सैंडपेपर से सफाई ऑक्साइड परत हटाती है ताकि रिबन ठीक से जले; चमकदार लौ को सीधे न देखें।",
+        "यह संयोजन अभिक्रिया है; अध्याय आगे पूछता है कि एकल उत्पाद के साथ ऊष्मा निकलती है, इसलिए यह ऊष्माक्षेपी भी है।"
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "1.1.1 Balanced Chemical Equations",
-      "text_hi": ""
+      "text": "Activities 1.2 and 1.3: Precipitation Test and Zinc–Acid Gas Evolution",
+      "text_hi": "गतिविधियाँ 1.2 और 1.3: अवक्षेपण परीक्षण और जिंक–अम्ल गैस निकलना"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 1.2: take lead nitrate solution in a test tube and add potassium iodide solution; the chapter asks what you observe.",
+        "NCERT activity memory: lead nitrate + potassium iodide gives a yellow precipitate of lead iodide; the provided extract does not print the colour in the activity text, so treat this as standard NCERT recall.",
+        "Activity 1.3: take a few zinc granules in a conical flask or test tube and add dilute hydrochloric acid or dilute sulphuric acid; handle acid with care.",
+        "Observation focus: something happens around zinc granules and temperature of the flask/test tube changes; gas is formed.",
+        "Equation with dilute sulphuric acid: Zn + H2SO4 → ZnSO4 + H2. This equation is balanced: Zn 1/1, H 2/2, S 1/1, O 4/4.",
+        "Trap / Exam Alert: The PDF extract labels this as Activity 2.3 in one place; in sequence it is the zinc–acid activity after Activity 1.2.",
+        "Trap / Exam Alert: Gas evolved is hydrogen, not oxygen; test-tube becomes warm, indicating an exothermic change."
+      ],
+      "items_hi": [
+        "गतिविधि 1.2: परखनली में लेड नाइट्रेट विलयन लें और पोटैशियम आयोडाइड विलयन मिलाएँ; अध्याय पूछता है कि आप क्या देखते हैं।",
+        "एनसीईआरटी गतिविधि स्मृति: लेड नाइट्रेट + पोटैशियम आयोडाइड से लेड आयोडाइड का पीला अवक्षेप बनता है; दिए गए अंश में गतिविधि पाठ में रंग नहीं छपा है, इसलिए इसे मानक एनसीईआरटी स्मृति मानें।",
+        "गतिविधि 1.3: शंक्वाकार फ्लास्क या परखनली में कुछ जिंक के दाने लें और तनु हाइड्रोक्लोरिक अम्ल या तनु सल्फ्यूरिक अम्ल मिलाएँ; अम्ल को सावधानी से संभालें।",
+        "प्रेक्षण बिंदु: जिंक के दानों के आसपास कुछ होता दिखता है और फ्लास्क/परखनली का तापमान बदलता है; गैस बनती है।",
+        "तनु सल्फ्यूरिक अम्ल के साथ समीकरण: Zn + H2SO4 → ZnSO4 + H2। यह समीकरण संतुलित है: Zn 1/1, H 2/2, S 1/1, O 4/4।",
+        "ट्रैप / परीक्षा चेतावनी: पीडीएफ अंश में एक स्थान पर इसे गतिविधि 2.3 लिखा गया है; क्रम में यह गतिविधि 1.2 के बाद जिंक–अम्ल गतिविधि है।",
+        "ट्रैप / परीक्षा चेतावनी: निकलने वाली गैस हाइड्रोजन है, ऑक्सीजन नहीं; परखनली गर्म होती है, जो ऊष्माक्षेपी परिवर्तन दर्शाता है।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Chemical Equations: Word, Skeletal and Balanced",
+      "text_hi": "रासायनिक समीकरण: शब्द, असंतुलित और संतुलित"
     },
     {
       "type": "paragraph",
-      "text": "The law of conservation of mass states that mass can neither be created nor destroyed in a chemical reaction. Therefore the total mass of the elements in the products must equal the total mass in the reactants — that is, the number of atoms of each element must be the same on both sides of the arrow. A skeletal equation must be balanced to satisfy this law.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "paragraph",
-      "text": "Balancing is done by the hit-and-trial method: we try different smallest whole-number coefficients until every element has equal atoms on both sides. Important rule — never change a formula to balance an equation. To get four oxygen atoms we write 4H2O, never H2O4 or (H2O)4.",
-      "text_hi": "",
+      "text": "A word-equation shows reactants on the left-hand side (LHS) and products on the right-hand side (RHS), with an arrow pointing towards products. The substances that undergo chemical change are reactants; the new substance formed is the product. Using chemical formulae makes the equation more concise. If the number of atoms of each element is not the same on both sides, the equation is skeletal/unbalanced. A balanced chemical equation follows the law of conservation of mass: mass can neither be created nor destroyed, so the number of atoms of each element remains the same before and after the reaction.",
+      "text_hi": "शब्द-समीकरण में अभिकारक बाईं ओर (LHS) और उत्पाद दाईं ओर (RHS) लिखे जाते हैं, तथा तीर उत्पादों की ओर संकेत करता है। जो पदार्थ रासायनिक परिवर्तन से गुजरते हैं वे अभिकारक हैं; बनने वाला नया पदार्थ उत्पाद है। रासायनिक सूत्रों के उपयोग से समीकरण अधिक संक्षिप्त होता है। यदि दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान नहीं है, तो समीकरण असंतुलित है। संतुलित रासायनिक समीकरण द्रव्यमान संरक्षण नियम का पालन करता है: द्रव्यमान न बनाया जा सकता है न नष्ट किया जा सकता है, इसलिए अभिक्रिया से पहले और बाद में प्रत्येक तत्व के परमाणुओं की संख्या समान रहती है।",
       "tone": "default"
     },
     {
@@ -117,57 +123,118 @@
       "title_hi": "",
       "ordered": false,
       "items": [
-        "Step 1: Draw boxes around each formula and never change anything inside a box.",
-        "Step 2: Count the atoms of each element on the LHS and the RHS.",
-        "Step 3: Start with the compound that has the maximum number of atoms; in it, pick the element with the maximum number of atoms (here Fe3O4 and oxygen).",
-        "Step 4: Balance that element with the smallest whole-number coefficient, then move to the next unbalanced element.",
-        "Step 5: Re-count every element at the end to check that the equation is balanced.",
-        "Step 6: Add state symbols and, if needed, conditions above or below the arrow."
+        "Balancing is done by hit-and-trial method using the smallest whole-number coefficients.",
+        "Trap / Exam Alert: Never change formulae or subscripts inside a formula while balancing; only place coefficients before formulae.",
+        "Step I: draw boxes around each formula and do not change anything inside the boxes while balancing.",
+        "Step II: list the number of atoms of different elements present in the unbalanced equation.",
+        "Step III: start with the compound containing the maximum number of atoms; in Fe + H2O → Fe3O4 + H2, choose Fe3O4 and oxygen.",
+        "Trap / Exam Alert: 4H2O is allowed to balance oxygen; H2O4 or (H2O)4 is not allowed because it changes the formula.",
+        "State symbols: (g) gaseous, (l) liquid, (aq) aqueous solution in water, (s) solid. The symbol (g) with H2O indicates steam.",
+        "Reaction conditions such as temperature, pressure, catalyst, sunlight etc. are written above and/or below the arrow.",
+        "Trap / Exam Alert: Physical states are usually not included unless necessary to specify them.",
+        "Example with condition: CO(g) + 2H2(g) —340 atm→ CH3OH(l).",
+        "Example with condition: 6CO2(aq) + 12H2O(l) —Sunlight/Chlorophyll→ C6H12O6(aq) + 6O2(aq) + 6H2O(l)."
       ],
-      "items_hi": []
-    },
-    {
-      "type": "paragraph",
-      "text": "Worked example — Fe + H2O → Fe3O4 + H2. Oxygen is balanced with 4H2O, then hydrogen with 4H2, then iron with 3Fe. The balanced equation is 3Fe + 4H2O → Fe3O4 + 4H2.",
-      "text_hi": "",
-      "tone": "default"
+      "items_hi": [
+        "संतुलन हिट-एंड-ट्रायल विधि से सबसे छोटे पूर्णांक गुणांकों का उपयोग करके किया जाता है।",
+        "ट्रैप / परीक्षा चेतावनी: संतुलन करते समय सूत्र या सूत्र के अंदर उप-लघुांक (subscript) कभी न बदलें; केवल सूत्रों के आगे गुणांक लगाएँ।",
+        "चरण I: प्रत्येक सूत्र के चारों ओर बॉक्स बनाएँ और संतुलन के दौरान बॉक्स के अंदर कुछ न बदलें।",
+        "चरण II: असंतुलित समीकरण में उपस्थित विभिन्न तत्वों के परमाणुओं की संख्या सूचीबद्ध करें।",
+        "चरण III: उस यौगिक से शुरू करें जिसमें अधिकतम परमाणु हों; Fe + H2O → Fe3O4 + H2 में Fe3O4 और ऑक्सीजन चुनें।",
+        "ट्रैप / परीक्षा चेतावनी: ऑक्सीजन संतुलित करने के लिए 4H2O मान्य है; H2O4 या (H2O)4 मान्य नहीं, क्योंकि इससे सूत्र बदल जाता है।",
+        "अवस्था प्रतीक: (g) गैस, (l) द्रव, (aq) जल में जलीय विलयन, (s) ठोस। H2O के साथ (g) का अर्थ भाप है।",
+        "तापमान, दाब, उत्प्रेरक, सूर्यप्रकाश आदि अभिक्रिया की शर्तें तीर के ऊपर और/या नीचे लिखी जाती हैं।",
+        "ट्रैप / परीक्षा चेतावनी: भौतिक अवस्थाएँ सामान्यतः तब तक नहीं लिखी जातीं जब तक उन्हें स्पष्ट करना आवश्यक न हो।",
+        "शर्त सहित उदाहरण: CO(g) + 2H2(g) —340 atm→ CH3OH(l)।",
+        "शर्त सहित उदाहरण: 6CO2(aq) + 12H2O(l) —सूर्यप्रकाश/क्लोरोफिल→ C6H12O6(aq) + 6O2(aq) + 6H2O(l)।"
+      ]
     },
     {
       "type": "table",
       "title": "",
       "title_hi": "",
-      "caption": "Atom count check for 3Fe + 4H2O → Fe3O4 + 4H2",
-      "caption_hi": "",
+      "caption": "Stepwise balancing of Fe + H2O → Fe3O4 + H2",
+      "caption_hi": "Fe + H2O → Fe3O4 + H2 का चरणबद्ध संतुलन",
       "headers": [
-        "Element",
-        "Atoms in reactants (LHS)",
-        "Atoms in products (RHS)"
+        "Step",
+        "Action",
+        "Equation / atom count"
       ],
-      "headers_hi": [],
+      "headers_hi": [
+        "चरण",
+        "क्रिया",
+        "समीकरण / परमाणु गणना"
+      ],
       "rows": [
         [
-          "Iron (Fe)",
-          "3 (in 3Fe)",
-          "3 (in Fe3O4)"
+          "I",
+          "Draw boxes around formulae; do not alter formulae.",
+          "Fe + H2O → Fe3O4 + H2"
         ],
         [
-          "Hydrogen (H)",
-          "8 (in 4H2O)",
-          "8 (in 4H2)"
+          "II",
+          "Count atoms: Fe 1 vs 3; H 2 vs 2; O 1 vs 4.",
+          "Unbalanced equation (1.5)"
         ],
         [
-          "Oxygen (O)",
-          "4 (in 4H2O)",
-          "4 (in Fe3O4)"
+          "III",
+          "Balance oxygen using 4H2O, not H2O4 or (H2O)4.",
+          "Fe + 4H2O → Fe3O4 + H2"
+        ],
+        [
+          "IV",
+          "Balance hydrogen: 8 H in 4H2O, so put 4H2 on RHS.",
+          "Fe + 4H2O → Fe3O4 + 4H2"
+        ],
+        [
+          "V",
+          "Balance iron: put 3Fe on LHS.",
+          "3Fe + 4H2O → Fe3O4 + 4H2"
+        ],
+        [
+          "VI",
+          "Check atoms and add physical states.",
+          "3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)"
         ]
       ],
-      "rows_hi": []
+      "rows_hi": [
+        [
+          "I",
+          "सूत्रों के चारों ओर बॉक्स बनाएँ; सूत्र न बदलें।",
+          "Fe + H2O → Fe3O4 + H2"
+        ],
+        [
+          "II",
+          "परमाणु गिनें: Fe 1 बनाम 3; H 2 बनाम 2; O 1 बनाम 4।",
+          "असंतुलित समीकरण (1.5)"
+        ],
+        [
+          "III",
+          "ऑक्सीजन को 4H2O से संतुलित करें, H2O4 या (H2O)4 से नहीं।",
+          "Fe + 4H2O → Fe3O4 + H2"
+        ],
+        [
+          "IV",
+          "हाइड्रोजन संतुलित करें: 4H2O में 8 H हैं, इसलिए RHS पर 4H2 रखें।",
+          "Fe + 4H2O → Fe3O4 + 4H2"
+        ],
+        [
+          "V",
+          "लोहा संतुलित करें: LHS पर 3Fe रखें।",
+          "3Fe + 4H2O → Fe3O4 + 4H2"
+        ],
+        [
+          "VI",
+          "परमाणु जाँचें और भौतिक अवस्थाएँ जोड़ें।",
+          "3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)"
+        ]
+      ]
     },
     {
       "type": "heading",
-      "level": 3,
-      "text": "Making an Equation More Informative",
-      "text_hi": ""
+      "level": 2,
+      "text": "Combination Reactions and Exothermic Reactions",
+      "text_hi": "संयोजन अभिक्रियाएँ और ऊष्माक्षेपी अभिक्रियाएँ"
     },
     {
       "type": "bullets",
@@ -175,18 +242,186 @@
       "title_hi": "",
       "ordered": false,
       "items": [
-        "Physical states are written in brackets after the formula: (s) solid, (l) liquid, (g) gas, (aq) aqueous (dissolved in water).",
-        "3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g) — the (g) with H2O shows that water is used as steam.",
-        "Reaction conditions (temperature, pressure, catalyst) are written above or below the arrow, e.g. 340 atm for the manufacture of methanol, and sunlight with chlorophyll above the arrow for photosynthesis.",
-        "Usually physical states are not written unless it is necessary to specify them."
+        "A combination reaction is one in which a single product is formed from two or more reactants.",
+        "Activity 1.4: take a small amount of calcium oxide or quick lime in a beaker; slowly add water; touch the beaker and observe temperature change.",
+        "Calcium oxide reacts vigorously with water to produce slaked lime, calcium hydroxide, releasing a large amount of heat: CaO(s) + H2O(l) → Ca(OH)2(aq) + Heat.",
+        "Quick lime = CaO; slaked lime = Ca(OH)2; marble = CaCO3.",
+        "Whitewashing: slaked lime solution reacts slowly with carbon dioxide in air to form a thin layer of calcium carbonate: Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l).",
+        "Burning of coal: C(s) + O2(g) → CO2(g).",
+        "Formation of water: 2H2(g) + O2(g) → 2H2O(l).",
+        "Burning of natural gas: CH4(g) + 2O2(g) → CO2(g) + 2H2O(g).",
+        "Respiration is exothermic: C6H12O6(aq) + 6O2(aq) → 6CO2(aq) + 6H2O(l) + energy.",
+        "Decomposition of vegetable matter into compost is also an example of an exothermic reaction.",
+        "Trap / Exam Alert: In a combination reaction, two or more reactants give one product; do not confuse it with decomposition where one reactant gives two or more products.",
+        "Trap / Exam Alert: Exothermic means heat is released; respiration and compost formation are exothermic, while decomposition reactions are not always exothermic."
       ],
-      "items_hi": []
+      "items_hi": [
+        "संयोजन अभिक्रिया वह है जिसमें दो या अधिक अभिकारकों से एकल उत्पाद बनता है।",
+        "गतिविधि 1.4: बीकर में थोड़ा कैल्शियम ऑक्साइड या क्विक लाइम लें; धीरे-धीरे पानी डालें; बीकर छुएँ और तापमान परिवर्तन देखें।",
+        "कैल्शियम ऑक्साइड पानी के साथ तेजी से अभिक्रिया करके स्लेक्ड लाइम, कैल्शियम हाइड्रॉक्साइड बनाता है और बड़ी मात्रा में ऊष्मा निकलती है: CaO(s) + H2O(l) → Ca(OH)2(aq) + ऊष्मा।",
+        "क्विक लाइम = CaO; स्लेक्ड लाइम = Ca(OH)2; संगमरमर = CaCO3।",
+        "सफेदी: स्लेक्ड लाइम का विलयन वायु में कार्बन डाइऑक्साइड के साथ धीरे अभिक्रिया करके कैल्शियम कार्बोनेट की पतली परत बनाता है: Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l)।",
+        "कोयले का जलना: C(s) + O2(g) → CO2(g)।",
+        "जल का निर्माण: 2H2(g) + O2(g) → 2H2O(l)।",
+        "प्राकृतिक गैस का जलना: CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)।",
+        "श्वसन ऊष्माक्षेपी है: C6H12O6(aq) + 6O2(aq) → 6CO2(aq) + 6H2O(l) + ऊर्जा।",
+        "सब्जियों के पदार्थ का खाद में विघटन भी ऊष्माक्षेपी अभिक्रिया का उदाहरण है।",
+        "ट्रैप / परीक्षा चेतावनी: संयोजन अभिक्रिया में दो या अधिक अभिकारक एक उत्पाद देते हैं; इसे वियोजन से न मिलाएँ जहाँ एक अभिकारक दो या अधिक उत्पाद देता है।",
+        "ट्रैप / परीक्षा चेतावनी: ऊष्माक्षेपी का अर्थ ऊष्मा निकलना है; श्वसन और खाद निर्माण ऊष्माक्षेपी हैं, जबकि वियोजन अभिक्रियाएँ सदैव ऊष्माक्षेपी नहीं होतीं।"
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "1.2 Types of Chemical Reactions",
-      "text_hi": ""
+      "text": "Decomposition Reactions: Thermal, Electrolytic and Photolytic",
+      "text_hi": "वियोजन अभिक्रियाएँ: तापीय, विद्युत अपघटनी और प्रकाशीय"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "A decomposition reaction is one in which a single reactant breaks down to give simpler products.",
+        "Activity 1.5: take about 2 g ferrous sulphate crystals in a dry boiling tube; note colour; heat over burner/spirit lamp; observe colour change and characteristic odour of burning sulphur.",
+        "Ferrous sulphate crystals are green; on heating they lose water and the colour changes; decomposition gives ferric oxide, sulphur dioxide and sulphur trioxide: 2FeSO4(s) —Heat→ Fe2O3(s) + SO2(g) + SO3(g).",
+        "Trap / Exam Alert: The product with formula Fe2O3 is ferric oxide; the extract's label 'ferrous oxide' near the equation is a mislabel. FeO is ferrous oxide, Fe2O3 is ferric oxide.",
+        "Thermal decomposition of calcium carbonate: CaCO3(s) —Heat→ CaO(s) + CO2(g). Limestone = CaCO3; quick lime = CaO; used in cement manufacture.",
+        "Activity 1.6: heat about 2 g lead nitrate powder in a boiling tube; brown fumes of nitrogen dioxide are emitted: 2Pb(NO3)2(s) —Heat→ 2PbO(s) + 4NO2(g) + O2(g).",
+        "Trap / Exam Alert: Brown fumes are NO2, not bromine; lead oxide is PbO.",
+        "Activity 1.7: electrolysis of water; plastic mug, two holes with rubber stoppers, carbon electrodes, 6 V battery, water with a few drops of dilute sulphuric acid; invert water-filled test tubes over electrodes.",
+        "Observation: bubbles form at both electrodes and displace water in test tubes; gases are tested with a burning candle carefully.",
+        "Figure labels: oxygen at anode side and hydrogen at cathode side. Standard electrolysis result: hydrogen and oxygen gases are produced; volume ratio is 2:1 (H2:O2), not equal volume.",
+        "Trap / Exam Alert: In electrolysis of water, volume ratio 2:1 is by volume, not by mass; do not point the mouth of boiling tube at yourself or neighbours while heating/smelling.",
+        "Activity 1.8: white silver chloride in a china dish turns grey in sunlight due to decomposition into silver and chlorine: 2AgCl(s) —Sunlight→ 2Ag(s) + Cl2(g).",
+        "Trap / Exam Alert: Grey colour is due to silver metal formed; chlorine is released as gas. White AgCl → grey Ag is a photolytic decomposition."
+      ],
+      "items_hi": [
+        "वियोजन अभिक्रिया वह है जिसमें एकल अभिकारक टूटकर सरल उत्पाद देता है।",
+        "गतिविधि 1.5: सूखी उबलती परखनली में लगभग 2 g फेरस सल्फेट क्रिस्टल लें; रंग देखें; बर्नर/स्पिरिट लैंप पर गर्म करें; रंग परिवर्तन और जलते सल्फर की विशिष्ट गंध देखें।",
+        "फेरस सल्फेट क्रिस्टल हरे होते हैं; गर्म करने पर वे पानी छोड़ते हैं और रंग बदलता है; वियोजन से फेरिक ऑक्साइड, सल्फर डाइऑक्साइड और सल्फर ट्राइऑक्साइड बनते हैं: 2FeSO4(s) —ऊष्मा→ Fe2O3(s) + SO2(g) + SO3(g)।",
+        "ट्रैप / परीक्षा चेतावनी: सूत्र Fe2O3 वाला उत्पाद फेरिक ऑक्साइड है; अंश में समीकरण के पास 'फेरस ऑक्साइड' लेबल गलत है। FeO फेरस ऑक्साइड है, Fe2O3 फेरिक ऑक्साइड है।",
+        "कैल्शियम कार्बोनेट का तापीय वियोजन: CaCO3(s) —ऊष्मा→ CaO(s) + CO2(g)। चूना पत्थर = CaCO3; क्विक लाइम = CaO; सीमेंट निर्माण में उपयोग।",
+        "गतिविधि 1.6: उबलती परखनली में लगभग 2 g लेड नाइट्रेट पाउडर गर्म करें; नाइट्रोजन डाइऑक्साइड के भूरे धुएँ निकलते हैं: 2Pb(NO3)2(s) —ऊष्मा→ 2PbO(s) + 4NO2(g) + O2(g)।",
+        "ट्रैप / परीक्षा चेतावनी: भूरे धुएँ NO2 हैं, ब्रोमीन नहीं; लेड ऑक्साइड PbO है।",
+        "गतिविधि 1.7: जल का विद्युत अपघटन; प्लास्टिक मग, रबर स्टॉपर वाले दो छेद, कार्बन इलेक्ट्रोड, 6 V बैटरी, जल में तनु सल्फ्यूरिक अम्ल की कुछ बूँदें; इलेक्ट्रोड पर जल से भरी परखनलियाँ उलटी रखें।",
+        "प्रेक्षण: दोनों इलेक्ट्रोडों पर बुलबुले बनते हैं और परखनलियों का जल विस्थापित करते हैं; गैसों की जाँच जलती मोमबत्ती से सावधानीपूर्वक की जाती है।",
+        "चित्र के लेबल: ऑक्सीजन एनोड की ओर और हाइड्रोजन कैथोड की ओर। मानक विद्युत अपघटन परिणाम: हाइड्रोजन और ऑक्सीजन गैसें बनती हैं; आयतन अनुपात 2:1 (H2:O2) है, समान आयतन नहीं।",
+        "ट्रैप / परीक्षा चेतावनी: जल के विद्युत अपघटन में 2:1 अनुपात आयतन का है, द्रव्यमान का नहीं; गर्म करते/सूंघते समय उबलती परखनली का मुँह अपनी या पड़ोसियों की ओर न करें।",
+        "गतिविधि 1.8: चीनी मिट्टी की डिश में सफेद सिल्वर क्लोराइड सूर्यप्रकाश में धूसर हो जाता है, क्योंकि यह सिल्वर और क्लोरीन में वियोजित होता है: 2AgCl(s) —सूर्यप्रकाश→ 2Ag(s) + Cl2(g)।",
+        "ट्रैप / परीक्षा चेतावनी: धूसर रंग बने सिल्वर धातु के कारण है; क्लोरीन गैस के रूप में निकलती है। सफेद AgCl → धूसर Ag प्रकाशीय वियोजन है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "High-yield decomposition reactions from the chapter",
+      "caption_hi": "अध्याय की उच्च-महत्वपूर्ण वियोजन अभिक्रियाएँ",
+      "headers": [
+        "Reaction",
+        "Condition / type",
+        "Key observation or product"
+      ],
+      "headers_hi": [
+        "अभिक्रिया",
+        "शर्त / प्रकार",
+        "मुख्य प्रेक्षण या उत्पाद"
+      ],
+      "rows": [
+        [
+          "2FeSO4(s) → Fe2O3(s) + SO2(g) + SO3(g)",
+          "Heat; thermal decomposition",
+          "Green crystals change colour; odour of burning sulphur; Fe2O3 is ferric oxide."
+        ],
+        [
+          "CaCO3(s) → CaO(s) + CO2(g)",
+          "Heat; thermal decomposition",
+          "Limestone gives quick lime; used in cement manufacture."
+        ],
+        [
+          "2Pb(NO3)2(s) → 2PbO(s) + 4NO2(g) + O2(g)",
+          "Heat; thermal decomposition",
+          "Brown fumes of NO2; PbO is lead oxide."
+        ],
+        [
+          "2H2O(l) → 2H2(g) + O2(g)",
+          "Electrolysis; dilute H2SO4; 6 V",
+          "Bubbles at both electrodes; H2 and O2; volume ratio 2:1."
+        ],
+        [
+          "2AgCl(s) → 2Ag(s) + Cl2(g)",
+          "Sunlight; photolytic decomposition",
+          "White AgCl turns grey due to silver metal; Cl2 gas."
+        ]
+      ],
+      "rows_hi": [
+        [
+          "2FeSO4(s) → Fe2O3(s) + SO2(g) + SO3(g)",
+          "ऊष्मा; तापीय वियोजन",
+          "हरे क्रिस्टल का रंग बदलता है; जलते सल्फर की गंध; Fe2O3 फेरिक ऑक्साइड है।"
+        ],
+        [
+          "CaCO3(s) → CaO(s) + CO2(g)",
+          "ऊष्मा; तापीय वियोजन",
+          "चूना पत्थर से क्विक लाइम; सीमेंट निर्माण में उपयोग।"
+        ],
+        [
+          "2Pb(NO3)2(s) → 2PbO(s) + 4NO2(g) + O2(g)",
+          "ऊष्मा; तापीय वियोजन",
+          "NO2 के भूरे धुएँ; PbO लेड ऑक्साइड है।"
+        ],
+        [
+          "2H2O(l) → 2H2(g) + O2(g)",
+          "विद्युत अपघटन; तनु H2SO4; 6 V",
+          "दोनों इलेक्ट्रोडों पर बुलबुले; H2 और O2; आयतन अनुपात 2:1।"
+        ],
+        [
+          "2AgCl(s) → 2Ag(s) + Cl2(g)",
+          "सूर्यप्रकाश; प्रकाशीय वियोजन",
+          "सफेद AgCl धूसर होता है क्योंकि सिल्वर धातु बनती है; Cl2 गैस।"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Exam Traps and Confusions",
+      "text_hi": "परीक्षा के प्रश्न-जाल और भ्रम"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Magnesium ribbon must be cleaned with sandpaper before burning; otherwise the oxide layer prevents proper burning.",
+        "Magnesium burns with a dazzling white flame and forms white powder MgO; do not call the flame white powder or the powder magnesium metal.",
+        "Skeletal equation is unbalanced; balanced equation has equal numbers of atoms of each element on both sides.",
+        "Never balance by changing subscripts inside a formula; only use coefficients before formulae.",
+        "Eq. (1.7) in the extract appears typographically inconsistent; the final balanced equation is 3Fe + 4H2O → Fe3O4 + 4H2.",
+        "In Fe3O4, iron is not simply FeO; FeO is ferrous oxide and Fe2O3 is ferric oxide.",
+        "Pb(NO3)2 on heating gives brown NO2 fumes plus O2; brown fumes are not Br2.",
+        "AgCl turns grey in sunlight because silver metal is formed; chlorine is released as Cl2 gas.",
+        "Electrolysis of water: hydrogen at cathode and oxygen at anode; volume ratio H2:O2 is 2:1, not equal volume and not mass ratio.",
+        "Respiration is exothermic; decomposition of vegetable matter into compost is also exothermic.",
+        "Combination reaction gives one product from two or more reactants; decomposition reaction gives two or more products from one reactant.",
+        "State symbols matter: (aq) means solution in water; (g) with H2O means steam; conditions are written above/below the arrow."
+      ],
+      "items_hi": [
+        "मैग्नीशियम रिबन को जलाने से पहले सैंडपेपर से साफ करना चाहिए; अन्यथा ऑक्साइड परत ठीक से जलने नहीं देती।",
+        "मैग्नीशियम चमकदार सफेद लौ से जलता है और सफेद पाउडर MgO बनाता है; लौ को सफेद पाउडर या पाउडर को मैग्नीशियम धातु न कहें।",
+        "असंतुलित समीकरण में परमाणु संख्या असमान होती है; संतुलित समीकरण में दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान होती है।",
+        "सूत्र के अंदर उप-लघुांक बदलकर संतुलन न करें; केवल सूत्रों के आगे गुणांक लगाएँ।",
+        "अंश में समीकरण (1.7) टाइपोग्राफिक रूप से असंगत दिखता है; अंतिम संतुलित समीकरण 3Fe + 4H2O → Fe3O4 + 4H2 है।",
+        "Fe3O4 में लोहा केवल FeO नहीं है; FeO फेरस ऑक्साइड और Fe2O3 फेरिक ऑक्साइड है।",
+        "Pb(NO3)2 गर्म करने पर भूरे NO2 धुएँ और O2 देता है; भूरे धुएँ Br2 नहीं हैं।",
+        "AgCl सूर्यप्रकाश में धूसर होता है क्योंकि सिल्वर धातु बनती है; क्लोरीन Cl2 गैस के रूप में निकलती है।",
+        "जल के विद्युत अपघटन में हाइड्रोजन कैथोड पर और ऑक्सीजन एनोड पर; H2:O2 आयतन अनुपात 2:1 है, समान आयतन नहीं और द्रव्यमान अनुपात नहीं।",
+        "श्वसन ऊष्माक्षेपी है; सब्जियों के पदार्थ का खाद में विघटन भी ऊष्माक्षेपी है।",
+        "संयोजन अभिक्रिया में दो या अधिक अभिकारकों से एक उत्पाद बनता है; वियोजन अभिक्रिया में एक अभिकारक से दो या अधिक उत्पाद बनते हैं।",
+        "अवस्था प्रतीक महत्वपूर्ण हैं: (aq) का अर्थ जल में विलयन; H2O के साथ (g) का अर्थ भाप; शर्तें तीर के ऊपर/नीचे लिखी जाती हैं।"
+      ]
     },
     {
       "type": "mindmap",
@@ -199,340 +434,6 @@
         "note_hi": "",
         "children": []
       }
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "1.2.1 Combination Reaction",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "A reaction in which two or more reactants combine to form a single product is called a combination reaction. In Activity 1.4, calcium oxide (quick lime) reacts vigorously with water to form slaked lime and a large amount of heat is released: CaO(s) + H2O(l) → Ca(OH)2(aq) + Heat.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "Burning of coal: C(s) + O2(g) → CO2(g)",
-        "Formation of water: 2H2(g) + O2(g) → 2H2O(l)",
-        "Burning of natural gas: CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)",
-        "Exam point — whitewashing: slaked lime reacts slowly with carbon dioxide in air to form a thin shiny layer of calcium carbonate, Ca(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l). Marble also has the formula CaCO3."
-      ],
-      "items_hi": []
-    },
-    {
-      "type": "paragraph",
-      "text": "Reactions in which heat is released along with the formation of products are called exothermic reactions. Respiration is an exothermic process: glucose from digested food combines with oxygen in cells and releases energy — C6H12O6(aq) + 6O2(aq) → 6CO2(aq) + 6H2O(l) + energy. The decomposition of vegetable matter into compost is also exothermic.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "1.2.2 Decomposition Reaction",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "A decomposition reaction is the opposite of a combination reaction: a single reactant breaks down to give two or more simpler products. Energy in the form of heat, light or electricity is needed to break the bonds of the reactant.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "Thermal decomposition (heat): 2FeSO4(s) → Fe2O3(s) + SO2(g) + SO3(g). The green crystals of ferrous sulphate lose water and turn brown; you can smell burning sulphur.",
-        "Thermal decomposition (heat): CaCO3(s) → CaO(s) + CO2(g). Limestone gives quick lime, used in the manufacture of cement.",
-        "Thermal decomposition (heat): 2Pb(NO3)2(s) → 2PbO(s) + 4NO2(g) + O2(g). Brown fumes of nitrogen dioxide are seen.",
-        "Photolytic decomposition (light): 2AgCl(s) → 2Ag(s) + Cl2(g). White silver chloride turns grey in sunlight; 2AgBr(s) → 2Ag(s) + Br2(g). These reactions are used in black-and-white photography.",
-        "Electrolytic decomposition (electricity): electrolysis of water gives hydrogen and oxygen; the volume of hydrogen collected is double the volume of oxygen (2H2O → 2H2 + O2)."
-      ],
-      "items_hi": []
-    },
-    {
-      "type": "paragraph",
-      "text": "Reactions in which energy is absorbed are called endothermic reactions. Decomposition reactions are generally endothermic. In the activity with barium hydroxide and ammonium chloride the test tube becomes cold, showing that the reaction absorbs heat.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "1.2.3 Displacement Reaction",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "When a more reactive element displaces a less reactive element from its compound, the reaction is called a displacement reaction. In Activity 1.9, an iron nail dipped in blue copper sulphate solution becomes brownish and the blue colour fades: Fe(s) + CuSO4(aq) → FeSO4(aq) + Cu(s). Iron has displaced copper from copper sulphate.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "Zn(s) + CuSO4(aq) → ZnSO4(aq) + Cu(s)",
-        "Pb(s) + CuCl2(aq) → PbCl2(aq) + Cu(s)",
-        "Zinc and lead are more reactive than copper, so they displace copper from its compounds.",
-        "Exam point: Fe2O3 + 2Al → Al2O3 + 2Fe is a displacement reaction, not a combination reaction."
-      ],
-      "items_hi": []
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "1.2.4 Double Displacement Reaction",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "In a double displacement reaction there is an exchange of ions between the reactants. In Activity 1.10, sodium sulphate solution mixed with barium chloride solution gives a white, water-insoluble substance: Na2SO4(aq) + BaCl2(aq) → BaSO4(s) + 2NaCl(aq).",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "The insoluble substance formed is called a precipitate; any reaction that produces a precipitate is a precipitation reaction.",
-        "The white precipitate of BaSO4 forms from Ba2+ and SO4(2-) ions, while sodium chloride remains dissolved in the solution.",
-        "From Activity 1.2: Pb(NO3)2(aq) + 2KI(aq) → PbI2(s) + 2KNO3(aq) gives a yellow precipitate of lead iodide — also a double displacement reaction."
-      ],
-      "items_hi": []
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "1.2.5 Oxidation and Reduction (Redox Reactions)",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "A substance is oxidised if it gains oxygen or loses hydrogen during a reaction, and reduced if it loses oxygen or gains hydrogen. In Activity 1.11, heating copper powder gives a black coating because oxygen is added: 2Cu + O2 → 2CuO. Passing hydrogen over hot copper(II) oxide reverses this and turns the black coating brown: CuO + H2 → Cu + H2O.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "paragraph",
-      "text": "In CuO + H2 → Cu + H2O, copper(II) oxide loses oxygen and is reduced, while hydrogen gains oxygen and is oxidised. One reactant is oxidised while the other is reduced, so such reactions are called oxidation-reduction reactions or redox reactions.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "table",
-      "title": "",
-      "title_hi": "",
-      "caption": "Oxidation versus reduction",
-      "caption_hi": "",
-      "headers": [
-        "Feature",
-        "Oxidation",
-        "Reduction"
-      ],
-      "headers_hi": [],
-      "rows": [
-        [
-          "Oxygen",
-          "Gains oxygen",
-          "Loses oxygen"
-        ],
-        [
-          "Hydrogen",
-          "Loses hydrogen",
-          "Gains hydrogen"
-        ],
-        [
-          "Example",
-          "2Cu + O2 → 2CuO (copper is oxidised)",
-          "CuO + H2 → Cu + H2O (CuO is reduced)"
-        ],
-        [
-          "In ZnO + C → Zn + CO",
-          "Carbon is oxidised to CO",
-          "ZnO is reduced to Zn"
-        ],
-        [
-          "In MnO2 + 4HCl → MnCl2 + 2H2O + Cl2",
-          "HCl is oxidised to Cl2",
-          "MnO2 is reduced to MnCl2"
-        ]
-      ],
-      "rows_hi": []
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "1.3 Effects of Oxidation in Everyday Life",
-      "text_hi": ""
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Corrosion",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "When a metal is attacked by substances around it such as moisture, acids and air, it is said to corrode, and the process is called corrosion. Iron articles are shiny when new but get coated with a reddish-brown powder — this is rusting of iron. The black coating on silver and the green coating on copper are also examples of corrosion. Corrosion damages car bodies, bridges, iron railings, ships and all metal objects; replacing damaged iron costs an enormous amount of money every year.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Rancidity",
-      "text_hi": ""
-    },
-    {
-      "type": "paragraph",
-      "text": "When fats and oils in food are oxidised, the food becomes rancid — its smell and taste change. Substances that prevent oxidation (antioxidants) are added to fat- and oil-containing foods. Keeping food in airtight containers slows down oxidation, and chips manufacturers flush chip packets with a gas such as nitrogen to prevent the chips from getting oxidised.",
-      "text_hi": "",
-      "tone": "default"
-    },
-    {
-      "type": "table",
-      "title": "",
-      "title_hi": "",
-      "caption": "Corrosion versus rancidity",
-      "caption_hi": "",
-      "headers": [
-        "Feature",
-        "Corrosion",
-        "Rancidity"
-      ],
-      "headers_hi": [],
-      "rows": [
-        [
-          "What happens",
-          "Metal is attacked by moisture, air and acids",
-          "Fats and oils in food are oxidised"
-        ],
-        [
-          "Visible sign",
-          "Rust on iron, black coating on silver, green coating on copper",
-          "Change in smell and taste of food"
-        ],
-        [
-          "Prevention",
-          "Painting, oiling or greasing iron articles",
-          "Adding antioxidants, using airtight containers, flushing with nitrogen"
-        ]
-      ],
-      "rows_hi": []
-    },
-    {
-      "type": "table",
-      "title": "",
-      "title_hi": "",
-      "caption": "Exothermic versus endothermic reactions",
-      "caption_hi": "",
-      "headers": [
-        "Feature",
-        "Exothermic reaction",
-        "Endothermic reaction"
-      ],
-      "headers_hi": [],
-      "rows": [
-        [
-          "Energy",
-          "Heat is released along with the products",
-          "Energy is absorbed from the surroundings"
-        ],
-        [
-          "What you feel",
-          "The container becomes warm",
-          "The container becomes cold"
-        ],
-        [
-          "Examples",
-          "CaO + H2O, burning of coal, burning of natural gas, respiration, decomposition of vegetable matter",
-          "CaCO3 on heating, 2FeSO4 on heating, electrolysis of water, Ba(OH)2 + NH4Cl"
-        ]
-      ],
-      "rows_hi": []
-    },
-    {
-      "type": "table",
-      "title": "",
-      "title_hi": "",
-      "caption": "All five reaction types at a glance — the most examined table of this chapter",
-      "caption_hi": "",
-      "headers": [
-        "Reaction type",
-        "General form",
-        "Key example",
-        "How to identify"
-      ],
-      "headers_hi": [],
-      "rows": [
-        [
-          "Combination",
-          "A + B → AB",
-          "CaO(s) + H2O(l) → Ca(OH)2(aq)",
-          "Two or more reactants give a single product"
-        ],
-        [
-          "Decomposition",
-          "AB → A + B",
-          "CaCO3(s) → CaO(s) + CO2(g), on heating",
-          "A single reactant breaks into two or more products"
-        ],
-        [
-          "Displacement",
-          "A + BC → AC + B",
-          "Fe(s) + CuSO4(aq) → FeSO4(aq) + Cu(s)",
-          "A more reactive element pushes out a less reactive one"
-        ],
-        [
-          "Double displacement",
-          "AB + CD → AD + CB",
-          "Na2SO4(aq) + BaCl2(aq) → BaSO4(s) + 2NaCl(aq)",
-          "Ions are exchanged; often a precipitate forms"
-        ],
-        [
-          "Redox",
-          "Oxidation + reduction together",
-          "CuO + H2 → Cu + H2O",
-          "One substance gains oxygen or loses hydrogen while the other does the opposite"
-        ]
-      ],
-      "rows_hi": []
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Exam-Focused Quick Revision",
-      "text_hi": ""
-    },
-    {
-      "type": "bullets",
-      "title": "",
-      "title_hi": "",
-      "ordered": false,
-      "items": [
-        "A complete chemical equation represents reactants, products and their physical states symbolically, and must always be balanced.",
-        "Balancing obeys the law of conservation of mass: atoms are neither created nor destroyed, only rearranged.",
-        "Combination reactions form one product; decomposition reactions break one reactant into two or more — they are opposites.",
-        "Exothermic reactions give out heat; endothermic reactions absorb energy.",
-        "Precipitation reactions produce an insoluble salt — BaSO4 is white, PbI2 is yellow.",
-        "Oxidation is gain of oxygen or loss of hydrogen; reduction is loss of oxygen or gain of hydrogen.",
-        "Remember the state symbols (s), (l), (g), (aq) and the conditions written above or below the arrow.",
-        "Corrosion (rust, blackened silver, green copper) and rancidity (oxidised fats and oils) are the two everyday effects of oxidation in this chapter.",
-        "Common answer to 'why paint iron articles?' — paint forms a barrier that keeps out moisture and air, so the iron does not corrode."
-      ],
-      "items_hi": []
     }
   ]
 }
