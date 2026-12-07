@@ -1,0 +1,1543 @@
+{
+  "schema_version": 1,
+  "title": "Carbon and its Compounds",
+  "title_hi": "कार्बन एवं उसके यौगिक",
+  "subtitle": "Competitive-exam micro-notes with activities, traps, charts, mindmaps & experiment diagrams.",
+  "subtitle_hi": "प्रतियोगी परीक्षाओं के लिए सूक्ष्म नोट्स: गतिविधियाँ, प्रश्न-जाल, चार्ट, माइंडमैप और प्रयोग आरेख।",
+  "subject": "",
+  "subject_hi": "",
+  "exam": "",
+  "exam_hi": "",
+  "chapter": "",
+  "chapter_hi": "",
+  "language": "bilingual",
+  "updated_at": "2026-12-07T09:34:40.020Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Introduction & Activity 4.1: Why Carbon Matters",
+      "text_hi": "भूमिका एवं गतिविधि 4.1: कार्बन का महत्त्व"
+    },
+    {
+      "type": "paragraph",
+      "text": "Food, clothes, medicines, books and all living structures are carbon-based. Yet carbon is scarce in nature: the earth's crust has only 0.02% carbon (as minerals such as carbonates, hydrogencarbonates, coal and petroleum) and the atmosphere has only 0.03% carbon dioxide. Activity 4.1 asks students to sort ten everyday items into 'metal', 'glass/clay' and 'others'; most items in the 'others' column are carbon compounds.",
+      "text_hi": "भोजन, वस्त्र, दवाइयाँ, पुस्तकें और सभी जीवित संरचनाएँ कार्बन-आधारित हैं। फिर भी प्रकृति में कार्बन बहुत कम है: भू-पर्पटी में केवल 0.02% कार्बन (कार्बोनेट, हाइड्रोजनकार्बोनेट, कोयला और पेट्रोलियम जैसे खनिजों के रूप में) तथा वायुमंडल में केवल 0.03% कार्बन डाइऑक्साइड है। गतिविधि 4.1 में दस दैनिक वस्तुओं को ‘धातु’, ‘काँच/मिट्टी’ और ‘अन्य’ में छाँटा जाता है; ‘अन्य’ स्तंभ की अधिकांश वस्तुएँ कार्बन के यौगिक होती हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Carbon in earth's crust = 0.02%; CO₂ in atmosphere = 0.03%.",
+        "Burning a carbon compound gives CO₂ (confirmed by the lime-water test: lime-water turns milky).",
+        "Exam Trap: Do not confuse the percentages: 0.02% is the crust (minerals), 0.03% is atmospheric CO₂.",
+        "All living structures are carbon based."
+      ],
+      "items_hi": [
+        "भू-पर्पटी में कार्बन = 0.02%; वायुमंडल में CO₂ = 0.03%।",
+        "कार्बन यौगिक जलने पर CO₂ देता है (चूने के पानी के दूधिया होने से पुष्टि)।",
+        "परीक्षा चेतावनी: प्रतिशत न मिलाएँ: 0.02% भू-पर्पटी (खनिज) के लिए और 0.03% वायुमंडलीय CO₂ के लिए है।",
+        "सभी जीवित संरचनाएँ कार्बन आधारित हैं।"
+      ]
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Carbon and its Compounds (Master Map)",
+        "label_hi": "कार्बन एवं उसके यौगिक (मुख्य माइंडमैप)",
+        "note": "",
+        "note_hi": "",
+        "children": [
+          {
+            "label": "Covalent Bonding",
+            "label_hi": "सहसंयोजी बंधन",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Sharing of electrons; noble gas configuration",
+                "label_hi": "इलेक्ट्रॉनों की साझेदारी; उत्कृष्ट गैस विन्यास",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Single (H₂, Cl₂), double (O₂), triple (N₂) bonds",
+                "label_hi": "एकल (H₂, Cl₂), द्वि (O₂), त्रि (N₂) बंध",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Low m.p./b.p.; poor conductors",
+                "label_hi": "निम्न गलनांक/क्वथनांक; विद्युत के कुचालक",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Versatile Nature",
+            "label_hi": "कार्बन की बहुमुखी प्रकृति",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Tetravalency + Catenation",
+                "label_hi": "चतुःसंयोजकता + शृंखलन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Saturated / unsaturated; chains, branches, rings",
+                "label_hi": "संतृप्त / असंतृप्त; शृंखला, शाखा, वलय",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Isomers, functional groups, homologous series",
+                "label_hi": "समावयवी, क्रियात्मक समूह, समजातीय श्रेणी",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Chemical Properties",
+            "label_hi": "रासायनिक गुण",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Combustion, Oxidation",
+                "label_hi": "दहन, ऑक्सीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Addition (Ni/Pd catalyst)",
+                "label_hi": "योगात्मक अभिक्रिया (Ni/Pd उत्प्रेरक)",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Substitution (sunlight, Cl₂)",
+                "label_hi": "प्रतिस्थापन (सूर्य का प्रकाश, Cl₂)",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Ethanol & Ethanoic Acid",
+            "label_hi": "एथेनॉल एवं एथेनोइक अम्ल",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Na reaction, dehydration at 443 K",
+                "label_hi": "Na से अभिक्रिया, 443 K पर निर्जलीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Esterification, saponification",
+                "label_hi": "एस्टरीकरण, साबुनीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Reaction with carbonates → CO₂",
+                "label_hi": "कार्बोनेट से अभिक्रिया → CO₂",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Soaps & Detergents",
+            "label_hi": "साबुन एवं अपमार्जक",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Micelle formation; emulsification",
+                "label_hi": "मिसेल निर्माण; पायसीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Scum with hard water (Ca²⁺/Mg²⁺)",
+                "label_hi": "कठोर जल (Ca²⁺/Mg²⁺) में स्कम",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Detergents work in hard water",
+                "label_hi": "अपमार्जक कठोर जल में भी कार्य करते हैं",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4.1 Bonding in Carbon – The Covalent Bond",
+      "text_hi": "4.1 कार्बन में बंधन – सहसंयोजी बंध"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carbon (atomic number 6; configuration 2, 4) has 4 valence electrons. To reach noble gas configuration by ionic bonding it would have to form C⁴⁻ (six protons holding ten electrons – difficult) or C⁴⁺ (removing four electrons leaves six protons holding just two electrons – needs huge energy). So carbon shares its valence electrons with other carbon atoms or with atoms of other elements. The shared electrons belong to the outermost shells of both atoms.",
+      "text_hi": "कार्बन (परमाणु क्रमांक 6; विन्यास 2, 4) के बाह्यतम कोश में 4 इलेक्ट्रॉन होते हैं। आयनिक बंधन से उत्कृष्ट गैस विन्यास पाने के लिए इसे C⁴⁻ बनाना होगा (छह प्रोटॉन के लिए दस इलेक्ट्रॉन थामना कठिन) या C⁴⁺ (चार इलेक्ट्रॉन हटाने पर छह प्रोटॉन के पास केवल दो इलेक्ट्रॉन बचते हैं – बहुत अधिक ऊर्जा चाहिए)। अतः कार्बन अपने संयोजकता इलेक्ट्रॉनों को अन्य कार्बन या अन्य तत्त्वों के परमाणुओं के साथ साझा करता है। साझा इलेक्ट्रॉन दोनों परमाणुओं के बाह्यतम कोश के होते हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Table 4.1 Melting and boiling points of some carbon compounds",
+      "caption_hi": "सारणी 4.1 कुछ कार्बन यौगिकों के गलनांक एवं क्वथनांक",
+      "headers": [
+        "Compound",
+        "Melting point (K)",
+        "Boiling point (K)"
+      ],
+      "headers_hi": [
+        "यौगिक",
+        "गलनांक (K)",
+        "क्वथनांक (K)"
+      ],
+      "rows": [
+        [
+          "Acetic acid (CH₃COOH)",
+          "290",
+          "391"
+        ],
+        [
+          "Chloroform (CHCl₃)",
+          "209",
+          "334"
+        ],
+        [
+          "Ethanol (CH₃CH₂OH)",
+          "156",
+          "351"
+        ],
+        [
+          "Methane (CH₄)",
+          "90",
+          "111"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "ऐसीटिक अम्ल (CH₃COOH)",
+          "290",
+          "391"
+        ],
+        [
+          "क्लोरोफॉर्म (CHCl₃)",
+          "209",
+          "334"
+        ],
+        [
+          "एथेनॉल (CH₃CH₂OH)",
+          "156",
+          "351"
+        ],
+        [
+          "मेथेन (CH₄)",
+          "90",
+          "111"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Ionic vs Covalent Compounds",
+      "caption_hi": "आयनिक बनाम सहसंयोजी यौगिक",
+      "headers": [
+        "Property",
+        "Ionic compounds",
+        "Covalent (carbon) compounds"
+      ],
+      "headers_hi": [
+        "गुण",
+        "आयनिक यौगिक",
+        "सहसंयोजी (कार्बन) यौगिक"
+      ],
+      "rows": [
+        [
+          "Bond formation",
+          "Transfer (gain/loss) of electrons",
+          "Sharing of electron pair"
+        ],
+        [
+          "Melting / boiling points",
+          "High",
+          "Low (e.g., CH₄: 90 K / 111 K)"
+        ],
+        [
+          "Electrical conduction",
+          "Conduct in molten state or in solution",
+          "Generally poor conductors – no ions formed"
+        ],
+        [
+          "Forces",
+          "Strong attraction between ions",
+          "Strong bonds inside molecule, weak intermolecular forces"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "बंध निर्माण",
+          "इलेक्ट्रॉनों का स्थानांतरण (ग्रहण/त्याग)",
+          "इलेक्ट्रॉन युग्म की साझेदारी"
+        ],
+        [
+          "गलनांक / क्वथनांक",
+          "उच्च",
+          "निम्न (जैसे CH₄: 90 K / 111 K)"
+        ],
+        [
+          "विद्युत चालकता",
+          "गलित अवस्था या विलयन में चालक",
+          "सामान्यतः कुचालक – आयन नहीं बनते"
+        ],
+        [
+          "बल",
+          "आयनों के बीच प्रबल आकर्षण",
+          "अणु के भीतर प्रबल बंध, अंतराण्विक बल दुर्बल"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "H₂: each H has 1 electron in K shell; shares one pair → single bond (H–H); attains He configuration (2 electrons).",
+        "Cl₂: Cl (atomic no. 17; 2, 8, 7) shares one pair → single bond.",
+        "O₂: O (atomic no. 8; 2, 6) needs 2 more electrons; two shared pairs → double bond (O=O).",
+        "N₂: N (atomic no. 7; 2, 5) shares three pairs → triple bond (N≡N).",
+        "NH₃: three N–H single bonds; H₂O: two O–H single bonds.",
+        "CH₄: carbon (tetravalent) shares 4 electrons with 4 H atoms; major component of bio-gas and CNG.",
+        "In-text answer: CO₂ has two C=O double bonds (O=C=O, 4 shared pairs); S₈ is a ring where each S forms two single bonds with neighbouring S atoms.",
+        "Exam Trap: Covalent compounds are poor conductors because shared electrons form no charged particles; low m.p./b.p. arise from weak intermolecular forces, NOT weak bonds within the molecule."
+      ],
+      "items_hi": [
+        "H₂: प्रत्येक H के K कोश में 1 इलेक्ट्रॉन; एक युग्म साझा → एकल बंध (H–H); He विन्यास (2 इलेक्ट्रॉन) प्राप्त होता है।",
+        "Cl₂: Cl (परमाणु क्रमांक 17; 2, 8, 7) एक युग्म साझा करता है → एकल बंध।",
+        "O₂: O (परमाणु क्रमांक 8; 2, 6) को 2 इलेक्ट्रॉन और चाहिए; दो साझा युग्म → द्वि-बंध (O=O)।",
+        "N₂: N (परमाणु क्रमांक 7; 2, 5) तीन युग्म साझा करता है → त्रि-बंध (N≡N)।",
+        "NH₃: तीन N–H एकल बंध; H₂O: दो O–H एकल बंध।",
+        "CH₄: चतुःसंयोजी कार्बन 4 H परमाणुओं से 4 इलेक्ट्रॉन साझा करता है; बायो-गैस और CNG का प्रमुख घटक।",
+        "पाठ्य-प्रश्न उत्तर: CO₂ में दो C=O द्वि-बंध (O=C=O, 4 साझा युग्म); S₈ वलय है जिसमें प्रत्येक S पड़ोसी दो S से एकल बंध बनाता है।",
+        "परीक्षा चेतावनी: सहसंयोजी यौगिक कुचालक होते हैं क्योंकि आवेशित कण नहीं बनते; निम्न गलनांक/क्वथनांक का कारण अंतराण्विक बलों की दुर्बलता है, अणु के भीतर बंध की दुर्बलता नहीं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Allotropes of Carbon (More to Know)",
+      "text_hi": "कार्बन के अपररूप (और जानिए)"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Diamond vs Graphite vs Fullerene",
+      "caption_hi": "हीरा बनाम ग्रेफाइट बनाम फुलरीन",
+      "headers": [
+        "Feature",
+        "Diamond",
+        "Graphite",
+        "Fullerene (C-60)"
+      ],
+      "headers_hi": [
+        "विशेषता",
+        "हीरा",
+        "ग्रेफाइट",
+        "फुलरीन (C-60)"
+      ],
+      "rows": [
+        [
+          "Bonding",
+          "Each C bonded to 4 other C atoms; rigid 3-D structure",
+          "Each C bonded to 3 other C in same plane; hexagonal arrays; one double bond per C; layers stacked",
+          "60 C atoms arranged in the shape of a football"
+        ],
+        [
+          "Key property",
+          "Hardest substance known",
+          "Smooth and slippery; very good conductor of electricity",
+          "Named after architect Buckminster Fuller's geodesic dome"
+        ],
+        [
+          "Special note",
+          "Synthesised from pure carbon at very high pressure and temperature; small but indistinguishable from natural",
+          "Unlike other non-metals, it conducts electricity",
+          "First fullerene identified was C-60 (Buckminsterfullerene)"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "बंधन",
+          "प्रत्येक C चार अन्य C से बंधित; दृढ़ त्रि-आयामी संरचना",
+          "प्रत्येक C एक ही तल में तीन अन्य C से बंधित; षट्कोणीय व्यूह; प्रति C एक द्वि-बंध; परतें एक के ऊपर एक",
+          "60 C परमाणु फुटबॉल के आकार में व्यवस्थित"
+        ],
+        [
+          "मुख्य गुण",
+          "ज्ञात सबसे कठोर पदार्थ",
+          "चिकना और फिसलनदार; विद्युत का अच्छा चालक",
+          "वास्तुकार बकमिंस्टर फुलर के जियोडेसिक गुंबद के नाम पर"
+        ],
+        [
+          "विशेष टिप्पणी",
+          "शुद्ध कार्बन को अति उच्च दाब व ताप पर रखकर बनाया जाता है; छोटे पर प्राकृतिक हीरे से अप्रभेद्य",
+          "अन्य अधातुओं के विपरीत विद्युत चालक",
+          "पहचाना गया प्रथम फुलरीन C-60 (बकमिंस्टरफुलरीन) था"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Diamond and graphite have the same chemical properties but very different physical properties – only the arrangement of carbon atoms differs.",
+        "Exam Trap: Graphite is a non-metal yet a very good conductor of electricity.",
+        "Exam Trap: Fullerene is named after Buckminster Fuller (US architect), not after its discoverer."
+      ],
+      "items_hi": [
+        "हीरे और ग्रेफाइट के रासायनिक गुण समान हैं पर भौतिक गुण बहुत भिन्न हैं – अंतर केवल कार्बन परमाणुओं की व्यवस्था का है।",
+        "परीक्षा चेतावनी: ग्रेफाइट अधातु होते हुए भी विद्युत का बहुत अच्छा चालक है।",
+        "परीक्षा चेतावनी: फुलरीन का नाम अमेरिकी वास्तुकार बकमिंस्टर फुलर के नाम पर है, खोजकर्ता के नाम पर नहीं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4.2 Versatile Nature of Carbon",
+      "text_hi": "4.2 कार्बन की बहुमुखी प्रकृति"
+    },
+    {
+      "type": "paragraph",
+      "text": "The number of known carbon compounds is estimated in millions – far more than the compounds of all other elements put together. Two factors explain this: (i) Catenation – the unique ability of carbon to bond with other carbon atoms forming long chains, branched chains and rings, linked by single, double or triple bonds; (ii) Tetravalency – valency of four lets carbon bond with four other atoms (C, H, O, N, S, Cl, etc.).",
+      "text_hi": "ज्ञात कार्बन यौगिकों की संख्या लाखों में आँकी गई है – अन्य सभी तत्त्वों के यौगिकों के कुल योग से कहीं अधिक। इसके दो कारण हैं: (i) शृंखलन – कार्बन की अन्य कार्बन परमाणुओं से जुड़कर लंबी शृंखला, शाखित शृंखला और वलय बनाने की अद्वितीय क्षमता, जिनमें एकल, द्वि या त्रि बंध हो सकते हैं; (ii) चतुःसंयोजकता – चार संयोजकता के कारण कार्बन चार अन्य परमाणुओं (C, H, O, N, S, Cl आदि) से बंध बनाता है।",
+      "tone": "default"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Silicon forms hydrogen compounds with chains of only up to seven or eight atoms, and these are very reactive.",
+        "The C–C bond is very strong and stable; C bonds with most elements are strong because carbon's small size lets the nucleus hold the shared electron pairs strongly.",
+        "Organic compounds: once thought to need a 'vital force'; Friedrich Wöhler disproved this in 1828 by preparing urea from ammonium cyanate.",
+        "Exam Trap: Carbides, oxides of carbon, carbonate and hydrogencarbonate salts are carbon compounds but are NOT studied under organic chemistry."
+      ],
+      "items_hi": [
+        "सिलिकॉन हाइड्रोजन के साथ केवल सात-आठ परमाणुओं तक की शृंखला बनाता है और ये यौगिक अत्यंत क्रियाशील होते हैं।",
+        "C–C बंध अत्यंत प्रबल व स्थायी है; कार्बन का छोटा आकार नाभिक को साझा इलेक्ट्रॉन युग्म दृढ़ता से थामने देता है, इसलिए अन्य तत्त्वों से भी प्रबल बंध बनते हैं।",
+        "कार्बनिक यौगिक: पहले माना जाता था कि इनके लिए ‘प्राण-शक्ति’ आवश्यक है; फ्रेडरिक वोहलर ने 1828 में अमोनियम सायनेट से यूरिया बनाकर इसे गलत सिद्ध किया।",
+        "परीक्षा चेतावनी: कार्बाइड, कार्बन के ऑक्साइड, कार्बोनेट और हाइड्रोजनकार्बोनेट लवण कार्बन यौगिक हैं पर कार्बनिक रसायन में नहीं पढ़े जाते।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.2.1 Saturated and Unsaturated Carbon Compounds",
+      "text_hi": "4.2.1 संतृप्त एवं असंतृप्त कार्बन यौगिक"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Ethane C₂H₆: link C–C by single bond, then each C takes three H. Propane C₃H₈ also has only single bonds.",
+        "Ethene C₂H₄: after C–C and H atoms, one valency per C remains → a double bond (C=C).",
+        "Ethyne C₂H₂: needs a triple bond (C≡C) between the two carbons.",
+        "Saturated compounds (only single bonds) are normally not very reactive; unsaturated compounds (double or triple bonds) are more reactive."
+      ],
+      "items_hi": [
+        "एथेन C₂H₆: C–C एकल बंध, फिर प्रत्येक C तीन H लेता है। प्रोपेन C₃H₈ में भी केवल एकल बंध हैं।",
+        "एथीन C₂H₄: C–C और H के बाद प्रत्येक C की एक संयोजकता शेष रहती है → द्वि-बंध (C=C)।",
+        "एथाइन C₂H₂: दोनों कार्बनों के बीच त्रि-बंध (C≡C) आवश्यक है।",
+        "संतृप्त यौगिक (केवल एकल बंध) सामान्यतः अधिक क्रियाशील नहीं होते; असंतृप्त यौगिक (द्वि या त्रि बंध) अधिक क्रियाशील होते हैं।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Saturated vs Unsaturated Hydrocarbons",
+      "caption_hi": "संतृप्त बनाम असंतृप्त हाइड्रोकार्बन",
+      "headers": [
+        "Feature",
+        "Alkanes (saturated)",
+        "Alkenes",
+        "Alkynes"
+      ],
+      "headers_hi": [
+        "विशेषता",
+        "ऐल्केन (संतृप्त)",
+        "ऐल्कीन",
+        "ऐल्काइन"
+      ],
+      "rows": [
+        [
+          "Bonds between carbons",
+          "Only single",
+          "One or more double",
+          "One or more triple"
+        ],
+        [
+          "General formula",
+          "CₙH₂ₙ₊₂",
+          "CₙH₂ₙ (n = 2, 3, 4…)",
+          "CₙH₂ₙ₋₂"
+        ],
+        [
+          "Example",
+          "Methane CH₄, Ethane C₂H₆",
+          "Ethene C₂H₄",
+          "Ethyne C₂H₂"
+        ],
+        [
+          "Flame on burning",
+          "Generally clean flame",
+          "Yellow flame with lots of black smoke",
+          "Yellow sooty flame"
+        ],
+        [
+          "Reactivity",
+          "Fairly unreactive; substitution",
+          "More reactive; addition",
+          "More reactive; addition"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "कार्बनों के बीच बंध",
+          "केवल एकल",
+          "एक या अधिक द्वि",
+          "एक या अधिक त्रि"
+        ],
+        [
+          "सामान्य सूत्र",
+          "CₙH₂ₙ₊₂",
+          "CₙH₂ₙ (n = 2, 3, 4…)",
+          "CₙH₂ₙ₋₂"
+        ],
+        [
+          "उदाहरण",
+          "मेथेन CH₄, एथेन C₂H₆",
+          "एथीन C₂H₄",
+          "एथाइन C₂H₂"
+        ],
+        [
+          "जलने पर ज्वाला",
+          "सामान्यतः स्वच्छ ज्वाला",
+          "पीली ज्वाला, बहुत काला धुआँ",
+          "पीली कज्जली ज्वाला"
+        ],
+        [
+          "क्रियाशीलता",
+          "अपेक्षाकृत अक्रिय; प्रतिस्थापन",
+          "अधिक क्रियाशील; योगात्मक",
+          "अधिक क्रियाशील; योगात्मक"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.2.2 Chains, Branches and Rings",
+      "text_hi": "4.2.2 शृंखलाएँ, शाखाएँ और वलय"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Table 4.2 Saturated compounds of carbon and hydrogen (alkanes)",
+      "caption_hi": "सारणी 4.2 कार्बन व हाइड्रोजन के संतृप्त यौगिक (ऐल्केन)",
+      "headers": [
+        "No. of C atoms",
+        "Name",
+        "Formula",
+        "Condensed structure",
+        "Molecular mass (u)"
+      ],
+      "headers_hi": [
+        "C परमाणुओं की संख्या",
+        "नाम",
+        "सूत्र",
+        "संघनित संरचना",
+        "आण्विक द्रव्यमान (u)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Methane",
+          "CH₄",
+          "CH₄",
+          "16"
+        ],
+        [
+          "2",
+          "Ethane",
+          "C₂H₆",
+          "CH₃–CH₃",
+          "30"
+        ],
+        [
+          "3",
+          "Propane",
+          "C₃H₈",
+          "CH₃–CH₂–CH₃",
+          "44"
+        ],
+        [
+          "4",
+          "Butane",
+          "C₄H₁₀",
+          "CH₃–CH₂–CH₂–CH₃",
+          "58"
+        ],
+        [
+          "5",
+          "Pentane",
+          "C₅H₁₂",
+          "CH₃–(CH₂)₃–CH₃",
+          "72"
+        ],
+        [
+          "6",
+          "Hexane",
+          "C₆H₁₄",
+          "CH₃–(CH₂)₄–CH₃",
+          "86"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "1",
+          "मेथेन",
+          "CH₄",
+          "CH₄",
+          "16"
+        ],
+        [
+          "2",
+          "एथेन",
+          "C₂H₆",
+          "CH₃–CH₃",
+          "30"
+        ],
+        [
+          "3",
+          "प्रोपेन",
+          "C₃H₈",
+          "CH₃–CH₂–CH₃",
+          "44"
+        ],
+        [
+          "4",
+          "ब्यूटेन",
+          "C₄H₁₀",
+          "CH₃–CH₂–CH₂–CH₃",
+          "58"
+        ],
+        [
+          "5",
+          "पेंटेन",
+          "C₅H₁₂",
+          "CH₃–(CH₂)₃–CH₃",
+          "72"
+        ],
+        [
+          "6",
+          "हेक्सेन",
+          "C₆H₁₄",
+          "CH₃–(CH₂)₄–CH₃",
+          "86"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Structural isomers: compounds with the same molecular formula but different structures, e.g., butane C₄H₁₀ has a straight chain and a branched chain (2-methylpropane) form.",
+        "Pentane has 3 structural isomers: n-pentane, 2-methylbutane, 2,2-dimethylpropane.",
+        "Cyclohexane: C₆H₁₂ (ring, saturated). Cyclopentane: C₅H₁₀.",
+        "Benzene: C₆H₆ – a ring with alternating double bonds (unsaturated).",
+        "Hydrocarbons contain only C and H. Saturated hydrocarbons = alkanes; with double bond(s) = alkenes; with triple bond(s) = alkynes.",
+        "Exam Trap: Cyclohexane (C₆H₁₂) fits CₙH₂ₙ, not CₙH₂ₙ₊₂, because it is a ring; straight, branched and cyclic compounds can each be saturated or unsaturated."
+      ],
+      "items_hi": [
+        "संरचनात्मक समावयवी: समान अणुसूत्र पर भिन्न संरचना वाले यौगिक, जैसे ब्यूटेन C₄H₁₀ का सीधी शृंखला और शाखित शृंखला (2-मेथिलप्रोपेन) रूप।",
+        "पेंटेन के 3 संरचनात्मक समावयवी हैं: n-पेंटेन, 2-मेथिलब्यूटेन, 2,2-डाइमेथिलप्रोपेन।",
+        "साइक्लोहेक्सेन: C₆H₁₂ (वलय, संतृप्त)। साइक्लोपेंटेन: C₅H₁₀।",
+        "बेन्ज़ीन: C₆H₆ – एकांतर द्वि-बंध वाला वलय (असंतृप्त)।",
+        "हाइड्रोकार्बन में केवल C और H होते हैं। संतृप्त = ऐल्केन; द्वि-बंध वाले = ऐल्कीन; त्रि-बंध वाले = ऐल्काइन।",
+        "परीक्षा चेतावनी: वलय होने के कारण साइक्लोहेक्सेन (C₆H₁₂) CₙH₂ₙ पर बैठता है, CₙH₂ₙ₊₂ पर नहीं; सीधी, शाखित और चक्रीय शृंखलाएँ संतृप्त या असंतृप्त हो सकती हैं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.2.3 Will You Be My Friend? – Heteroatoms & Functional Groups",
+      "text_hi": "4.2.3 क्या तुम मेरे मित्र बनोगे? – विषम परमाणु एवं क्रियात्मक समूह"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carbon also bonds with halogens, oxygen, nitrogen and sulphur. When one or more hydrogens of a hydrocarbon chain are replaced by such elements (keeping carbon's valency satisfied), the replacing element is called a heteroatom. The heteroatom or group containing it confers specific properties regardless of chain length – hence it is called a functional group, attached through its free valency by replacing a hydrogen atom.",
+      "text_hi": "कार्बन हैलोजन, ऑक्सीजन, नाइट्रोजन और सल्फर से भी बंध बनाता है। जब हाइड्रोकार्बन शृंखला के एक या अधिक हाइड्रोजन ऐसे तत्त्वों से प्रतिस्थापित हो जाते हैं (कार्बन की संयोजकता पूर्ण रहते हुए), तो प्रतिस्थापक तत्त्व विषम परमाणु कहलाता है। विषम परमाणु या उसे समाहित करने वाला समूह शृंखला की लंबाई से स्वतंत्र विशिष्ट गुण देता है – इसलिए इसे क्रियात्मक समूह कहते हैं, जो अपनी मुक्त संयोजकता से जुड़कर हाइड्रोजन परमाणु को प्रतिस्थापित करता है।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Table 4.3 Some functional groups in carbon compounds",
+      "caption_hi": "सारणी 4.3 कार्बन यौगिकों में कुछ क्रियात्मक समूह",
+      "headers": [
+        "Hetero atom",
+        "Class of compounds",
+        "Functional group"
+      ],
+      "headers_hi": [
+        "विषम परमाणु",
+        "यौगिक का वर्ग",
+        "क्रियात्मक समूह"
+      ],
+      "rows": [
+        [
+          "Cl / Br",
+          "Halo-alkane (chloro / bromo)",
+          "–Cl, –Br (substitutes for H atom)"
+        ],
+        [
+          "Oxygen",
+          "Alcohol",
+          "–OH"
+        ],
+        [
+          "Oxygen",
+          "Aldehyde",
+          "–CHO (–C(=O)–H)"
+        ],
+        [
+          "Oxygen",
+          "Ketone",
+          "–C(=O)– (>C=O)"
+        ],
+        [
+          "Oxygen",
+          "Carboxylic acid",
+          "–COOH (–C(=O)–OH)"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "Cl / Br",
+          "हैलो-ऐल्केन (क्लोरो / ब्रोमो)",
+          "–Cl, –Br (H परमाणु का प्रतिस्थापन)"
+        ],
+        [
+          "ऑक्सीजन",
+          "ऐल्कोहॉल",
+          "–OH"
+        ],
+        [
+          "ऑक्सीजन",
+          "ऐल्डिहाइड",
+          "–CHO (–C(=O)–H)"
+        ],
+        [
+          "ऑक्सीजन",
+          "कीटोन",
+          "–C(=O)– (>C=O)"
+        ],
+        [
+          "ऑक्सीजन",
+          "कार्बोक्सिलिक अम्ल",
+          "–COOH (–C(=O)–OH)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.2.4 Homologous Series (Activity 4.2)",
+      "text_hi": "4.2.4 समजातीय श्रेणी (गतिविधि 4.2)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Homologous series: a series of compounds in which the same functional group substitutes hydrogen in carbon chains of different lengths, e.g., CH₃OH, C₂H₅OH, C₃H₇OH, C₄H₉OH.",
+        "Successive members differ by a –CH₂– unit = 14 u (12 + 2×1), e.g., CH₄ and C₂H₆; C₂H₆ and C₃H₈; C₃H₈ and C₄H₁₀.",
+        "Alkene series: C₂H₄, C₃H₆, C₄H₈, C₅H₁₀ → general formula CₙH₂ₙ. Alkanes: CₙH₂ₙ₊₂; Alkynes: CₙH₂ₙ₋₂.",
+        "Physical properties (m.p., b.p., solubility) show gradation as molecular mass increases.",
+        "Exam Trap: Chemical properties are determined by the functional group alone, so they remain similar throughout a homologous series."
+      ],
+      "items_hi": [
+        "समजातीय श्रेणी: यौगिकों की ऐसी श्रेणी जिसमें भिन्न लंबाई की कार्बन शृंखलाओं में हाइड्रोजन को वही क्रियात्मक समूह प्रतिस्थापित करता है, जैसे CH₃OH, C₂H₅OH, C₃H₇OH, C₄H₉OH।",
+        "क्रमागत सदस्यों में –CH₂– इकाई का अंतर = 14 u (12 + 2×1), जैसे CH₄ और C₂H₆; C₂H₆ और C₃H₈; C₃H₈ और C₄H₁₀।",
+        "ऐल्कीन श्रेणी: C₂H₄, C₃H₆, C₄H₈, C₅H₁₀ → सामान्य सूत्र CₙH₂ₙ। ऐल्केन: CₙH₂ₙ₊₂; ऐल्काइन: CₙH₂ₙ₋₂।",
+        "आण्विक द्रव्यमान बढ़ने पर भौतिक गुणों (गलनांक, क्वथनांक, विलेयता) में क्रमिक परिवर्तन होता है।",
+        "परीक्षा चेतावनी: रासायनिक गुण केवल क्रियात्मक समूह से निर्धारित होते हैं, इसलिए पूरी समजातीय श्रेणी में समान रहते हैं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.2.5 Nomenclature of Carbon Compounds",
+      "text_hi": "4.2.5 कार्बन यौगिकों का नामकरण"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Step (i): Count carbon atoms – three carbons = propane.",
+        "Step (ii): Functional group is shown by prefix or suffix (Table 4.4).",
+        "Step (iii): If the suffix begins with a vowel (a, e, i, o, u), drop the final ‘e’ of the chain name: propane – e = propan + one = propanone.",
+        "Step (iv): For unsaturation, replace ‘ane’ by ‘ene’ (double bond) or ‘yne’ (triple bond): propene, propyne.",
+        "Exam Trap: Halogens (chloro/bromo) are PREFIXES; alcohol/aldehyde/ketone/acid/ene/yne are SUFFIXES. Alcohol → methanol, ethanol, propanol, butanol."
+      ],
+      "items_hi": [
+        "चरण (i): कार्बन परमाणु गिनें – तीन कार्बन = प्रोपेन।",
+        "चरण (ii): क्रियात्मक समूह उपसर्ग या प्रत्यय से दर्शाया जाता है (सारणी 4.4)।",
+        "चरण (iii): यदि प्रत्यय स्वर (a, e, i, o, u) से शुरू हो तो शृंखला नाम का अंतिम ‘e’ हटाएँ: प्रोपेन – e = प्रोपैन + one = प्रोपेनोन।",
+        "चरण (iv): असंतृप्तता के लिए ‘ane’ को ‘ene’ (द्वि-बंध) या ‘yne’ (त्रि-बंध) से बदलें: प्रोपीन, प्रोपाइन।",
+        "परीक्षा चेतावनी: हैलोजन (क्लोरो/ब्रोमो) उपसर्ग हैं; ऐल्कोहॉल/ऐल्डिहाइड/कीटोन/अम्ल/ene/yne प्रत्यय हैं। ऐल्कोहॉल → मेथेनॉल, एथेनॉल, प्रोपेनॉल, ब्यूटेनॉल।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Table 4.4 Nomenclature of organic compounds (three-carbon examples)",
+      "caption_hi": "सारणी 4.4 कार्बनिक यौगिकों का नामकरण (तीन-कार्बन उदाहरण)",
+      "headers": [
+        "Class",
+        "Prefix / Suffix",
+        "Example name",
+        "Formula"
+      ],
+      "headers_hi": [
+        "वर्ग",
+        "उपसर्ग / प्रत्यय",
+        "उदाहरण नाम",
+        "सूत्र"
+      ],
+      "rows": [
+        [
+          "Halo alkane",
+          "Prefix – chloro, bromo",
+          "Chloropropane / Bromopropane",
+          "CH₃CH₂CH₂Cl / CH₃CH₂CH₂Br"
+        ],
+        [
+          "Alcohol",
+          "Suffix – ol",
+          "Propanol",
+          "CH₃CH₂CH₂OH"
+        ],
+        [
+          "Aldehyde",
+          "Suffix – al",
+          "Propanal",
+          "CH₃CH₂CHO"
+        ],
+        [
+          "Ketone",
+          "Suffix – one",
+          "Propanone",
+          "CH₃COCH₃"
+        ],
+        [
+          "Carboxylic acid",
+          "Suffix – oic acid",
+          "Propanoic acid",
+          "CH₃CH₂COOH"
+        ],
+        [
+          "Alkene",
+          "Suffix – ene",
+          "Propene",
+          "CH₃CH=CH₂"
+        ],
+        [
+          "Alkyne",
+          "Suffix – yne",
+          "Propyne",
+          "CH₃C≡CH"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "हैलो ऐल्केन",
+          "उपसर्ग – क्लोरो, ब्रोमो",
+          "क्लोरोप्रोपेन / ब्रोमोप्रोपेन",
+          "CH₃CH₂CH₂Cl / CH₃CH₂CH₂Br"
+        ],
+        [
+          "ऐल्कोहॉल",
+          "प्रत्यय – ol",
+          "प्रोपेनॉल",
+          "CH₃CH₂CH₂OH"
+        ],
+        [
+          "ऐल्डिहाइड",
+          "प्रत्यय – al",
+          "प्रोपेनल",
+          "CH₃CH₂CHO"
+        ],
+        [
+          "कीटोन",
+          "प्रत्यय – one",
+          "प्रोपेनोन",
+          "CH₃COCH₃"
+        ],
+        [
+          "कार्बोक्सिलिक अम्ल",
+          "प्रत्यय – oic acid",
+          "प्रोपेनोइक अम्ल",
+          "CH₃CH₂COOH"
+        ],
+        [
+          "ऐल्कीन",
+          "प्रत्यय – ene",
+          "प्रोपीन",
+          "CH₃CH=CH₂"
+        ],
+        [
+          "ऐल्काइन",
+          "प्रत्यय – yne",
+          "प्रोपाइन",
+          "CH₃C≡CH"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "In-text answers: Ethanoic acid = CH₃COOH; Butanone = CH₃COCH₂CH₃; Hexanal = CH₃(CH₂)₄CHO; Bromopentane can show structural isomers (position of Br).",
+        "Naming: CH₃CH₂Br = bromoethane; HCHO (H–C(=O)–H) = methanal; CH₃CH₂CH₂CH₂C≡CH type chain with triple bond ending = hexyne (as per figure, a 6-carbon alkyne)."
+      ],
+      "items_hi": [
+        "पाठ्य-उत्तर: एथेनोइक अम्ल = CH₃COOH; ब्यूटेनोन = CH₃COCH₂CH₃; हेक्सेनल = CH₃(CH₂)₄CHO; ब्रोमोपेंटेन में Br की स्थिति के कारण संरचनात्मक समावयवी संभव हैं।",
+        "नामकरण: CH₃CH₂Br = ब्रोमोएथेन; HCHO (H–C(=O)–H) = मेथेनल; चित्र की त्रि-बंध वाली 6-कार्बन शृंखला = हेक्साइन।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4.3 Chemical Properties of Carbon Compounds",
+      "text_hi": "4.3 कार्बन यौगिकों के रासायनिक गुण"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.3.1 Combustion (Activities 4.3 & 4.4)",
+      "text_hi": "4.3.1 दहन (गतिविधियाँ 4.3 एवं 4.4)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Carbon in all allotropic forms burns in oxygen: C + O₂ → CO₂ + heat and light.",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O + heat and light (balanced).",
+        "CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O + heat and light (balanced).",
+        "Activity 4.3 (teacher's assistance needed): burn naphthalene, camphor, alcohol on a spatula; hold a metal plate above the flame – sooty deposit shows unsaturated/carbon-rich compound.",
+        "Activity 4.4: adjust the air hole of a bunsen burner – limited air gives yellow sooty flame; sufficient air gives clean blue flame.",
+        "Saturated hydrocarbons burn with a clean flame; unsaturated ones give a yellow flame with lots of black smoke. Limited air causes incomplete combustion even in saturated hydrocarbons → sooty flame.",
+        "Blackened bottom of cooking vessel = air holes blocked, fuel wasted and burning incompletely (Exercise Q3 answer: b).",
+        "Coal and petroleum contain N and S; burning gives oxides of sulphur and nitrogen – major pollutants.",
+        "Exam Trap: Soot is carbon. Yellow colour of a candle flame is due to glowing of heated carbon particles of incomplete combustion."
+      ],
+      "items_hi": [
+        "कार्बन के सभी अपररूप ऑक्सीजन में जलते हैं: C + O₂ → CO₂ + ऊष्मा व प्रकाश।",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O + ऊष्मा व प्रकाश (संतुलित)।",
+        "CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O + ऊष्मा व प्रकाश (संतुलित)।",
+        "गतिविधि 4.3 (शिक्षक की सहायता से): चम्मच पर नैफ्थलीन, कपूर, ऐल्कोहॉल जलाएँ; ज्वाला के ऊपर धातु की प्लेट रखें – कज्जली जमाव कार्बन-समृद्ध/असंतृप्त यौगिक दर्शाता है।",
+        "गतिविधि 4.4: बन्सन बर्नर का वायु छिद्र समायोजित करें – कम वायु से पीली कज्जली ज्वाला; पर्याप्त वायु से स्वच्छ नीली ज्वाला।",
+        "संतृप्त हाइड्रोकार्बन स्वच्छ ज्वाला से जलते हैं; असंतृप्त पीली ज्वाला और बहुत काले धुएँ के साथ। वायु सीमित होने पर संतृप्त में भी अपूर्ण दहन से कज्जली ज्वाला बनती है।",
+        "खाना पकाने के बर्तन की तली का काला होना = वायु छिद्र बंद, ईंधन व्यर्थ और अपूर्ण दहन (अभ्यास प्र.3 उत्तर: b)।",
+        "कोयले और पेट्रोलियम में N व S होते हैं; जलने पर सल्फर व नाइट्रोजन के ऑक्साइड बनते हैं – प्रमुख प्रदूषक।",
+        "परीक्षा चेतावनी: कज्जल (कालिख) कार्बन है। मोमबत्ती की ज्वाला का पीला रंग अपूर्ण दहन से बने तप्त कार्बन कणों के दीप्त होने के कारण है।"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Do You Know: A flame is produced only when gaseous substances burn. Wood/charcoal initially burn with flame as volatile substances vapourise; coal/charcoal in an ‘angithi’ may only glow red without a flame.",
+        "Luminous flame: atoms of the gaseous substance are heated and glow; each element's colour is characteristic (heat a copper wire in a gas flame to see its colour).",
+        "More to Know: Coal = remains of trees, ferns and plants from millions of years ago, buried and pressed under earth and rock. Oil and gas = remains of tiny sea plants and animals, covered by silt and attacked by bacteria under high pressure; oil and gas trapped in porous rock like water in a sponge.",
+        "Coal and petroleum are called fossil fuels because they form from the remains (fossils) of ancient organisms."
+      ],
+      "items_hi": [
+        "क्या आप जानते हैं: ज्वाला केवल गैसीय पदार्थों के जलने से बनती है। लकड़ी/चारकोल आरंभ में वाष्पशील पदार्थों के वाष्पित होकर जलने से ज्वाला देते हैं; ‘अँगीठी’ में कोयला/चारकोल केवल लाल दहकता है, ज्वाला नहीं देता।",
+        "दीप्त ज्वाला: गैसीय पदार्थ के परमाणु गर्म होकर चमकते हैं; प्रत्येक तत्त्व का रंग अभिलाक्षणिक होता है (गैस ज्वाला में ताँबे का तार गर्म करके रंग देखें)।",
+        "और जानिए: कोयला = करोड़ों वर्ष पूर्व के पेड़-पौधों, फर्न के अवशेष जो पृथ्वी और चट्टानों की परतों के दबाव से बने। तेल व गैस = समुद्र के सूक्ष्म पौधों-जंतुओं के अवशेष, गाद से ढके, जीवाणुओं द्वारा अपघटित, उच्च दाब में; तेल-गैस छिद्रयुक्त चट्टान में स्पंज में पानी की तरह फँस जाते हैं।",
+        "कोयला और पेट्रोलियम को जीवाश्म ईंधन कहते हैं क्योंकि ये प्राचीन जीवों के अवशेषों (जीवाश्मों) से बने हैं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.3.2 Oxidation (Activity 4.5)",
+      "text_hi": "4.3.2 ऑक्सीकरण (गतिविधि 4.5)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 4.5: warm about 3 mL ethanol gently in a water bath; add 5% alkaline KMnO₄ drop by drop. The purple colour disappears at first (KMnO₄ is used up); once all ethanol is oxidised, excess KMnO₄ colour persists.",
+        "CH₃CH₂OH → CH₃COOH using alkaline KMnO₄ + heat, or acidified K₂Cr₂O₇ + heat.",
+        "Oxidising agents add oxygen to other substances: alkaline KMnO₄ and acidified K₂Cr₂O₇.",
+        "Exam Trap: Ethanol → ethanoic acid is oxidation because oxygen is added. Acidified K₂Cr₂O₇ changes from orange to green (standard exam fact)."
+      ],
+      "items_hi": [
+        "गतिविधि 4.5: लगभग 3 mL एथेनॉल को जल-ऊष्मक में धीरे गर्म करें; 5% क्षारीय KMnO₄ बूँद-बूँद डालें। आरंभ में बैंगनी रंग गायब हो जाता है (KMnO₄ व्यय); सारा एथेनॉल ऑक्सीकृत होने पर अधिक KMnO₄ का रंग बना रहता है।",
+        "CH₃CH₂OH → CH₃COOH, क्षारीय KMnO₄ + ऊष्मा या अम्लीकृत K₂Cr₂O₇ + ऊष्मा से।",
+        "ऑक्सीकारक अन्य पदार्थों में ऑक्सीजन जोड़ते हैं: क्षारीय KMnO₄ और अम्लीकृत K₂Cr₂O₇।",
+        "परीक्षा चेतावनी: एथेनॉल → एथेनोइक अम्ल ऑक्सीकरण है क्योंकि ऑक्सीजन जुड़ती है। अम्लीकृत K₂Cr₂O₇ नारंगी से हरा हो जाता है (मानक परीक्षा तथ्य)।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.3.3 Addition & 4.3.4 Substitution Reactions",
+      "text_hi": "4.3.3 योगात्मक एवं 4.3.4 प्रतिस्थापन अभिक्रियाएँ"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Addition: unsaturated hydrocarbons add hydrogen in the presence of palladium or nickel catalyst → saturated hydrocarbons (R₂C=CR₂ + H₂ → R₂CH–CHR₂, Ni catalyst).",
+        "Hydrogenation of vegetable oils uses nickel catalyst: vegetable oils have long unsaturated chains; animal fats have saturated chains (saturated fatty acids are said to be harmful – choose unsaturated oils for cooking).",
+        "Catalyst: a substance that causes a reaction to occur or proceed at a different rate without itself being affected.",
+        "Substitution: in sunlight, chlorine rapidly replaces hydrogen atoms of saturated hydrocarbons one by one: CH₄ + Cl₂ → CH₃Cl + HCl (sunlight). Higher alkanes give many products.",
+        "Exam Trap: Saturated hydrocarbons → substitution; unsaturated → addition. Exercise Q13: C₃H₆ and C₂H₂ undergo addition; C₂H₆, C₃H₈, CH₄ do not.",
+        "In-text Q: Ethyne is burnt with oxygen for welding because the flame gets very hot and clean; ethyne with air burns incompletely giving a sooty, less hot flame."
+      ],
+      "items_hi": [
+        "योगात्मक: असंतृप्त हाइड्रोकार्बन पैलेडियम या निकिल उत्प्रेरक की उपस्थिति में हाइड्रोजन जोड़कर संतृप्त हाइड्रोकार्बन बनाते हैं।",
+        "वनस्पति तेलों का हाइड्रोजनीकरण निकिल उत्प्रेरक से होता है: वनस्पति तेलों में लंबी असंतृप्त शृंखलाएँ, जबकि जंतु वसा में संतृप्त शृंखलाएँ होती हैं (संतृप्त वसीय अम्ल हानिकारक माने जाते हैं – खाना पकाने के लिए असंतृप्त तेल चुनें)।",
+        "उत्प्रेरक: वह पदार्थ जो स्वयं अप्रभावित रहकर अभिक्रिया को घटित होने या भिन्न दर से होने देता है।",
+        "प्रतिस्थापन: सूर्य के प्रकाश में क्लोरीन संतृप्त हाइड्रोकार्बनों के हाइड्रोजन को एक-एक करके तीव्रता से प्रतिस्थापित करती है: CH₄ + Cl₂ → CH₃Cl + HCl (सूर्य का प्रकाश)। उच्च ऐल्केन कई उत्पाद देते हैं।",
+        "परीक्षा चेतावनी: संतृप्त → प्रतिस्थापन; असंतृप्त → योगात्मक। अभ्यास प्र.13: C₃H₆ और C₂H₂ योगात्मक अभिक्रिया देते हैं; C₂H₆, C₃H₈, CH₄ नहीं।",
+        "पाठ्य-प्रश्न: वेल्डिंग के लिए एथाइन को ऑक्सीजन के साथ जलाते हैं क्योंकि ज्वाला बहुत गर्म और स्वच्छ होती है; वायु के साथ एथाइन अपूर्ण दहन से कज्जली, कम गर्म ज्वाला देती है।"
+      ]
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Reactions of Carbon Compounds (Classification)",
+        "label_hi": "कार्बन यौगिकों की अभिक्रियाएँ (वर्गीकरण)",
+        "note": "",
+        "note_hi": "",
+        "children": [
+          {
+            "label": "Combustion",
+            "label_hi": "दहन",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "C + O₂ → CO₂ + heat + light",
+                "label_hi": "C + O₂ → CO₂ + ऊष्मा + प्रकाश",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Saturated: clean flame; unsaturated: sooty",
+                "label_hi": "संतृप्त: स्वच्छ ज्वाला; असंतृप्त: कज्जली",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Limited air → incomplete combustion",
+                "label_hi": "सीमित वायु → अपूर्ण दहन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Oxidation",
+            "label_hi": "ऑक्सीकरण",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Alcohol → carboxylic acid",
+                "label_hi": "ऐल्कोहॉल → कार्बोक्सिलिक अम्ल",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Alkaline KMnO₄ or acidified K₂Cr₂O₇ + heat",
+                "label_hi": "क्षारीय KMnO₄ या अम्लीकृत K₂Cr₂O₇ + ऊष्मा",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Oxidising agents add oxygen",
+                "label_hi": "ऑक्सीकारक ऑक्सीजन जोड़ते हैं",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Addition",
+            "label_hi": "योगात्मक अभिक्रिया",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Unsaturated + H₂ (Ni/Pd) → saturated",
+                "label_hi": "असंतृप्त + H₂ (Ni/Pd) → संतृप्त",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Hydrogenation of vegetable oils",
+                "label_hi": "वनस्पति तेलों का हाइड्रोजनीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Substitution",
+            "label_hi": "प्रतिस्थापन",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "CH₄ + Cl₂ → CH₃Cl + HCl",
+                "label_hi": "CH₄ + Cl₂ → CH₃Cl + HCl",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Needs sunlight; Cl replaces H one by one",
+                "label_hi": "सूर्य का प्रकाश आवश्यक; Cl, H को एक-एक कर प्रतिस्थापित करता है",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Reactions of Ethanol / Acid",
+            "label_hi": "एथेनॉल / अम्ल की अभिक्रियाएँ",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Na → H₂ + sodium ethoxide",
+                "label_hi": "Na → H₂ + सोडियम एथॉक्साइड",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Conc. H₂SO₄, 443 K → ethene",
+                "label_hi": "सांद्र H₂SO₄, 443 K → एथीन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Esterification; saponification",
+                "label_hi": "एस्टरीकरण; साबुनीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Carbonates → CO₂",
+                "label_hi": "कार्बोनेट → CO₂",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4.4 Ethanol and Ethanoic Acid",
+      "text_hi": "4.4 एथेनॉल एवं एथेनोइक अम्ल"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.4.1 Properties of Ethanol (Activity 4.6)",
+      "text_hi": "4.4.1 एथेनॉल के गुण (गतिविधि 4.6)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Ethanol: liquid at room temperature (m.p. 156 K, b.p. 351 K); commonly called alcohol; active ingredient of alcoholic drinks; good solvent used in tincture iodine, cough syrups and tonics; soluble in water in all proportions.",
+        "Even a small quantity of pure ethanol (absolute alcohol) can be lethal; long-term consumption causes many health problems.",
+        "Reaction with sodium (Activity 4.6, teacher's demonstration): 2Na + 2CH₃CH₂OH → 2CH₃CH₂O⁻Na⁺ + H₂↑ (sodium ethoxide). Brisk effervescence; the evolved hydrogen burns with a pop sound when a burning splinter is brought near.",
+        "Dehydration: CH₃CH₂OH → CH₂=CH₂ + H₂O on heating at 443 K with excess hot conc. H₂SO₄ (dehydrating agent).",
+        "Exam Trap: Temperature 443 K and EXCESS conc. H₂SO₄ are needed to get ethene; with the acid as a catalyst in esterification only a few drops are used.",
+        "Do You Know: Ethanol depresses the central nervous system – lack of coordination, confusion, drowsiness, lowered inhibitions and stupor.",
+        "Methanol in very small quantities can cause death: it is oxidised in the liver to methanal, which coagulates protoplasm (like cooking an egg) and affects the optic nerve causing blindness.",
+        "Denatured alcohol: industrial ethanol made unfit for drinking by adding poisonous substances like methanol, plus a blue dye for identification.",
+        "More to Know: Sugarcane juice → molasses → fermentation → ethanol; used as an additive in petrol; cleaner fuel giving only CO₂ and H₂O in sufficient oxygen."
+      ],
+      "items_hi": [
+        "एथेनॉल: कमरे के ताप पर द्रव (गलनांक 156 K, क्वथनांक 351 K); सामान्यतः ‘ऐल्कोहॉल’ कहलाता है; मदिरा का सक्रिय घटक; अच्छा विलायक – टिंचर आयोडीन, खाँसी की दवाओं व टॉनिक में प्रयुक्त; जल में सभी अनुपात में विलेय।",
+        "शुद्ध एथेनॉल (परम ऐल्कोहॉल) की थोड़ी मात्रा भी घातक हो सकती है; दीर्घकालीन सेवन से अनेक स्वास्थ्य समस्याएँ होती हैं।",
+        "सोडियम से अभिक्रिया (गतिविधि 4.6, शिक्षक प्रदर्शन): 2Na + 2CH₃CH₂OH → 2CH₃CH₂O⁻Na⁺ + H₂↑ (सोडियम एथॉक्साइड)। तेज बुदबुदाहट; जलती तीली पास लाने पर हाइड्रोजन ‘पॉप’ ध्वनि से जलती है।",
+        "निर्जलीकरण: 443 K पर आधिक्य सांद्र H₂SO₄ के साथ गर्म करने पर CH₃CH₂OH → CH₂=CH₂ + H₂O (H₂SO₄ निर्जलीकारक)।",
+        "परीक्षा चेतावनी: एथीन के लिए 443 K और आधिक्य सांद्र H₂SO₄ चाहिए; एस्टरीकरण में अम्ल उत्प्रेरक की केवल कुछ बूँदें ली जाती हैं।",
+        "क्या आप जानते हैं: एथेनॉल केंद्रीय तंत्रिका तंत्र को अवसादित करता है – असमन्वय, भ्रम, उनींदापन, निषेधों में कमी और अंततः मूर्छा।",
+        "मेथेनॉल की अत्यल्प मात्रा भी मृत्यु का कारण बन सकती है: यकृत में यह मेथेनल में ऑक्सीकृत होता है जो जीवद्रव्य को जमा देता है (अंडा उबालने की तरह) और दृक् तंत्रिका को प्रभावित कर अंधापन करता है।",
+        "विकृत ऐल्कोहॉल: औद्योगिक एथेनॉल में मेथेनॉल जैसे विषैले पदार्थ मिलाकर उसे पीने के अयोग्य बनाया जाता है, साथ में पहचान हेतु नीला रंग मिलाते हैं।",
+        "और जानिए: गन्ने का रस → शीरा → किण्वन → एथेनॉल; पेट्रोल में योजक के रूप में प्रयुक्त; पर्याप्त ऑक्सीजन में केवल CO₂ और H₂O देने वाला स्वच्छ ईंधन।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4.4.2 Properties of Ethanoic Acid (Activities 4.7–4.9)",
+      "text_hi": "4.4.2 एथेनोइक अम्ल के गुण (गतिविधियाँ 4.7–4.9)"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Ethanoic (acetic) acid is a carboxylic acid. 5–8% solution in water = vinegar (pickle preservative).",
+        "Melting point 290 K → freezes in cold winters → glacial acetic acid.",
+        "Carboxylic acids are weak acids (not completely ionised, unlike HCl). Activity 4.7: both show acidic with litmus, but universal indicator shows acetic acid as weaker than HCl.",
+        "Esterification (Activity 4.8): 1 mL absolute ethanol + 1 mL glacial acetic acid + few drops conc. H₂SO₄, warm in a water-bath for at least 5 minutes, pour into 20–50 mL water and smell: sweet/fruity smell of ester. CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O (ethyl ethanoate).",
+        "Esters are sweet-smelling; used in perfumes and as flavouring agents.",
+        "Saponification: ester + NaOH → alcohol + sodium salt of carboxylic acid: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa. Used in soap preparation.",
+        "With base: NaOH + CH₃COOH → CH₃COONa + H₂O (sodium ethanoate/acetate).",
+        "With carbonates (Activity 4.9): 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑; CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂↑. The CO₂ turns freshly prepared lime-water milky.",
+        "Exam Trap: Distinguish alcohol from carboxylic acid with NaHCO₃ – the acid gives brisk effervescence of CO₂, ethanol does not."
+      ],
+      "items_hi": [
+        "एथेनोइक (ऐसीटिक) अम्ल एक कार्बोक्सिलिक अम्ल है। जल में 5–8% विलयन = सिरका (अचार का परिरक्षक)।",
+        "गलनांक 290 K → ठंडे जाड़ों में जम जाता है → ग्लेशियल ऐसीटिक अम्ल।",
+        "कार्बोक्सिलिक अम्ल दुर्बल अम्ल हैं (HCl के विपरीत पूर्णतः आयनित नहीं)। गतिविधि 4.7: लिटमस से दोनों अम्लीय, पर सार्वत्रिक सूचक ऐसीटिक अम्ल को HCl से दुर्बल दर्शाता है।",
+        "एस्टरीकरण (गतिविधि 4.8): 1 mL परम ऐल्कोहॉल + 1 mL ग्लेशियल ऐसीटिक अम्ल + कुछ बूँदें सांद्र H₂SO₄, कम से कम 5 मिनट जल-ऊष्मक में गर्म करें, 20–50 mL जल में डालकर सूँघें: एस्टर की मीठी/फलों जैसी गंध। CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O (एथिल एथेनोएट)।",
+        "एस्टर मीठी गंध वाले होते हैं; इत्र और स्वादक में प्रयुक्त।",
+        "साबुनीकरण: एस्टर + NaOH → ऐल्कोहॉल + कार्बोक्सिलिक अम्ल का सोडियम लवण: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa। साबुन बनाने में प्रयुक्त।",
+        "क्षार से: NaOH + CH₃COOH → CH₃COONa + H₂O (सोडियम एथेनोएट/ऐसीटेट)।",
+        "कार्बोनेट से (गतिविधि 4.9): 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑; CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂↑। CO₂ ताज़ा चूने के पानी को दूधिया कर देती है।",
+        "परीक्षा चेतावनी: ऐल्कोहॉल और कार्बोक्सिलिक अम्ल में भेद NaHCO₃ से करें – अम्ल तेज CO₂ बुदबुदाहट देता है, एथेनॉल नहीं।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Ethanol vs Ethanoic Acid",
+      "caption_hi": "एथेनॉल बनाम एथेनोइक अम्ल",
+      "headers": [
+        "Property",
+        "Ethanol",
+        "Ethanoic acid"
+      ],
+      "headers_hi": [
+        "गुण",
+        "एथेनॉल",
+        "एथेनोइक अम्ल"
+      ],
+      "rows": [
+        [
+          "Functional group",
+          "Alcohol (–OH)",
+          "Carboxylic acid (–COOH)"
+        ],
+        [
+          "Melting / boiling point",
+          "156 K / 351 K",
+          "290 K / 391 K"
+        ],
+        [
+          "Common name / use",
+          "Alcohol; solvent in tincture iodine, syrups",
+          "Acetic acid; 5–8% = vinegar (pickle preservative)"
+        ],
+        [
+          "Special name",
+          "Absolute alcohol (pure), denatured alcohol (poisoned + blue dye)",
+          "Glacial acetic acid (freezes at 290 K)"
+        ],
+        [
+          "Reaction with NaHCO₃",
+          "No CO₂ evolved",
+          "Brisk CO₂ effervescence"
+        ],
+        [
+          "Reaction with Na",
+          "H₂ + sodium ethoxide",
+          "Also reacts with metals/bases to give salts"
+        ],
+        [
+          "Key reaction",
+          "Dehydration at 443 K → ethene; oxidation → ethanoic acid",
+          "Esterification with ethanol; neutralisation with NaOH"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "क्रियात्मक समूह",
+          "ऐल्कोहॉल (–OH)",
+          "कार्बोक्सिलिक अम्ल (–COOH)"
+        ],
+        [
+          "गलनांक / क्वथनांक",
+          "156 K / 351 K",
+          "290 K / 391 K"
+        ],
+        [
+          "सामान्य नाम / उपयोग",
+          "ऐल्कोहॉल; टिंचर आयोडीन, सिरप में विलायक",
+          "ऐसीटिक अम्ल; 5–8% = सिरका (अचार परिरक्षक)"
+        ],
+        [
+          "विशेष नाम",
+          "परम ऐल्कोहॉल (शुद्ध), विकृत ऐल्कोहॉल (विष + नीला रंग)",
+          "ग्लेशियल ऐसीटिक अम्ल (290 K पर जमता है)"
+        ],
+        [
+          "NaHCO₃ से अभिक्रिया",
+          "CO₂ नहीं निकलती",
+          "तेज CO₂ बुदबुदाहट"
+        ],
+        [
+          "Na से अभिक्रिया",
+          "H₂ + सोडियम एथॉक्साइड",
+          "धातुओं/क्षारों से भी लवण बनाता है"
+        ],
+        [
+          "मुख्य अभिक्रिया",
+          "443 K पर निर्जलीकरण → एथीन; ऑक्सीकरण → एथेनोइक अम्ल",
+          "एथेनॉल से एस्टरीकरण; NaOH से उदासीनीकरण"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4.5 Soaps and Detergents",
+      "text_hi": "4.5 साबुन एवं अपमार्जक"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Activity 4.10: two test tubes with 10 mL water + a drop of cooking oil; add a few drops of soap solution to tube B; shake both equally. Without soap (A) oil separates quickly; with soap (B) a stable emulsion forms and the oil layer separates later.",
+        "Soap = sodium or potassium salt of a long-chain carboxylic acid. One end is ionic (hydrophilic, water-loving); the other is a hydrocarbon chain (hydrophobic, oil-loving).",
+        "Micelle: hydrophobic tails point inward toward the oil droplet; ionic ends face outward into water → emulsion; dirt is pulled into the centre and rinsed away.",
+        "Micelles stay as a colloid and do not precipitate because of ion–ion repulsion; they are large enough to scatter light, so soap solution looks cloudy.",
+        "At the water surface soap aligns with ionic end in water and hydrocarbon tail sticking out.",
+        "In a hydrocarbon solvent the micelle would be reversed (ionic ends inside, hydrocarbon tails outside). Micelles do not form in ethanol (soap dissolves in it) as per exercise reasoning.",
+        "Activity 4.11: hard water + soap → little foam, white curdy precipitate (scum); distilled/rain water → more foam. Scum = soap + Ca²⁺/Mg²⁺ salts of hardness.",
+        "Activity 4.12: in hard water, soap gives curdy solid; detergent gives foam without curdy solid. So detergent can be used to test... no – detergent does not form scum, hence cannot be used to detect hardness (in-text Q1: No).",
+        "Detergents: generally sodium salts of sulphonic acids or ammonium salts with chloride/bromide ions, with long hydrocarbon chain; their charged ends do not form insoluble precipitates with Ca²⁺/Mg²⁺, so they work in hard water; used in shampoos and clothes-cleaning products.",
+        "Agitation (beating/scrubbing) helps dislodge oily dirt and spread soap micelles so they carry dirt into water.",
+        "Exercise Q11: soap solution is basic – it turns red litmus blue; blue litmus remains unchanged."
+      ],
+      "items_hi": [
+        "गतिविधि 4.10: दो परखनलियों में 10 mL जल + खाद्य तेल की एक बूँद; परखनली B में साबुन विलयन की कुछ बूँदें डालें; दोनों को समान समय हिलाएँ। साबुन के बिना (A) तेल जल्दी पृथक होता है; साबुन के साथ (B) स्थायी पायस बनता है और तेल की परत देर से पृथक होती है।",
+        "साबुन = लंबी शृंखला वाले कार्बोक्सिलिक अम्ल का सोडियम या पोटैशियम लवण। एक सिरा आयनिक (जलस्नेही), दूसरा हाइड्रोकार्बन शृंखला (जलविरोधी/तेलस्नेही)।",
+        "मिसेल: जलविरोधी पूँछें अंदर तेल की बूँद की ओर; आयनिक सिरे बाहर जल की ओर → पायस; मैल केंद्र में खिंच जाता है और धुल जाता है।",
+        "मिसेल कोलॉइड के रूप में रहते हैं और आयन-आयन प्रतिकर्षण के कारण अवक्षेपित नहीं होते; ये प्रकाश प्रकीर्णित करने जितने बड़े होते हैं, इसलिए साबुन का विलयन धुँधला दिखता है।",
+        "जल की सतह पर साबुन आयनिक सिरा जल में और हाइड्रोकार्बन पूँछ बाहर निकली हुई संरेखित होता है।",
+        "हाइड्रोकार्बन विलायक में मिसेल उल्टा बनेगा (आयनिक सिरे अंदर, हाइड्रोकार्बन पूँछ बाहर)। एथेनॉल में मिसेल नहीं बनते (साबुन उसमें घुल जाता है)।",
+        "गतिविधि 4.11: कठोर जल + साबुन → कम झाग, सफेद दही जैसा अवक्षेप (स्कम); आसुत/वर्षा जल → अधिक झाग। स्कम = साबुन + कठोरता कारक Ca²⁺/Mg²⁺ लवण।",
+        "गतिविधि 4.12: कठोर जल में साबुन दही जैसा ठोस देता है; अपमार्जक बिना ठोस के झाग देता है। अतः अपमार्जक से कठोरता की जाँच नहीं की जा सकती (पाठ्य-प्रश्न 1: नहीं)।",
+        "अपमार्जक: सामान्यतः सल्फोनिक अम्लों के सोडियम लवण या क्लोराइड/ब्रोमाइड आयन वाले अमोनियम लवण, लंबी हाइड्रोकार्बन शृंखला सहित; इनके आवेशित सिरे Ca²⁺/Mg²⁺ से अविलेय अवक्षेप नहीं बनाते, अतः कठोर जल में कार्य करते हैं; शैम्पू व कपड़े धोने के उत्पादों में प्रयुक्त।",
+        "आंदोलन (पीटना/रगड़ना) तेल-मैल को ढीला करता है और साबुन के मिसेल को फैलाकर मैल को जल में ले जाने में सहायता करता है।",
+        "अभ्यास प्र.11: साबुन का विलयन क्षारीय होता है – लाल लिटमस नीला हो जाता है; नीला लिटमस अपरिवर्तित रहता है।"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Soap vs Detergent",
+      "caption_hi": "साबुन बनाम अपमार्जक",
+      "headers": [
+        "Feature",
+        "Soap",
+        "Detergent"
+      ],
+      "headers_hi": [
+        "विशेषता",
+        "साबुन",
+        "अपमार्जक"
+      ],
+      "rows": [
+        [
+          "Chemical nature",
+          "Sodium/potassium salt of long-chain carboxylic acid",
+          "Sodium salts of sulphonic acids or ammonium salts with Cl⁻/Br⁻; long hydrocarbon chain"
+        ],
+        [
+          "In hard water (Ca²⁺/Mg²⁺)",
+          "Forms insoluble scum (curdy precipitate); less foam",
+          "No scum; remains effective"
+        ],
+        [
+          "Foam in hard water",
+          "Forms with difficulty; more soap needed",
+          "Good foam"
+        ],
+        [
+          "Uses",
+          "Bathing, washing clothes",
+          "Shampoos, cleaning clothes"
+        ],
+        [
+          "Cleaning principle",
+          "Micelle formation – hydrophilic head and hydrophobic tail",
+          "Same: charged head and hydrocarbon tail"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "रासायनिक प्रकृति",
+          "लंबी शृंखला वाले कार्बोक्सिलिक अम्ल का Na/K लवण",
+          "सल्फोनिक अम्लों के सोडियम लवण या Cl⁻/Br⁻ वाले अमोनियम लवण; लंबी हाइड्रोकार्बन शृंखला"
+        ],
+        [
+          "कठोर जल (Ca²⁺/Mg²⁺) में",
+          "अविलेय स्कम (दही जैसा अवक्षेप) बनता है; कम झाग",
+          "स्कम नहीं बनता; प्रभावी रहता है"
+        ],
+        [
+          "कठोर जल में झाग",
+          "कठिनाई से बनता है; अधिक साबुन चाहिए",
+          "अच्छा झाग"
+        ],
+        [
+          "उपयोग",
+          "नहाना, कपड़े धोना",
+          "शैम्पू, कपड़े साफ करना"
+        ],
+        [
+          "सफाई का सिद्धांत",
+          "मिसेल निर्माण – जलस्नेही सिरा व जलविरोधी पूँछ",
+          "वही: आवेशित सिरा व हाइड्रोकार्बन पूँछ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What You Have Learnt, Exercises & Group Activity",
+      "text_hi": "सारांश, अभ्यास एवं समूह गतिविधि"
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Summary: carbon is versatile due to tetravalency and catenation; covalent bonds form by sharing electrons; carbon forms single, double, triple bonds in straight chains, branched chains or rings; homologous series share a functional group; alcohols, aldehydes, ketones and carboxylic acids confer characteristic properties; carbon compounds are major fuels; ethanol and ethanoic acid are daily-life compounds; soaps and detergents have both hydrophobic and hydrophilic ends that emulsify oily dirt.",
+        "Exercise Q1: C₂H₆ has 7 covalent bonds → (b). Q2: butanone has a ketone group → (c). Q3: blackened vessel bottom → fuel not burning completely → (b).",
+        "Q4: In CH₃Cl, C shares four electrons forming four single covalent bonds (three with H, one with Cl); each atom attains a stable noble-gas configuration.",
+        "Q9: Carbon compounds are good fuels because they burn in oxygen releasing a large amount of heat and light.",
+        "Q12: Hydrogenation = addition of hydrogen to unsaturated compounds using Ni/Pd catalyst; used to convert vegetable oils into saturated fats.",
+        "Q14: Saturated vs unsaturated test – unsaturated compounds burn with a yellow sooty flame and also decolourise bromine water (standard test; bromine water not in this chapter).",
+        "Group Activity I: build molecular models of the chapter's compounds with model kits.",
+        "Group Activity II (soap making): 20 mL castor/cotton seed/linseed/soyabean oil + 30 mL of 20% NaOH, heat with continuous stirring until the mixture thickens; add 5–10 g common salt, stir and cool; cut into shapes; perfume may be added before setting."
+      ],
+      "items_hi": [
+        "सारांश: कार्बन अपनी चतुःसंयोजकता और शृंखलन के कारण बहुमुखी है; सहसंयोजी बंध इलेक्ट्रॉनों की साझेदारी से बनते हैं; कार्बन सीधी, शाखित या वलय शृंखलाओं में एकल, द्वि, त्रि बंध बनाता है; समजातीय श्रेणी में क्रियात्मक समूह समान रहता है; ऐल्कोहॉल, ऐल्डिहाइड, कीटोन व कार्बोक्सिलिक अम्ल विशिष्ट गुण देते हैं; कार्बन यौगिक प्रमुख ईंधन हैं; एथेनॉल व एथेनोइक अम्ल दैनिक जीवन के महत्त्वपूर्ण यौगिक हैं; साबुन व अपमार्जक के जलस्नेही-जलविरोधी सिरे तैलीय मैल को पायसीकृत करते हैं।",
+        "अभ्यास प्र.1: C₂H₆ में 7 सहसंयोजी बंध → (b)। प्र.2: ब्यूटेनोन में कीटोन समूह → (c)। प्र.3: बर्तन की तली का काला होना → ईंधन पूर्ण रूप से नहीं जल रहा → (b)।",
+        "प्र.4: CH₃Cl में C चार इलेक्ट्रॉन साझा कर चार एकल सहसंयोजी बंध बनाता है (तीन H से, एक Cl से); प्रत्येक परमाणु स्थायी उत्कृष्ट गैस विन्यास पाता है।",
+        "प्र.9: कार्बन यौगिक अच्छे ईंधन हैं क्योंकि ऑक्सीजन में जलकर बड़ी मात्रा में ऊष्मा और प्रकाश देते हैं।",
+        "प्र.12: हाइड्रोजनीकरण = Ni/Pd उत्प्रेरक से असंतृप्त यौगिकों में हाइड्रोजन का योग; वनस्पति तेलों को संतृप्त वसा में बदलने में प्रयुक्त।",
+        "प्र.14: संतृप्त-असंतृप्त भेद – असंतृप्त यौगिक पीली कज्जली ज्वाला से जलते हैं और ब्रोमीन जल को रंगहीन करते हैं (मानक परीक्षण; ब्रोमीन जल इस अध्याय में नहीं है)।",
+        "समूह गतिविधि I: मॉडल किट से अध्याय के यौगिकों के आणविक मॉडल बनाएँ।",
+        "समूह गतिविधि II (साबुन बनाना): 20 mL अरंडी/बिनौला/अलसी/सोयाबीन तेल + 30 mL 20% NaOH, लगातार चलाते हुए मिश्रण के गाढ़ा होने तक गर्म करें; 5–10 g खाने का नमक डालें, भलीभाँति चलाएँ और ठंडा करें; आकार में काटें; जमने से पहले इत्र मिला सकते हैं।"
+      ]
+    }
+  ]
+}
