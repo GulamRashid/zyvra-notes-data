@@ -1,0 +1,733 @@
+{
+  "schema_version": 1,
+  "title": "Metals and Non-metals",
+  "title_hi": "धातुएँ और अधातुएँ",
+  "subtitle": "Competitive-exam micro-notes with activities, traps, charts, mindmaps & experiment diagrams.",
+  "subtitle_hi": "प्रतियोगी परीक्षाओं के लिए सूक्ष्म नोट्स: गतिविधियाँ, प्रश्न-जाल, चार्ट, माइंडमैप और प्रयोग आरेख।",
+  "subject": "",
+  "subject_hi": "",
+  "exam": "",
+  "exam_hi": "",
+  "chapter": "",
+  "chapter_hi": "",
+  "language": "bilingual",
+  "updated_at": "2026-12-07T09:06:08.193Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Chapter 3: Metals and Non-metals",
+      "text_hi": "अध्याय 3: धातुएँ और अधातुएँ"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elements can be classified as metals or non-metals on the basis of their physical and chemical properties. Metals generally have a shining surface, are hard, malleable, ductile, sonorous, and good conductors of heat and electricity. Non-metals lack these properties, with some exceptions. Chemical properties further clarify this classification through reactions with air, water, acids, and salt solutions.",
+      "text_hi": "तत्वों को उनके भौतिक और रासायनिक गुणों के आधार पर धातुओं या अधातुओं के रूप में वर्गीकृत किया जा सकता है। धातुओं की सतह आमतौर पर चमकदार होती है, वे कठोर, आघातवर्धनीय, तन्य, ध्वनिक और ऊष्मा एवं विद्युत की अच्छी चालक होती हैं। अधातुओं में ये गुण नहीं होते, कुछ अपवादों को छोड़कर। रासायनिक गुण वायु, जल, अम्ल और लवण विलयनों के साथ अभिक्रियाओं के माध्यम से इस वर्गीकरण को और स्पष्ट करते हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Metals & Non-metals",
+        "label_hi": "",
+        "note": "",
+        "note_hi": "",
+        "children": []
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3.1 Physical Properties",
+      "text_hi": "3.1 भौतिक गुण"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metals in their pure state have a shining surface called metallic lustre. They are generally hard, but hardness varies. Some metals can be beaten into thin sheets (malleability) and drawn into thin wires (ductility). Gold and silver are the most malleable metals, and gold is the most ductile (1 g of gold can be drawn into a 2 km long wire). Metals are good conductors of heat and electricity, and are sonorous. Non-metals are generally soft, brittle, non-conducting, and non-sonorous, with exceptions like iodine (lustrous), diamond (hardest), and graphite (conducts electricity).",
+      "text_hi": "शुद्ध अवस्था में धातुओं की सतह चमकदार होती है जिसे धात्विक चमक कहते हैं। वे आमतौर पर कठोर होती हैं, लेकिन कठोरता भिन्न होती है। कुछ धातुओं को पतली चादरों में पीटा जा सकता है (आघातवर्धनीयता) और पतले तारों में खींचा जा सकता है (तन्यता)। सोना और चांदी सबसे अधिक आघातवर्धनीय धातुएँ हैं, और सोना सबसे अधिक तन्य है (1 ग्राम सोने को 2 किमी लंबे तार में खींचा जा सकता है)। धातुएँ ऊष्मा और विद्युत की अच्छी चालक होती हैं, और ध्वनिक होती हैं। अधातुएँ आमतौर पर मुलायम, भंगुर, अचालक और अध्वनिक होती हैं, जिनमें आयोडीन (चमकदार), हीरा (सबसे कठोर) और ग्रेफाइट (विद्युत का चालक) जैसे अपवाद हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Comparison of Physical Properties of Metals and Non-metals",
+      "caption_hi": "धातुओं और अधातुओं के भौतिक गुणों की तुलना",
+      "headers": [
+        "Property",
+        "Metals",
+        "Non-metals"
+      ],
+      "headers_hi": [
+        "गुण",
+        "धातुएँ",
+        "अधातुएँ"
+      ],
+      "rows": [
+        [
+          "Lustre",
+          "Shining (except exceptions)",
+          "Dull (except Iodine)"
+        ],
+        [
+          "Hardness",
+          "Generally hard (except Na, K)",
+          "Generally soft (except Diamond)"
+        ],
+        [
+          "Malleability",
+          "Can be beaten into sheets",
+          "Brittle, cannot be beaten"
+        ],
+        [
+          "Ductility",
+          "Can be drawn into wires",
+          "Not ductile"
+        ],
+        [
+          "Conductivity",
+          "Good conductors (Silver & Copper best)",
+          "Poor conductors (except Graphite)"
+        ],
+        [
+          "Sonority",
+          "Sonorous",
+          "Non-sonorous"
+        ],
+        [
+          "State at Room Temp.",
+          "Solid (except Mercury)",
+          "Solid/Gas (except Bromine - liquid)"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "चमक",
+          "चमकदार (अपवादों को छोड़कर)",
+          "मंद (आयोडीन को छोड़कर)"
+        ],
+        [
+          "कठोरता",
+          "आमतौर पर कठोर (Na, K को छोड़कर)",
+          "आमतौर पर मुलायम (हीरे को छोड़कर)"
+        ],
+        [
+          "आघातवर्धनीयता",
+          "चादरों में पीटा जा सकता है",
+          "भंगुर, पीटा नहीं जा सकता"
+        ],
+        [
+          "तन्यता",
+          "तारों में खींचा जा सकता है",
+          "तन्य नहीं"
+        ],
+        [
+          "चालकता",
+          "अच्छे चालक (सिल्वर और कॉपर सर्वश्रेष्ठ)",
+          "खराब चालक (ग्रेफाइट को छोड़कर)"
+        ],
+        [
+          "ध्वनिकता",
+          "ध्वनिक",
+          "अध्वनिक"
+        ],
+        [
+          "कमरे के तापमान पर अवस्था",
+          "ठोस (पारा को छोड़कर)",
+          "ठोस/गैस (ब्रोमीन को छोड़कर - तरल)"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Exam Trap: Mercury is the only metal that is liquid at room temperature.",
+        "Exam Trap: Bromine is the only non-metal that is liquid at room temperature.",
+        "Exam Trap: Iodine is a non-metal but is lustrous.",
+        "Exam Trap: Diamond (allotrope of carbon) is the hardest natural substance known.",
+        "Exam Trap: Graphite (allotrope of carbon) is a good conductor of electricity.",
+        "Exam Trap: Gallium and Caesium have very low melting points; they melt if kept on the palm.",
+        "Exam Trap: Alkali metals (Li, Na, K) are so soft that they can be cut with a knife."
+      ],
+      "items_hi": [
+        "परीक्षा चेतावनी: पारा एकमात्र धातु है जो कमरे के तापमान पर तरल होती है।",
+        "परीक्षा चेतावनी: ब्रोमीन एकमात्र अधातु है जो कमरे के तापमान पर तरल होती है।",
+        "परीक्षा चेतावनी: आयोडीन एक अधातु है लेकिन चमकदार है।",
+        "परीक्षा चेतावनी: हीरा (कार्बन का अपररूप) ज्ञात सबसे कठोर प्राकृतिक पदार्थ है।",
+        "परीक्षा चेतावनी: ग्रेफाइट (कार्बन का अपररूप) विद्युत का अच्छा चालक है।",
+        "परीक्षा चेतावनी: गैलियम और सीज़ियम के गलनांक बहुत कम होते हैं; हथेली पर रखने से पिघल जाते हैं।",
+        "परीक्षा चेतावनी: क्षार धातुएँ (Li, Na, K) इतनी मुलायम होती हैं कि चाकू से काटी जा सकती हैं।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3.2 Chemical Properties of Metals",
+      "text_hi": "3.2 धातुओं के रासायनिक गुण"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3.2.1 What happens when Metals are burnt in Air?",
+      "text_hi": "3.2.1 जब धातुएँ वायु में जलती हैं तो क्या होता है?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Almost all metals combine with oxygen to form metal oxides. Most metal oxides are basic in nature, but some like aluminium oxide (Al₂O₃) and zinc oxide (ZnO) are amphoteric (react with both acids and bases to produce salt and water). Sodium and potassium oxides dissolve in water to form alkalis (NaOH, KOH). Reactivity varies: K and Na react vigorously and catch fire, Mg burns with a dazzling white flame, Fe filings burn vigorously, Cu forms a black layer of CuO, and Ag/Au do not react even at high temperatures.",
+      "text_hi": "लगभग सभी धातुएँ ऑक्सीजन के साथ मिलकर धातु ऑक्साइड बनाती हैं। अधिकांश धातु ऑक्साइड प्रकृति में क्षारीय होते हैं, लेकिन एल्यूमीनियम ऑक्साइड (Al₂O₃) और जिंक ऑक्साइड (ZnO) जैसे कुछ उभयधर्मी होते हैं (अम्ल और क्षार दोनों के साथ अभिक्रिया करके लवण और जल बनाते हैं)। सोडियम और पोटैशियम ऑक्साइड पानी में घुलकर क्षार (NaOH, KOH) बनाते हैं। अभिक्रियाशीलता भिन्न होती है: K और Na तीव्रता से अभिक्रिया करते हैं और आग पकड़ लेते हैं, Mg चमकदार सफेद लौ के साथ जलता है, Fe की छीलन तीव्रता से जलती है, Cu CuO की काली परत बनाता है, और Ag/Au उच्च तापमान पर भी अभिक्रिया नहीं करते हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Reactivity of Metals with Oxygen (Air)",
+      "caption_hi": "ऑक्सीजन (वायु) के साथ धातुओं की अभिक्रियाशीलता",
+      "headers": [
+        "Metal",
+        "Observation on Burning/Heating",
+        "Equation / Product"
+      ],
+      "headers_hi": [
+        "धातु",
+        "जलने/गर्म करने पर प्रेक्षण",
+        "समीकरण / उत्पाद"
+      ],
+      "rows": [
+        [
+          "Potassium/Sodium",
+          "React vigorously, catch fire",
+          "K₂O / Na₂O"
+        ],
+        [
+          "Magnesium",
+          "Burns with dazzling white flame",
+          "2Mg + O₂ → 2MgO"
+        ],
+        [
+          "Aluminium",
+          "Forms protective oxide layer",
+          "4Al + 3O₂ → 2Al₂O₃"
+        ],
+        [
+          "Zinc",
+          "Forms protective oxide layer",
+          "2Zn + O₂ → 2ZnO"
+        ],
+        [
+          "Iron",
+          "Iron filings burn vigorously",
+          "3Fe + 2O₂ → Fe₃O₄"
+        ],
+        [
+          "Lead",
+          "Forms protective oxide layer",
+          "2Pb + O₂ → 2PbO"
+        ],
+        [
+          "Copper",
+          "Hot metal coated with black layer",
+          "2Cu + O₂ → 2CuO"
+        ],
+        [
+          "Silver/Gold",
+          "Do not react even at high temperatures",
+          "No reaction"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "पोटैशियम/सोडियम",
+          "तीव्रता से अभिक्रिया करते हैं, आग पकड़ते हैं",
+          "K₂O / Na₂O"
+        ],
+        [
+          "मैग्नीशियम",
+          "चमकदार सफेद लौ के साथ जलता है",
+          "2Mg + O₂ → 2MgO"
+        ],
+        [
+          "एल्यूमीनियम",
+          "सुरक्षात्मक ऑक्साइड परत बनाता है",
+          "4Al + 3O₂ → 2Al₂O₃"
+        ],
+        [
+          "जिंक",
+          "सुरक्षात्मक ऑक्साइड परत बनाता है",
+          "2Zn + O₂ → 2ZnO"
+        ],
+        [
+          "आयरन",
+          "आयरन की छीलन तीव्रता से जलती है",
+          "3Fe + 2O₂ → Fe₃O₄"
+        ],
+        [
+          "लेड",
+          "सुरक्षात्मक ऑक्साइड परत बनाता है",
+          "2Pb + O₂ → 2PbO"
+        ],
+        [
+          "कॉपर",
+          "गर्म धातु काली परत से ढक जाती है",
+          "2Cu + O₂ → 2CuO"
+        ],
+        [
+          "सिल्वर/गोल्ड",
+          "उच्च तापमान पर भी अभिक्रिया नहीं करते",
+          "कोई अभिक्रिया नहीं"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "",
+      "title_hi": "",
+      "ordered": false,
+      "items": [
+        "Exam Trap: Sodium and potassium are kept immersed in kerosene oil to prevent accidental fires because they react vigorously with oxygen and moisture.",
+        "Anodising: Process of forming a thick oxide layer on aluminium by making it the anode and electrolysing with dilute H₂SO₄.",
+        "Amphoteric oxides: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O; Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O."
+      ],
+      "items_hi": [
+        "परीक्षा चेतावनी: सोडियम और पोटैशियम को मिट्टी के तेल में डुबोकर रखा जाता है ताकि आकस्मिक आग से बचा जा सके क्योंकि वे ऑक्सीजन और नमी के साथ तीव्रता से अभिक्रिया करते हैं।",
+        "एनोडीकरण: एल्यूमीनियम पर मोटी ऑक्साइड परत बनाने की प्रक्रिया, इसे एनोड बनाकर तनु H₂SO₄ के साथ विद्युत अपघटन द्वारा।",
+        "उभयधर्मी ऑक्साइड: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O; Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O।"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3.2.2 What happens when Metals react with Water?",
+      "text_hi": "3.2.2 जब धातुएँ जल के साथ अभिक्रिया करती हैं तो क्या होता है?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metals react with water to produce metal oxide and hydrogen gas. Soluble metal oxides dissolve to form metal hydroxides. K and Na react violently with cold water (evolved H₂ catches fire). Ca reacts less violently (H₂ bubbles stick to the metal, making it float). Mg reacts with hot water to form Mg(OH)₂ + H₂. Al, Fe, and Zn react with steam to form metal oxides + H₂. Pb, Cu, Ag, and Au do not react with water at all.",
+      "text_hi": "धातुएँ जल के साथ अभिक्रिया करके धातु ऑक्साइड और हाइड्रोजन गैस बनाती हैं। घुलनशील धातु ऑक्साइड घुलकर धातु हाइड्रॉक्साइड बनाते हैं। K और Na ठंडे पानी के साथ तीव्रता से अभिक्रिया करते हैं (निकली H₂ आग पकड़ लेती है)। Ca कम तीव्रता से अभिक्रिया करता है (H₂ के बुलबुले धातु से चिपक जाते हैं, जिससे वह तैरने लगती है)। Mg गर्म पानी के साथ अभिक्रिया करके Mg(OH)₂ + H₂ बनाता है। Al, Fe और Zn भाप के साथ अभिक्रिया करके धातु ऑक्साइड + H₂ बनाते हैं। Pb, Cu, Ag और Au पानी के साथ बिल्कुल भी अभिक्रिया नहीं करते हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Reactivity of Metals with Water",
+      "caption_hi": "जल के साथ धातुओं की अभिक्रियाशीलता",
+      "headers": [
+        "Metal",
+        "Reaction with Cold Water",
+        "Reaction with Hot Water",
+        "Reaction with Steam"
+      ],
+      "headers_hi": [
+        "धातु",
+        "ठंडे पानी के साथ अभिक्रिया",
+        "गर्म पानी के साथ अभिक्रिया",
+        "भाप के साथ अभिक्रिया"
+      ],
+      "rows": [
+        [
+          "Potassium/Sodium",
+          "Violent, H₂ catches fire",
+          "-",
+          "-"
+        ],
+        [
+          "Calcium",
+          "Less violent, H₂ bubbles stick to surface",
+          "-",
+          "-"
+        ],
+        [
+          "Magnesium",
+          "No reaction",
+          "Reacts to form Mg(OH)₂ + H₂",
+          "-"
+        ],
+        [
+          "Aluminium",
+          "No reaction",
+          "No reaction",
+          "Reacts to form Al₂O₃ + H₂"
+        ],
+        [
+          "Zinc",
+          "No reaction",
+          "No reaction",
+          "Reacts to form ZnO + H₂"
+        ],
+        [
+          "Iron",
+          "No reaction",
+          "No reaction",
+          "Reacts to form Fe₃O₄ + H₂"
+        ],
+        [
+          "Lead/Copper/Silver/Gold",
+          "No reaction",
+          "No reaction",
+          "No reaction"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "पोटैशियम/सोडियम",
+          "तीव्र, H₂ आग पकड़ती है",
+          "-",
+          "-"
+        ],
+        [
+          "कैल्शियम",
+          "कम तीव्र, H₂ के बुलबुले सतह से चिपकते हैं",
+          "-",
+          "-"
+        ],
+        [
+          "मैग्नीशियम",
+          "कोई अभिक्रिया नहीं",
+          "Mg(OH)₂ + H₂ बनाता है",
+          "-"
+        ],
+        [
+          "एल्यूमीनियम",
+          "कोई अभिक्रिया नहीं",
+          "कोई अभिक्रिया नहीं",
+          "Al₂O₃ + H₂ बनाता है"
+        ],
+        [
+          "जिंक",
+          "कोई अभिक्रिया नहीं",
+          "कोई अभिक्रिया नहीं",
+          "ZnO + H₂ बनाता है"
+        ],
+        [
+          "आयरन",
+          "कोई अभिक्रिया नहीं",
+          "कोई अभिक्रिया नहीं",
+          "Fe₃O₄ + H₂ बनाता है"
+        ],
+        [
+          "लेड/कॉपर/सिल्वर/गोल्ड",
+          "कोई अभिक्रिया नहीं",
+          "कोई अभिक्रिया नहीं",
+          "कोई अभिक्रिया नहीं"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3.2.3 What happens when Metals react with Acids?",
+      "text_hi": "3.2.3 जब धातुएँ अम्लों के साथ अभिक्रिया करती हैं तो क्या होता है?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metals react with dilute acids to form salt and hydrogen gas: Metal + Dilute acid → Salt + Hydrogen. The reactivity order is Mg > Al > Zn > Fe > Pb > Cu. Copper does not react with dilute HCl. Exam Trap: Hydrogen gas is not evolved when a metal reacts with nitric acid (HNO₃) because it is a strong oxidising agent; it oxidises H₂ to water and is itself reduced to nitrogen oxides (N₂O, NO, NO₂). Exception: Mg and Mn react with very dilute HNO₃ to evolve H₂.",
+      "text_hi": "धातुएँ तनु अम्लों के साथ अभिक्रिया करके लवण और हाइड्रोजन गैस बनाती हैं: धातु + तनु अम्ल → लवण + हाइड्रोजन। अभिक्रियाशीलता क्रम Mg > Al > Zn > Fe > Pb > Cu है। कॉपर तनु HCl के साथ अभिक्रिया नहीं करता है। परीक्षा चेतावनी: जब कोई धातु नाइट्रिक अम्ल (HNO₃) के साथ अभिक्रिया करती है तो हाइड्रोजन गैस नहीं निकलती क्योंकि यह एक प्रबल ऑक्सीकारक है; यह H₂ को जल में ऑक्सीकृत करता है और स्वयं नाइट्रोजन ऑक्साइड (N₂O, NO, NO₂) में अपचयित हो जाता है। अपवाद: Mg और Mn अत्यंत तनु HNO₃ के साथ अभिक्रिया करके H₂ निकालते हैं।",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3.2.4 How do Metals react with Solutions of other Metal Salts?",
+      "text_hi": "3.2.4 धातुएँ अन्य धातु लवणों के विलयनों के साथ कैसे अभिक्रिया करती हैं?"
+    },
+    {
+      "type": "paragraph",
+      "text": "More reactive metals displace less reactive metals from their salt solutions. In Activity 3.12, a copper wire dipped in iron sulphate solution shows no reaction, while an iron nail dipped in copper sulphate solution shows a displacement reaction: Fe + CuSO₄ → FeSO₄ + Cu. The blue colour of copper sulphate fades, and a brown coating of copper deposits on the iron nail.",
+      "text_hi": "अधिक अभिक्रियाशील धातुएँ कम अभिक्रियाशील धातुओं को उनके लवण विलयनों से विस्थापित कर देती हैं। गतिविधि 3.12 में, आयरन सल्फेट विलयन में डुबोया गया कॉपर का तार कोई अभिक्रिया नहीं दर्शाता है, जबकि कॉपर सल्फेट विलयन में डुबोया गया आयरन कील विस्थापन अभिक्रिया दर्शाता है: Fe + CuSO₄ → FeSO₄ + Cu। कॉपर सल्फेट का नीला रंग फीका पड़ जाता है, और आयरन कील पर कॉपर की भूरी परत जमा हो जाती है।",
+      "tone": "default"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3.2.5 The Reactivity Series",
+      "text_hi": "3.2.5 अभिक्रियाशीलता श्रेणी"
+    },
+    {
+      "type": "paragraph",
+      "text": "The reactivity series is a list of metals arranged in the order of their decreasing activities. After performing displacement experiments, the following series has been developed: K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au. Potassium is the most reactive, and gold is the least reactive.",
+      "text_hi": "अभिक्रियाशीलता श्रेणी धातुओं की उनकी घटती गतिविधियों के क्रम में व्यवस्थित एक सूची है। विस्थापन प्रयोगों को करने के बाद, निम्नलिखित श्रेणी विकसित की गई है: K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au। पोटैशियम सबसे अधिक अभिक्रियाशील है, और सोना सबसे कम अभिक्रियाशील है।",
+      "tone": "default"
+    },
+    {
+      "type": "mindmap",
+      "title": "",
+      "title_hi": "",
+      "root": {
+        "label": "Classification of Metals based on Reactivity",
+        "label_hi": "",
+        "note": "",
+        "note_hi": "",
+        "children": []
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3.3 How do Metals and Non-metals React?",
+      "text_hi": "3.3 धातुएँ और अधातुएँ कैसे अभिक्रिया करती हैं?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metals and non-metals react by electron transfer to attain a completely filled valence shell (noble gas configuration). Metals lose electrons to form cations (positive ions), while non-metals gain electrons to form anions (negative ions). The oppositely charged ions attract each other and are held by strong electrostatic forces, forming ionic compounds (e.g., NaCl, MgCl₂). For example, sodium (2,8,1) loses one electron to become Na⁺ (2,8), and chlorine (2,8,7) gains one electron to become Cl⁻ (2,8,8). Sodium chloride does not exist as molecules but as aggregates of oppositely charged ions.",
+      "text_hi": "धातुएँ और अधातुएँ पूर्ण रूप से भरे हुए संयोजकता कोश (उत्कृष्ट गैस विन्यास) को प्राप्त करने के लिए इलेक्ट्रॉन स्थानांतरण द्वारा अभिक्रिया करती हैं। धातुएँ धनायन (धनात्मक आयन) बनाने के लिए इलेक्ट्रॉन खोती हैं, जबकि अधातुएँ ऋणायन (ऋणात्मक आयन) बनाने के लिए इलेक्ट्रॉन प्राप्त करती हैं। विपरीत आवेशित आयन एक-दूसरे को आकर्षित करते हैं और मजबूत स्थिरवैद्युत बलों द्वारा बंधे रहते हैं, जिससे आयनिक यौगिक (जैसे NaCl, MgCl₂) बनते हैं। उदाहरण के लिए, सोडियम (2,8,1) एक इलेक्ट्रॉन खोकर Na⁺ (2,8) बन जाता है, और क्लोरीन (2,8,7) एक इलेक्ट्रॉन प्राप्त करके Cl⁻ (2,8,8) बन जाता है। सोडियम क्लोराइड अणुओं के रूप में नहीं बल्कि विपरीत आवेशित आयनों के समुच्चय के रूप में मौजूद होता है।",
+      "tone": "default"
+    },
+    {
+      "type": "table",
+      "title": "",
+      "title_hi": "",
+      "caption": "Electronic Configurations of Some Elements (Table 3.3)",
+      "caption_hi": "कुछ तत्वों के इलेक्ट्रॉनिक विन्यास (तालिका 3.3)",
+      "headers": [
+        "Element",
+        "Atomic Number",
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "headers_hi": [
+        "तत्व",
+        "परमाणु संख्या",
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "rows": [
+        [
+          "Helium (He)",
+          "2",
+          "2",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "Neon (Ne)",
+          "10",
+          "2",
+          "8",
+          "-",
+          "-"
+        ],
+        [
+          "Argon (Ar)",
+          "18",
+          "2",
+          "8",
+          "8",
+          "-"
+        ],
+        [
+          "Sodium (Na)",
+          "11",
+          "2",
+          "8",
+          "1",
+          "-"
+        ],
+        [
+          "Magnesium (Mg)",
+          "12",
+          "2",
+          "8",
+          "2",
+          "-"
+        ],
+        [
+          "Aluminium (Al)",
+          "13",
+          "2",
+          "8",
+          "3",
+          "-"
+        ],
+        [
+          "Potassium (K)",
+          "19",
+          "2",
+          "8",
+          "8",
+          "1"
+        ],
+        [
+          "Calcium (Ca)",
+          "20",
+          "2",
+          "8",
+          "8",
+          "2"
+        ],
+        [
+          "Nitrogen (N)",
+          "7",
+          "2",
+          "5",
+          "-",
+          "-"
+        ],
+        [
+          "Oxygen (O)",
+          "8",
+          "2",
+          "6",
+          "-",
+          "-"
+        ],
+        [
+          "Fluorine (F)",
+          "9",
+          "2",
+          "7",
+          "-",
+          "-"
+        ],
+        [
+          "Phosphorus (P)",
+          "15",
+          "2",
+          "8",
+          "5",
+          "-"
+        ],
+        [
+          "Sulphur (S)",
+          "16",
+          "2",
+          "8",
+          "6",
+          "-"
+        ],
+        [
+          "Chlorine (Cl)",
+          "17",
+          "2",
+          "8",
+          "7",
+          "-"
+        ]
+      ],
+      "rows_hi": [
+        [
+          "हीलियम (He)",
+          "2",
+          "2",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "नियॉन (Ne)",
+          "10",
+          "2",
+          "8",
+          "-",
+          "-"
+        ],
+        [
+          "आर्गन (Ar)",
+          "18",
+          "2",
+          "8",
+          "8",
+          "-"
+        ],
+        [
+          "सोडियम (Na)",
+          "11",
+          "2",
+          "8",
+          "1",
+          "-"
+        ],
+        [
+          "मैग्नीशियम (Mg)",
+          "12",
+          "2",
+          "8",
+          "2",
+          "-"
+        ],
+        [
+          "एल्यूमीनियम (Al)",
+          "13",
+          "2",
+          "8",
+          "3",
+          "-"
+        ],
+        [
+          "पोटैशियम (K)",
+          "19",
+          "2",
+          "8",
+          "8",
+          "1"
+        ],
+        [
+          "कैल्शियम (Ca)",
+          "20",
+          "2",
+          "8",
+          "8",
+          "2"
+        ],
+        [
+          "नाइट्रोजन (N)",
+          "7",
+          "2",
+          "5",
+          "-",
+          "-"
+        ],
+        [
+          "ऑक्सीजन (O)",
+          "8",
+          "2",
+          "6",
+          "-",
+          "-"
+        ],
+        [
+          "फ्लोरीन (F)",
+          "9",
+          "2",
+          "7",
+          "-",
+          "-"
+        ],
+        [
+          "फॉस्फोरस (P)",
+          "15",
+          "2",
+          "8",
+          "5",
+          "-"
+        ],
+        [
+          "सल्फर (S)",
+          "16",
+          "2",
+          "8",
+          "6",
+          "-"
+        ],
+        [
+          "क्लोरीन (Cl)",
+          "17",
+          "2",
+          "8",
+          "7",
+          "-"
+        ]
+      ]
+    }
+  ]
+}
