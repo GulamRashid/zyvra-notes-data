@@ -11,7 +11,7 @@
   "chapter": "",
   "chapter_hi": "",
   "language": "bilingual",
-  "updated_at": "2026-12-07T08:53:48.665Z",
+  "updated_at": "2026-12-07T10:05:43.884Z",
   "blocks": [
     {
       "type": "heading",
@@ -429,10 +429,247 @@
       "title_hi": "",
       "root": {
         "label": "Chemical Reactions and Equations",
-        "label_hi": "",
+        "label_hi": "रासायनिक अभिक्रियाएँ और समीकरण",
         "note": "",
         "note_hi": "",
-        "children": []
+        "children": [
+          {
+            "label": "Indicators of reaction",
+            "label_hi": "अभिक्रिया के संकेतक",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Change in state",
+                "label_hi": "अवस्था में परिवर्तन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Change in colour",
+                "label_hi": "रंग में परिवर्तन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Evolution of gas",
+                "label_hi": "गैस का निकलना",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Change in temperature",
+                "label_hi": "तापमान में परिवर्तन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Equations",
+            "label_hi": "समीकरण",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Word equation",
+                "label_hi": "शब्द-समीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Skeletal equation",
+                "label_hi": "असंतुलित समीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Balanced equation",
+                "label_hi": "संतुलित समीकरण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Law of conservation of mass",
+                "label_hi": "द्रव्यमान संरक्षण नियम",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Coefficients not subscripts",
+                "label_hi": "गुणांक, उप-लघुांक नहीं",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "State symbols and conditions",
+                "label_hi": "अवस्था प्रतीक और शर्तें",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Combination",
+            "label_hi": "संयोजन",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "A + B → AB",
+                "label_hi": "A + B → AB",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "CaO + H2O → Ca(OH)2 + heat",
+                "label_hi": "CaO + H2O → Ca(OH)2 + ऊष्मा",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Coal burning",
+                "label_hi": "कोयले का जलना",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "H2 + O2 → H2O",
+                "label_hi": "H2 + O2 → H2O",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "CH4 burning",
+                "label_hi": "CH4 का जलना",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Respiration is exothermic",
+                "label_hi": "श्वसन ऊष्माक्षेपी है",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Decomposition",
+            "label_hi": "वियोजन",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "AB → A + B",
+                "label_hi": "AB → A + B",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "FeSO4 heat → Fe2O3 + SO2 + SO3",
+                "label_hi": "FeSO4 ऊष्मा → Fe2O3 + SO2 + SO3",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "CaCO3 heat → CaO + CO2",
+                "label_hi": "CaCO3 ऊष्मा → CaO + CO2",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Pb(NO3)2 heat → PbO + NO2 + O2",
+                "label_hi": "Pb(NO3)2 ऊष्मा → PbO + NO2 + O2",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Electrolysis of water",
+                "label_hi": "जल का विद्युत अपघटन",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "AgCl sunlight → Ag + Cl2",
+                "label_hi": "AgCl सूर्यप्रकाश → Ag + Cl2",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "Traps",
+            "label_hi": "ट्रैप",
+            "note": "",
+            "note_hi": "",
+            "children": [
+              {
+                "label": "Clean Mg ribbon",
+                "label_hi": "Mg रिबन साफ करें",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Fe2O3 is ferric oxide",
+                "label_hi": "Fe2O3 फेरिक ऑक्साइड है",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Brown NO2 not Br2",
+                "label_hi": "भूरा NO2, Br2 नहीं",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "AgCl grey due Ag",
+                "label_hi": "AgCl धूसर Ag के कारण",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "H2:O2 volume 2:1",
+                "label_hi": "H2:O2 आयतन 2:1",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              },
+              {
+                "label": "Do not change formulae",
+                "label_hi": "सूत्र न बदलें",
+                "note": "",
+                "note_hi": "",
+                "children": []
+              }
+            ]
+          }
+        ]
       }
     }
   ]
